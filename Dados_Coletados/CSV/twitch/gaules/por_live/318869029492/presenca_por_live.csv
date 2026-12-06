@@ -1,0 +1,5 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+twitch;jmiranda007;gaules;318869029492;2026-08-25T16:51:22+00:00;2026-08-27T16:54:56+00:00;1;12:46:19;12:46:19;1;1;1;NAO;partial_or_unverified
+twitch;StreamElements;gaules;318869029492;2026-08-25T16:51:22+00:00;2026-08-27T16:54:56+00:00;2;12:46:20;12:48:49;2;8;1;NAO;partial_or_unverified
+twitch;Gaules;gaules;318869029492;2026-08-25T16:51:22+00:00;2026-08-27T16:54:56+00:00;6;12:46:25;12:48:55;3;10;1;NAO;partial_or_unverified
+twitch;caiohbg777;gaules;318869029492;2026-08-25T16:51:22+00:00;2026-08-27T16:54:56+00:00;1;12:48:49;12:48:49;7;7;1;NAO;partial_or_unverified

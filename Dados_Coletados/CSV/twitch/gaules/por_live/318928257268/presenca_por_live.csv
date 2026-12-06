@@ -1,0 +1,4 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+twitch;Gaules;gaules;318928257268;2026-09-01T12:35:21+00:00;2026-09-01T16:49:52+00:00;8;12:29:55;12:47:25;1;10;4;SIM;partial_or_unverified
+twitch;luaangarciaa;gaules;318928257268;2026-09-01T12:35:21+00:00;2026-09-01T16:49:52+00:00;1;12:33:55;12:33:55;2;2;1;NAO;partial_or_unverified
+twitch;vascoyu;gaules;318928257268;2026-09-01T12:35:21+00:00;2026-09-01T16:49:52+00:00;1;12:47:13;12:47:13;8;8;1;NAO;partial_or_unverified

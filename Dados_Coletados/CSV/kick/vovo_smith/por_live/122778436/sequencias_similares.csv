@@ -1,0 +1,67 @@
+﻿plataforma;usuario;canal;id_live;id_ancora;id_seguinte;tipo_comparacao;similaridade;distancia_mensagens_usuario;mensagens_intercaladas_chat;horario_ancora;horario_seguinte;frase_ancora;frase_seguinte;cobertura_chat
+kick;Fagames;vovo_smith;122778436;98535bd706ee4dbfa5eb;62f8b57787120dc0e61e;igual;1.0;1;19;19:02:33;19:17:36;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];complete_reported_total
+kick;Fagames;vovo_smith;122778436;98535bd706ee4dbfa5eb;40bc6f708d26d4d488d4;igual;1.0;2;33;19:02:33;19:32:41;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];complete_reported_total
+kick;Fagames;vovo_smith;122778436;98535bd706ee4dbfa5eb;f52a37aa8e08cc3c7be7;igual;1.0;3;45;19:02:33;19:47:34;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];complete_reported_total
+kick;Fagames;vovo_smith;122778436;98535bd706ee4dbfa5eb;aeacc74dcf992ecfd639;igual;1.0;4;59;19:02:33;20:02:35;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];complete_reported_total
+kick;Fagames;vovo_smith;122778436;98535bd706ee4dbfa5eb;363794b94e121f93ee61;igual;1.0;5;63;19:02:33;20:17:41;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];complete_reported_total
+kick;Fagames;vovo_smith;122778436;62f8b57787120dc0e61e;40bc6f708d26d4d488d4;igual;1.0;1;13;19:17:36;19:32:41;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];complete_reported_total
+kick;Fagames;vovo_smith;122778436;62f8b57787120dc0e61e;f52a37aa8e08cc3c7be7;igual;1.0;2;25;19:17:36;19:47:34;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];complete_reported_total
+kick;Fagames;vovo_smith;122778436;62f8b57787120dc0e61e;aeacc74dcf992ecfd639;igual;1.0;3;39;19:17:36;20:02:35;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];complete_reported_total
+kick;Fagames;vovo_smith;122778436;62f8b57787120dc0e61e;363794b94e121f93ee61;igual;1.0;4;43;19:17:36;20:17:41;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];complete_reported_total
+kick;Fagames;vovo_smith;122778436;62f8b57787120dc0e61e;e324161f0dbd7ecddf59;igual;1.0;5;63;19:17:36;20:32:38;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];complete_reported_total
+kick;Fagames;vovo_smith;122778436;40bc6f708d26d4d488d4;f52a37aa8e08cc3c7be7;igual;1.0;1;11;19:32:41;19:47:34;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];complete_reported_total
+kick;Fagames;vovo_smith;122778436;40bc6f708d26d4d488d4;aeacc74dcf992ecfd639;igual;1.0;2;25;19:32:41;20:02:35;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];complete_reported_total
+kick;Fagames;vovo_smith;122778436;40bc6f708d26d4d488d4;363794b94e121f93ee61;igual;1.0;3;29;19:32:41;20:17:41;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];complete_reported_total
+kick;Fagames;vovo_smith;122778436;40bc6f708d26d4d488d4;e324161f0dbd7ecddf59;igual;1.0;4;49;19:32:41;20:32:38;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];complete_reported_total
+kick;Fagames;vovo_smith;122778436;40bc6f708d26d4d488d4;5a35dccd9858ab27e793;igual;1.0;5;67;19:32:41;20:47:36;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];complete_reported_total
+kick;Fagames;vovo_smith;122778436;f52a37aa8e08cc3c7be7;aeacc74dcf992ecfd639;igual;1.0;1;13;19:47:34;20:02:35;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];complete_reported_total
+kick;Fagames;vovo_smith;122778436;f52a37aa8e08cc3c7be7;363794b94e121f93ee61;igual;1.0;2;17;19:47:34;20:17:41;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];complete_reported_total
+kick;Fagames;vovo_smith;122778436;f52a37aa8e08cc3c7be7;e324161f0dbd7ecddf59;igual;1.0;3;37;19:47:34;20:32:38;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];complete_reported_total
+kick;Fagames;vovo_smith;122778436;f52a37aa8e08cc3c7be7;5a35dccd9858ab27e793;igual;1.0;4;55;19:47:34;20:47:36;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];complete_reported_total
+kick;Fagames;vovo_smith;122778436;aeacc74dcf992ecfd639;363794b94e121f93ee61;igual;1.0;1;3;20:02:35;20:17:41;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];complete_reported_total
+kick;Fagames;vovo_smith;122778436;aeacc74dcf992ecfd639;e324161f0dbd7ecddf59;igual;1.0;2;23;20:02:35;20:32:38;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];complete_reported_total
+kick;Fagames;vovo_smith;122778436;aeacc74dcf992ecfd639;5a35dccd9858ab27e793;igual;1.0;3;41;20:02:35;20:47:36;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];complete_reported_total
+kick;Fagames;vovo_smith;122778436;363794b94e121f93ee61;e324161f0dbd7ecddf59;igual;1.0;1;19;20:17:41;20:32:38;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];complete_reported_total
+kick;Fagames;vovo_smith;122778436;363794b94e121f93ee61;5a35dccd9858ab27e793;igual;1.0;2;37;20:17:41;20:47:36;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];complete_reported_total
+kick;Fagames;vovo_smith;122778436;e324161f0dbd7ecddf59;5a35dccd9858ab27e793;igual;1.0;1;17;20:32:38;20:47:36;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];complete_reported_total
+kick;Muka_Adm;vovo_smith;122778436;de001cd43db0db3889b5;9a3cc2e31c66c51f71de;igual;1.0;2;20;19:10:56;19:33:03;[emote:37230:POLICE];[emote:37230:POLICE];complete_reported_total
+kick;vovo_smith;vovo_smith;122778436;97c596e053c1ed8a7385;d067b9e3ba72f11b8fb4;igual;1.0;4;20;19:58:03;20:26:49;"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";complete_reported_total
+kick;vovo_smith;vovo_smith;122778436;97c596e053c1ed8a7385;ad0105b640bf27f4031d;igual;1.0;5;40;19:58:03;20:44:50;"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";complete_reported_total
+kick;vovo_smith;vovo_smith;122778436;d067b9e3ba72f11b8fb4;ad0105b640bf27f4031d;igual;1.0;1;19;20:26:49;20:44:50;"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";complete_reported_total
+kick;vovo_smith;vovo_smith;122778436;d067b9e3ba72f11b8fb4;b05ba03acd584c3f3259;igual;1.0;2;39;20:26:49;21:22:50;"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";complete_reported_total
+kick;vovo_smith;vovo_smith;122778436;ad0105b640bf27f4031d;b05ba03acd584c3f3259;igual;1.0;1;19;20:44:50;21:22:50;"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";complete_reported_total
+kick;Alekkjkk;vovo_smith;122778436;9e79b1caf76ed0a41a9e;0198f699a861b3484509;igual;1.0;4;86;19:14:15;21:00:20;salve vovo;salve vovo;complete_reported_total
+kick;Alekkjkk;vovo_smith;122778436;34a398b3c82b319c30e8;c3cc6ade7e06809d28b3;igual;1.0;1;0;19:46:42;19:46:42;[emote:5747912:collectiblesuwu];[emote:5747912:collectiblesuwu];complete_reported_total
+kick;Mugao12;vovo_smith;122778436;dec0d8d3f97c7ec74ad6;356986584aae38099f90;igual;1.0;3;61;19:27:37;20:34:50;to de cantinho mas to aqui , bora pra cima que ta maneiro !;to de cantinho mas to aqui , bora pra cima que ta maneiro !;complete_reported_total
+kick;Mugao12;vovo_smith;122778436;a4085966391c35e2cede;3c1db7bbc1bc3f05ddc8;igual;1.0;1;14;19:39:32;19:57:31;salve, live ta top dms, vamo que vamo;salve, live ta top dms, vamo que vamo;complete_reported_total
+kick;teusgol;vovo_smith;122778436;7eb8995e192b316fdfc4;6d35a4460fe05c86858e;igual;1.0;1;0;21:15:55;21:15:55;[emote:5748012:collectiblesNOWAYING];[emote:5748012:collectiblesNOWAYING];complete_reported_total
+kick;lubershot;vovo_smith;122778436;ef2eae05a5e3313ff237;bf2e15ea181f19e674f9;igual;1.0;1;0;20:29:07;20:29:07;[emote:1730754:emojiAwake];[emote:1730754:emojiAwake];complete_reported_total
+kick;lubershot;vovo_smith;122778436;ab1067579a24aaf2cef8;97fad9143ac91b61848c;igual;1.0;1;0;20:41:30;20:41:30;[emote:1730755:emojiBubbly];[emote:1730755:emojiBubbly];complete_reported_total
+kick;lubershot;vovo_smith;122778436;ab1067579a24aaf2cef8;0a10f975a4bc3852b520;igual;1.0;2;1;20:41:30;20:41:30;[emote:1730755:emojiBubbly];[emote:1730755:emojiBubbly];complete_reported_total
+kick;lubershot;vovo_smith;122778436;ab1067579a24aaf2cef8;6c5ddb3f2443646b1b9f;igual;1.0;3;2;20:41:30;20:41:31;[emote:1730755:emojiBubbly];[emote:1730755:emojiBubbly];complete_reported_total
+kick;lubershot;vovo_smith;122778436;97fad9143ac91b61848c;0a10f975a4bc3852b520;igual;1.0;1;0;20:41:30;20:41:30;[emote:1730755:emojiBubbly];[emote:1730755:emojiBubbly];complete_reported_total
+kick;lubershot;vovo_smith;122778436;97fad9143ac91b61848c;6c5ddb3f2443646b1b9f;igual;1.0;2;1;20:41:30;20:41:31;[emote:1730755:emojiBubbly];[emote:1730755:emojiBubbly];complete_reported_total
+kick;lubershot;vovo_smith;122778436;0a10f975a4bc3852b520;6c5ddb3f2443646b1b9f;igual;1.0;1;0;20:41:30;20:41:31;[emote:1730755:emojiBubbly];[emote:1730755:emojiBubbly];complete_reported_total
+kick;AGHTEAL;vovo_smith;122778436;ca6b1671ef1065f770c5;af921af3939d1e1dee1d;igual;1.0;1;0;21:56:11;21:56:11;[emote:1730752:emojiAngel];[emote:1730752:emojiAngel];complete_reported_total
+kick;AGHTEAL;vovo_smith;122778436;ca6b1671ef1065f770c5;13cfb5ac3cd43ea97a80;igual;1.0;2;1;21:56:11;21:56:11;[emote:1730752:emojiAngel];[emote:1730752:emojiAngel];complete_reported_total
+kick;AGHTEAL;vovo_smith;122778436;af921af3939d1e1dee1d;13cfb5ac3cd43ea97a80;igual;1.0;1;0;21:56:11;21:56:11;[emote:1730752:emojiAngel];[emote:1730752:emojiAngel];complete_reported_total

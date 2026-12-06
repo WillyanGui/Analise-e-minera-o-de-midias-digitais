@@ -1,0 +1,21 @@
+﻿plataforma;usuario;canal;id_live;id_mensagem;ordem_cronologica;horario_exibido;janela_5min;conteudo;tipo_mensagem;repetiu_na_mesma_live;ocorrencias_usuario_na_live;texto_repetido_no_chat_da_live;usuarios_com_mesmo_texto_na_live;repetiu_em_outras_lives;ocorrencias_usuario_total;id_frase;inicio_live_utc;data_completa_mensagem_utc;timestamp_status;cobertura_chat;badges;emotes;ordem_fonte;periodo_7d;periodo_30d;periodo_90d
+twitch;iuribitencourt;gaules;318863126516;c508c08f05f19c2bb917;1;20:04:12;20:00;"corina
+";texto;NAO;1;NAO;1;;;bacc1bf79e4f6ef80802;2026-08-24T22:13:52+00:00;;display_only;partial_or_unverified;;;9;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;iuribitencourt;gaules;318863126516;a6ada760e84c6dc15ada;2;20:04:14;20:00;"cortina
+";texto;NAO;1;NAO;1;;;fc45a00edeaee0d717b0;2026-08-24T22:13:52+00:00;;display_only;partial_or_unverified;;;8;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318863126516;d73b0d6d42367d43614a;3;20:04:23;20:00;"COMUNIDADE OFICIAL AGON BY AOC! Entre no Discord: https://discord.gg/agon
+";texto;NAO;1;NAO;1;;;37edcc9ee01d79af0c85;2026-08-24T22:13:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;annefaely;gaules;318863126516;4bdcb535dca75aeff73e;4;20:05:05;20:05;"'@iuribitencourt boa noite! [emote:<3] o gau nao ta ao vivo, estamos em rerun (:
+";texto;NAO;1;NAO;1;;;74b3ab87c05e4fd6b644;2026-08-24T22:13:52+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;<3;6;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318863126516;fbb1931c8fc50c23b75f;5;20:05:05;20:05;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;NAO;1;NAO;1;;;7be08941a3d02b4b6363;2026-08-24T22:13:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;zxskankzx;gaules;318863126516;5ab743448a61785af997;6;20:05:30;20:05;"!furia]
+";comando;NAO;1;NAO;1;;;02bf97041c68441db830;2026-08-24T22:13:52+00:00;;display_only;partial_or_unverified;;;4;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;zxskankzx;gaules;318863126516;4777badac28fb6606f01;7;20:05:37;20:05;"!furia
+";comando;NAO;1;NAO;1;;;9219c89dd42663d1b639;2026-08-24T22:13:52+00:00;;display_only;partial_or_unverified;;;3;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;StreamElements;gaules;318863126516;5ad1f7f25d57680250de;8;20:05:38;20:05;"'@zxskankzx zxskankzx A FURIA joga contra a paiN no dia 26/08 às 12h30 pela BLAST OPEN Porto 2026! OS HORÁRIOS/JOGOS PODEM SOFRER ALTERAÇÕES! MAIS INFOS EM -> https://www.hltv.org/matches
+";texto;NAO;1;NAO;1;;;dc08f6a1f58bca29389c;2026-08-24T22:13:52+00:00;;display_only;partial_or_unverified;Moderator;;2;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318863126516;00d2ca2254793ae70d36;9;20:05:53;20:05;"Aproveite as ofertas no dia do pagamento com o cupom 8DO8 no Kabum: https://kb1.me/gaupayday8do8
+";texto;NAO;1;NAO;1;;;d0e2247c78a98243fb5f;2026-08-24T22:13:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318863126516;5d48d2ff967e76c5b419;10;20:05:53;20:05;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;;;557401aef1b42bdfa8f0;2026-08-24T22:13:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;INDEFINIDO;INDEFINIDO;INDEFINIDO

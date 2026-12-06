@@ -1,0 +1,21 @@
+﻿plataforma;usuario;canal;id_live;id_mensagem;ordem_cronologica;horario_exibido;janela_5min;conteudo;tipo_mensagem;repetiu_na_mesma_live;ocorrencias_usuario_na_live;texto_repetido_no_chat_da_live;usuarios_com_mesmo_texto_na_live;repetiu_em_outras_lives;ocorrencias_usuario_total;id_frase;inicio_live_utc;data_completa_mensagem_utc;timestamp_status;cobertura_chat;badges;emotes;ordem_fonte;periodo_7d;periodo_30d;periodo_90d
+twitch;Gaules;gaules;318699124982;3ba2b5a1297a29c5bf10;1;14:22:43;14:20;"Obrigado @SWEET_HEART00 por fazer parte da tribo por 65 meses! [emote:<3]
+";texto;NAO;1;NAO;1;;;c9e95b7e2d21fa8f31d8;2026-08-21T18:19:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;<3;9;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;dudscomebosta;gaules;318699124982;529e13f0d91f4dc3fa32;2;14:22:44;14:20;"oia ai
+";texto;NAO;1;NAO;1;;;d428596d0ac38da6c08e;2026-08-21T18:19:22+00:00;;display_only;partial_or_unverified;;;8;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318699124982;bcf60322a13f93a906e4;3;14:23:12;14:20;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;NAO;1;NAO;1;;;c2c284de4ffdf7bd8e70;2026-08-21T18:19:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318699124982;a9efa1a443d17043834b;4;14:23:12;14:20;"Todos subs ganham um capacete da Tribo ao lado do nick, 2x mais Gaupoints, não pega ads e não é afetado pelo modo lento do chat! Vire um sub em: https://www.twitch.tv/products/gaules
+";texto;NAO;1;NAO;1;;;5f0f27b39016cd213735;2026-08-21T18:19:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Lanxaa;gaules;318699124982;b4fcf9392cf3142e3b12;5;14:28:33;14:25;"gudi de mais
+";texto;NAO;1;NAO;1;;;d6548befed5ad3a68bfc;2026-08-21T18:19:22+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;5;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318699124982;269794ef47eb8a07ddd1;6;14:28:33;14:25;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;NAO;1;NAO;1;;;7be08941a3d02b4b6363;2026-08-21T18:19:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;4;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Lanxaa;gaules;318699124982;a2c1128dbba3bb11cd72;7;14:28:45;14:25;"!casters
+";comando;NAO;1;NAO;1;;;cf070b1aed0ab806943e;2026-08-21T18:19:22+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;3;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;StreamElements;gaules;318699124982;217cb08bc70e0d3942e1;8;14:28:45;14:25;"'@Lanxaa Lanxaa Siga e acompanhe a GaulesTV e nossos Casters nas redes sociais! -> linktr.ee/GaulesTV
+";texto;NAO;1;NAO;1;;;f985430ad810436b3383;2026-08-21T18:19:22+00:00;;display_only;partial_or_unverified;Moderator;;2;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318699124982;d1d4076cc0d5a25672b5;9;14:29:12;14:25;"Vem pro alambrado com a torcida organizada! https://www.instagram.com/topahg3x
+";texto;NAO;1;NAO;1;;;edb05785b513bccb71fd;2026-08-21T18:19:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;mathzk1;gaules;318699124982;d049e4dd2516e2dba7c6;10;14:29:19;14:25;"[emote:PogChamp]
+";emotes;NAO;1;NAO;1;;;570c4144d282aa702764;2026-08-21T18:19:22+00:00;;display_only;partial_or_unverified;;PogChamp;0;INDEFINIDO;INDEFINIDO;INDEFINIDO

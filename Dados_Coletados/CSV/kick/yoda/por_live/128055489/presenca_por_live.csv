@@ -1,0 +1,6 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;iBunny52;yoda;128055489;2026-09-19T11:03:30+00:00;2026-09-19T16:31:30+00:00;3;12:29:09;12:30:13;1;4;2;NAO;partial_or_unverified
+kick;Fierano;yoda;128055489;2026-09-19T11:03:30+00:00;2026-09-19T16:31:30+00:00;3;12:29:29;12:30:33;3;7;2;NAO;partial_or_unverified
+kick;VitinRush;yoda;128055489;2026-09-19T11:03:30+00:00;2026-09-19T16:31:30+00:00;1;12:30:32;12:30:32;6;6;1;NAO;partial_or_unverified
+kick;Psibocotom;yoda;128055489;2026-09-19T11:03:30+00:00;2026-09-19T16:31:30+00:00;2;12:30:45;12:30:47;8;9;1;NAO;partial_or_unverified
+kick;fraga_tv;yoda;128055489;2026-09-19T11:03:30+00:00;2026-09-19T16:31:30+00:00;1;12:30:55;12:30:55;10;10;1;NAO;partial_or_unverified

@@ -1,0 +1,15 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;BianoMedeiros;skygamessg;130812317;2026-10-05T23:23:00+00:00;2026-10-06T04:58:30+00:00;6;19:26:58;21:57:57;1;36;3;SIM;complete_reported_total
+kick;Volkarpys;skygamessg;130812317;2026-10-05T23:23:00+00:00;2026-10-06T04:58:30+00:00;5;20:00:41;23:27:45;5;59;2;SIM;complete_reported_total
+kick;LouiseVillany;skygamessg;130812317;2026-10-05T23:23:00+00:00;2026-10-06T04:58:30+00:00;21;20:31:08;00:48:05;8;85;7;SIM;complete_reported_total
+kick;yosakyxBR;skygamessg;130812317;2026-10-05T23:23:00+00:00;2026-10-06T04:58:30+00:00;4;21:07:20;21:07:46;14;17;1;NAO;complete_reported_total
+kick;BotRix;skygamessg;130812317;2026-10-05T23:23:00+00:00;2026-10-06T04:58:30+00:00;7;21:07:48;00:50:16;18;88;6;SIM;complete_reported_total
+kick;LucasTeixeira007;skygamessg;130812317;2026-10-05T23:23:00+00:00;2026-10-06T04:58:30+00:00;5;21:12:12;21:18:11;19;30;2;NAO;complete_reported_total
+kick;Dollface_Amordepessoa;skygamessg;130812317;2026-10-05T23:23:00+00:00;2026-10-06T04:58:30+00:00;11;21:12:14;22:17:11;20;40;2;NAO;complete_reported_total
+kick;Ainando1;skygamessg;130812317;2026-10-05T23:23:00+00:00;2026-10-06T04:58:30+00:00;10;22:21:39;00:43:18;41;73;4;SIM;complete_reported_total
+kick;call_tortatv;skygamessg;130812317;2026-10-05T23:23:00+00:00;2026-10-06T04:58:30+00:00;2;22:31:43;22:31:48;45;46;1;NAO;complete_reported_total
+kick;'@MissXss;skygamessg;130812317;2026-10-05T23:23:00+00:00;2026-10-06T04:58:30+00:00;2;22:39:24;23:19:44;47;55;2;NAO;complete_reported_total
+kick;skygamessg;skygamessg;130812317;2026-10-05T23:23:00+00:00;2026-10-06T04:58:30+00:00;3;23:07:33;23:27:32;53;56;3;NAO;complete_reported_total
+kick;xFrYdA;skygamessg;130812317;2026-10-05T23:23:00+00:00;2026-10-06T04:58:30+00:00;1;23:32:07;23:32:07;60;60;1;NAO;complete_reported_total
+kick;imkingoo;skygamessg;130812317;2026-10-05T23:23:00+00:00;2026-10-06T04:58:30+00:00;11;00:46:32;00:48:21;74;87;1;SIM;complete_reported_total
+kick;OverclockMax;skygamessg;130812317;2026-10-05T23:23:00+00:00;2026-10-06T04:58:30+00:00;2;00:56:06;00:56:21;89;90;1;NAO;complete_reported_total

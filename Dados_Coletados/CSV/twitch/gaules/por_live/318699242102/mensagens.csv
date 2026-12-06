@@ -1,0 +1,21 @@
+﻿plataforma;usuario;canal;id_live;id_mensagem;ordem_cronologica;horario_exibido;janela_5min;conteudo;tipo_mensagem;repetiu_na_mesma_live;ocorrencias_usuario_na_live;texto_repetido_no_chat_da_live;usuarios_com_mesmo_texto_na_live;repetiu_em_outras_lives;ocorrencias_usuario_total;id_frase;inicio_live_utc;data_completa_mensagem_utc;timestamp_status;cobertura_chat;badges;emotes;ordem_fonte;periodo_7d;periodo_30d;periodo_90d
+twitch;shadow0000022;gaules;318699242102;1f4dd5a045835a6ffcd7;1;06:42:49;06:40;"Oi
+";texto;NAO;1;SIM;2;;;b2c2cb54703ffe1fce1e;2026-08-21T18:39:22+00:00;;display_only;partial_or_unverified;Prime;;9;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318699242102;c2f38188b4c99c3551c4;2;06:45:38;06:45;"Venha torcer junto na nova casa do Povo, Isso é G3X 🤍💙 https://sociosofredor.com
+";texto;NAO;1;NAO;1;;;0886fa33603efa1edd92;2026-08-21T18:39:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Sombra2204;gaules;318699242102;6aca0f1bf0f507c95bff;3;06:46:21;06:45;"Oi
+";texto;NAO;1;SIM;2;;;cef286faef2fc06e85b5;2026-08-21T18:39:22+00:00;;display_only;partial_or_unverified;Prime;;7;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318699242102;3606ab1199c250bf7b6a;4;06:46:22;06:45;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;;;f839425730e6c5585e8b;2026-08-21T18:39:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;fherdinando;gaules;318699242102;ba62b7ce1de65a251866;5;06:46:23;06:45;"'@shadow0000022 Saalve, bom dia
+";texto;NAO;1;NAO;1;;;588ad3753892dd9f673d;2026-08-21T18:39:22+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;5;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318699242102;b58eb42ff037a1ee6d95;6;06:46:38;06:45;"USE O CÓDIGO ""FREEZETIME"" - para ganhar FREE $0.7 e +10% de REFIL! https://hellca.se/4jDeCln
+";texto;NAO;1;NAO;1;;;fc0be99bfb87780bb277;2026-08-21T18:39:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;4;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318699242102;3413de082663a8d9959b;7;06:46:38;06:45;"Todos subs ganham um capacete da Tribo ao lado do nick, 2x mais Gaupoints, não pega ads e não é afetado pelo modo lento do chat! Vire um sub em: https://www.twitch.tv/products/gaules
+";texto;NAO;1;NAO;1;;;5f0f27b39016cd213735;2026-08-21T18:39:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;knox_x_;gaules;318699242102;a1f8438f383ae18e4df8;8;06:57:29;06:55;"!jogos
+";comando;NAO;1;NAO;1;;;e117ef2c146af38075d7;2026-08-21T18:39:22+00:00;;display_only;partial_or_unverified;;;2;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;StreamElements;gaules;318699242102;c5116b6476a798a8802c;9;06:57:29;06:55;"'@knox_x_ knox_x_ JOGOS 22/08 -> Esports World Cup 2026 || MD3 || FURIA x FUT às 11h00 || Legacy x Spirit às 13h55 || OS HORÁRIOS/JOGOS PODEM SOFRER ALTERAÇÕES! MAIS INFOS EM -> https://www.hltv.org/matches
+";texto;NAO;1;NAO;1;;;b823af42d384e9496101;2026-08-21T18:39:22+00:00;;display_only;partial_or_unverified;Moderator;;1;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318699242102;8a7e3fb223a6fb1ef0ef;10;06:57:38;06:55;"Confira os periféricos da Corsair https://corsairbr.short.gy/GaulesK70pro
+";texto;NAO;1;NAO;1;;;ff380a82858e1c3fc7e1;2026-08-21T18:39:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;INDEFINIDO;INDEFINIDO;INDEFINIDO

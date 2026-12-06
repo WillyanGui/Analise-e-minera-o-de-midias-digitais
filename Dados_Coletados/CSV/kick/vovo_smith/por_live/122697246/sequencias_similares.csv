@@ -1,0 +1,444 @@
+﻿plataforma;usuario;canal;id_live;id_ancora;id_seguinte;tipo_comparacao;similaridade;distancia_mensagens_usuario;mensagens_intercaladas_chat;horario_ancora;horario_seguinte;frase_ancora;frase_seguinte;cobertura_chat
+kick;pepetino1;vovo_smith;122697246;3adc74e976d415c46622;73f31b61e1a453dd8eca;igual;1.0;1;0;09:10:54;09:10:55;[emote:37232:PeepoClap];[emote:37232:PeepoClap];partial_or_unverified
+kick;Muka_Adm;vovo_smith;122697246;eefd8732f314ed722fcf;da08f07f767a57ae7e62;igual;1.0;1;0;09:42:18;09:42:18;[emote:5756675:peepoRiot];[emote:5756675:peepoRiot];partial_or_unverified
+kick;Muka_Adm;vovo_smith;122697246;eefd8732f314ed722fcf;017a85253e8d7e6dbec9;igual;1.0;2;25;09:42:18;10:04:19;[emote:5756675:peepoRiot];[emote:5756675:peepoRiot];partial_or_unverified
+kick;Muka_Adm;vovo_smith;122697246;eefd8732f314ed722fcf;60abbe29b8007f55b5e2;igual;1.0;3;26;09:42:18;10:04:20;[emote:5756675:peepoRiot];[emote:5756675:peepoRiot];partial_or_unverified
+kick;Muka_Adm;vovo_smith;122697246;eefd8732f314ed722fcf;563e17e41e6a6bcfa4df;igual;1.0;5;40;09:42:18;10:14:42;[emote:5756675:peepoRiot];[emote:5756675:peepoRiot];partial_or_unverified
+kick;Muka_Adm;vovo_smith;122697246;da08f07f767a57ae7e62;017a85253e8d7e6dbec9;igual;1.0;1;24;09:42:18;10:04:19;[emote:5756675:peepoRiot];[emote:5756675:peepoRiot];partial_or_unverified
+kick;Muka_Adm;vovo_smith;122697246;da08f07f767a57ae7e62;60abbe29b8007f55b5e2;igual;1.0;2;25;09:42:18;10:04:20;[emote:5756675:peepoRiot];[emote:5756675:peepoRiot];partial_or_unverified
+kick;Muka_Adm;vovo_smith;122697246;da08f07f767a57ae7e62;563e17e41e6a6bcfa4df;igual;1.0;4;39;09:42:18;10:14:42;[emote:5756675:peepoRiot];[emote:5756675:peepoRiot];partial_or_unverified
+kick;Muka_Adm;vovo_smith;122697246;017a85253e8d7e6dbec9;60abbe29b8007f55b5e2;igual;1.0;1;0;10:04:19;10:04:20;[emote:5756675:peepoRiot];[emote:5756675:peepoRiot];partial_or_unverified
+kick;Muka_Adm;vovo_smith;122697246;017a85253e8d7e6dbec9;563e17e41e6a6bcfa4df;igual;1.0;3;14;10:04:19;10:14:42;[emote:5756675:peepoRiot];[emote:5756675:peepoRiot];partial_or_unverified
+kick;Muka_Adm;vovo_smith;122697246;017a85253e8d7e6dbec9;d52908f234b424f982c9;igual;1.0;5;26;10:04:19;10:47:56;[emote:5756675:peepoRiot];[emote:5756675:peepoRiot];partial_or_unverified
+kick;Muka_Adm;vovo_smith;122697246;60abbe29b8007f55b5e2;563e17e41e6a6bcfa4df;igual;1.0;2;13;10:04:20;10:14:42;[emote:5756675:peepoRiot];[emote:5756675:peepoRiot];partial_or_unverified
+kick;Muka_Adm;vovo_smith;122697246;60abbe29b8007f55b5e2;d52908f234b424f982c9;igual;1.0;4;25;10:04:20;10:47:56;[emote:5756675:peepoRiot];[emote:5756675:peepoRiot];partial_or_unverified
+kick;Muka_Adm;vovo_smith;122697246;563e17e41e6a6bcfa4df;d52908f234b424f982c9;igual;1.0;2;11;10:14:42;10:47:56;[emote:5756675:peepoRiot];[emote:5756675:peepoRiot];partial_or_unverified
+kick;Muka_Adm;vovo_smith;122697246;563e17e41e6a6bcfa4df;5543a77702e128dd97fb;igual;1.0;5;30;10:14:42;11:15:34;[emote:5756675:peepoRiot];[emote:5756675:peepoRiot];partial_or_unverified
+kick;Muka_Adm;vovo_smith;122697246;d52908f234b424f982c9;5543a77702e128dd97fb;igual;1.0;3;18;10:47:56;11:15:34;[emote:5756675:peepoRiot];[emote:5756675:peepoRiot];partial_or_unverified
+kick;Muka_Adm;vovo_smith;122697246;d52908f234b424f982c9;178288ad41c508f12755;igual;1.0;5;26;10:47:56;11:35:58;[emote:5756675:peepoRiot];[emote:5756675:peepoRiot];partial_or_unverified
+kick;Muka_Adm;vovo_smith;122697246;5543a77702e128dd97fb;178288ad41c508f12755;igual;1.0;2;7;11:15:34;11:35:58;[emote:5756675:peepoRiot];[emote:5756675:peepoRiot];partial_or_unverified
+kick;Muka_Adm;vovo_smith;122697246;5543a77702e128dd97fb;e43e476a778904fd4ca4;igual;1.0;3;27;11:15:34;11:47:26;[emote:5756675:peepoRiot];[emote:5756675:peepoRiot];partial_or_unverified
+kick;Muka_Adm;vovo_smith;122697246;5543a77702e128dd97fb;43a286bd2473b785fe74;igual;1.0;4;28;11:15:34;11:47:26;[emote:5756675:peepoRiot];[emote:5756675:peepoRiot];partial_or_unverified
+kick;Muka_Adm;vovo_smith;122697246;178288ad41c508f12755;e43e476a778904fd4ca4;igual;1.0;1;19;11:35:58;11:47:26;[emote:5756675:peepoRiot];[emote:5756675:peepoRiot];partial_or_unverified
+kick;Muka_Adm;vovo_smith;122697246;178288ad41c508f12755;43a286bd2473b785fe74;igual;1.0;2;20;11:35:58;11:47:26;[emote:5756675:peepoRiot];[emote:5756675:peepoRiot];partial_or_unverified
+kick;Muka_Adm;vovo_smith;122697246;178288ad41c508f12755;8bc43d1bd2830775b9fe;igual;1.0;5;141;11:35:58;14:15:56;[emote:5756675:peepoRiot];[emote:5756675:peepoRiot];partial_or_unverified
+kick;Muka_Adm;vovo_smith;122697246;e43e476a778904fd4ca4;43a286bd2473b785fe74;igual;1.0;1;0;11:47:26;11:47:26;[emote:5756675:peepoRiot];[emote:5756675:peepoRiot];partial_or_unverified
+kick;Muka_Adm;vovo_smith;122697246;e43e476a778904fd4ca4;8bc43d1bd2830775b9fe;igual;1.0;4;121;11:47:26;14:15:56;[emote:5756675:peepoRiot];[emote:5756675:peepoRiot];partial_or_unverified
+kick;Muka_Adm;vovo_smith;122697246;43a286bd2473b785fe74;8bc43d1bd2830775b9fe;igual;1.0;3;120;11:47:26;14:15:56;[emote:5756675:peepoRiot];[emote:5756675:peepoRiot];partial_or_unverified
+kick;MaryDanttas;vovo_smith;122697246;c5e5d55a9b05619825f5;2d31eb0aa935cff3a3a6;igual;1.0;1;0;10:56:37;10:56:38;[emote:5747912:collectiblesuwu];[emote:5747912:collectiblesuwu];partial_or_unverified
+kick;MaryDanttas;vovo_smith;122697246;c5e5d55a9b05619825f5;7c378a3c925bf014aaea;igual;1.0;2;1;10:56:37;10:56:38;[emote:5747912:collectiblesuwu];[emote:5747912:collectiblesuwu];partial_or_unverified
+kick;MaryDanttas;vovo_smith;122697246;c5e5d55a9b05619825f5;28a6c38a61c0a6f6a8c1;igual;1.0;3;101;10:56:37;12:59:42;[emote:5747912:collectiblesuwu];[emote:5747912:collectiblesuwu];partial_or_unverified
+kick;MaryDanttas;vovo_smith;122697246;c5e5d55a9b05619825f5;113c2723938e0e17880e;igual;1.0;4;102;10:56:37;12:59:42;[emote:5747912:collectiblesuwu];[emote:5747912:collectiblesuwu];partial_or_unverified
+kick;MaryDanttas;vovo_smith;122697246;2d31eb0aa935cff3a3a6;7c378a3c925bf014aaea;igual;1.0;1;0;10:56:38;10:56:38;[emote:5747912:collectiblesuwu];[emote:5747912:collectiblesuwu];partial_or_unverified
+kick;MaryDanttas;vovo_smith;122697246;2d31eb0aa935cff3a3a6;28a6c38a61c0a6f6a8c1;igual;1.0;2;100;10:56:38;12:59:42;[emote:5747912:collectiblesuwu];[emote:5747912:collectiblesuwu];partial_or_unverified
+kick;MaryDanttas;vovo_smith;122697246;2d31eb0aa935cff3a3a6;113c2723938e0e17880e;igual;1.0;3;101;10:56:38;12:59:42;[emote:5747912:collectiblesuwu];[emote:5747912:collectiblesuwu];partial_or_unverified
+kick;MaryDanttas;vovo_smith;122697246;7c378a3c925bf014aaea;28a6c38a61c0a6f6a8c1;igual;1.0;1;99;10:56:38;12:59:42;[emote:5747912:collectiblesuwu];[emote:5747912:collectiblesuwu];partial_or_unverified
+kick;MaryDanttas;vovo_smith;122697246;7c378a3c925bf014aaea;113c2723938e0e17880e;igual;1.0;2;100;10:56:38;12:59:42;[emote:5747912:collectiblesuwu];[emote:5747912:collectiblesuwu];partial_or_unverified
+kick;MaryDanttas;vovo_smith;122697246;28a6c38a61c0a6f6a8c1;113c2723938e0e17880e;igual;1.0;1;0;12:59:42;12:59:42;[emote:5747912:collectiblesuwu];[emote:5747912:collectiblesuwu];partial_or_unverified
+kick;Mugao12;vovo_smith;122697246;afcd8d26c58ce148f0bd;2a5bbb6a67114c742281;igual;1.0;2;79;09:11:48;09:55:08;boraaaaaaaaa, to com voce hoje;boraaaaaaaaa, to com voce hoje;partial_or_unverified
+kick;Mugao12;vovo_smith;122697246;afcd8d26c58ce148f0bd;872b260935a7c18e175a;igual;1.0;3;95;09:11:48;10:10:30;boraaaaaaaaa, to com voce hoje;boraaaaaaaaa, to com voce hoje;partial_or_unverified
+kick;Mugao12;vovo_smith;122697246;ad498b8d10d4c575dab1;45c3ffb76cc16c8a4ec9;igual;1.0;3;54;09:35:58;10:31:13;vamo que vamo , live ta top;vamo que vamo , live ta top;partial_or_unverified
+kick;Mugao12;vovo_smith;122697246;ad498b8d10d4c575dab1;81e7de4b0c0d6ab69e47;igual;1.0;5;70;09:35:58;11:00:28;vamo que vamo , live ta top;vamo que vamo , live ta top;partial_or_unverified
+kick;Mugao12;vovo_smith;122697246;2a5bbb6a67114c742281;872b260935a7c18e175a;igual;1.0;1;15;09:55:08;10:10:30;boraaaaaaaaa, to com voce hoje;boraaaaaaaaa, to com voce hoje;partial_or_unverified
+kick;Mugao12;vovo_smith;122697246;45c3ffb76cc16c8a4ec9;81e7de4b0c0d6ab69e47;igual;1.0;2;15;10:31:13;11:00:28;vamo que vamo , live ta top;vamo que vamo , live ta top;partial_or_unverified
+kick;Mugao12;vovo_smith;122697246;45c3ffb76cc16c8a4ec9;b2e6b4dbb4d3a82994ad;igual;1.0;4;62;10:31:13;11:58:11;vamo que vamo , live ta top;vamo que vamo , live ta top;partial_or_unverified
+kick;Mugao12;vovo_smith;122697246;4adcbbb3094da02e5946;16c005e96f0a73efa9b7;igual;1.0;2;31;10:52:55;11:38:11;to de cantinho mas to aqui , bora pra cima que ta maneiro !;to de cantinho mas to aqui , bora pra cima que ta maneiro !;partial_or_unverified
+kick;Mugao12;vovo_smith;122697246;81e7de4b0c0d6ab69e47;b2e6b4dbb4d3a82994ad;igual;1.0;2;46;11:00:28;11:58:11;vamo que vamo , live ta top;vamo que vamo , live ta top;partial_or_unverified
+kick;Mugao12;vovo_smith;122697246;81e7de4b0c0d6ab69e47;5947ff84d60508ed2f37;igual;1.0;4;89;11:00:28;12:44:40;vamo que vamo , live ta top;vamo que vamo , live ta top;partial_or_unverified
+kick;Mugao12;vovo_smith;122697246;b2e6b4dbb4d3a82994ad;5947ff84d60508ed2f37;igual;1.0;2;42;11:58:11;12:44:40;vamo que vamo , live ta top;vamo que vamo , live ta top;partial_or_unverified
+kick;Mugao12;vovo_smith;122697246;1045d95c3f43b071b717;7a727a136091fa2c2270;igual;1.0;4;19;13:06:01;13:35:36;salve, live ta top dms, vamo que vamo;salve, live ta top dms, vamo que vamo;partial_or_unverified
+kick;Mugao12;vovo_smith;122697246;8e401c5f4a5c3ab3cfb8;d57116af917446f9adcb;igual;1.0;1;0;13:13:27;13:13:27;[emote:4055796:ODAJAM];[emote:4055796:ODAJAM];partial_or_unverified
+kick;Mugao12;vovo_smith;122697246;b2ee0d0f4192bf451695;abf91593506fe241baae;igual;1.0;1;18;13:57:41;14:21:48;to de cantinho mas to aqui , bora pra cima que ta maneiro !;to de cantinho mas to aqui , bora pra cima que ta maneiro !;partial_or_unverified
+kick;Mugao12;vovo_smith;122697246;b2ee0d0f4192bf451695;a0684e61c190e94b001a;igual;1.0;3;27;13:57:41;14:43:07;to de cantinho mas to aqui , bora pra cima que ta maneiro !;to de cantinho mas to aqui , bora pra cima que ta maneiro !;partial_or_unverified
+kick;Mugao12;vovo_smith;122697246;b2ee0d0f4192bf451695;fccda514e770a4f6869c;igual;1.0;5;50;13:57:41;15:00:28;to de cantinho mas to aqui , bora pra cima que ta maneiro !;to de cantinho mas to aqui , bora pra cima que ta maneiro !;partial_or_unverified
+kick;Mugao12;vovo_smith;122697246;abf91593506fe241baae;a0684e61c190e94b001a;igual;1.0;2;8;14:21:48;14:43:07;to de cantinho mas to aqui , bora pra cima que ta maneiro !;to de cantinho mas to aqui , bora pra cima que ta maneiro !;partial_or_unverified
+kick;Mugao12;vovo_smith;122697246;abf91593506fe241baae;fccda514e770a4f6869c;igual;1.0;4;31;14:21:48;15:00:28;to de cantinho mas to aqui , bora pra cima que ta maneiro !;to de cantinho mas to aqui , bora pra cima que ta maneiro !;partial_or_unverified
+kick;Mugao12;vovo_smith;122697246;a0684e61c190e94b001a;fccda514e770a4f6869c;igual;1.0;2;22;14:43:07;15:00:28;to de cantinho mas to aqui , bora pra cima que ta maneiro !;to de cantinho mas to aqui , bora pra cima que ta maneiro !;partial_or_unverified
+kick;Mugao12;vovo_smith;122697246;b5efc7c10c0f968ded1f;a79d3dfa83c23142e496;igual;1.0;2;14;15:00:28;15:23:40;boraaaaaaaaa, to com voce hoje;boraaaaaaaaa, to com voce hoje;partial_or_unverified
+kick;MrQuantumGames;vovo_smith;122697246;76f7a405f0d284d45694;f9b39a4b37870ef37eb9;igual;1.0;1;0;09:13:48;09:13:49;[emote:5748058:collectiblesChatting];[emote:5748058:collectiblesChatting];partial_or_unverified
+kick;vovo_smith;vovo_smith;122697246;b890f7abac035128c54b;4b84b116dd011c0beed3;igual;1.0;2;41;09:14:09;09:36:11;"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";partial_or_unverified
+kick;vovo_smith;vovo_smith;122697246;f3ab51582aae09be889c;5b64a652927edbb3744f;igual;1.0;3;41;09:21:41;09:51:11;"🔥 Seja SUB e concorra de 425 até 1250 títulos do setup 
+SUKUNA! 🐝🎮
+💛 Quanto mais títulos, maiores suas chances de ganhar esse setup insano!
+⚡ Sorteios AO VIVO durante a live — vem participar!
+
+https://setupdasorte.com/campanha/sukuna?&afiliado=SIEDOQ5ARS";"🔥 Seja SUB e concorra de 425 até 1250 títulos do setup 
+SUKUNA! 🐝🎮
+💛 Quanto mais títulos, maiores suas chances de ganhar esse setup insano!
+⚡ Sorteios AO VIVO durante a live — vem participar!
+
+https://setupdasorte.com/campanha/sukuna?&afiliado=SIEDOQ5ARS";partial_or_unverified
+kick;vovo_smith;vovo_smith;122697246;4b84b116dd011c0beed3;c795a9e485dcf0380133;igual;1.0;4;41;09:36:11;10:06:41;"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";partial_or_unverified
+kick;vovo_smith;vovo_smith;122697246;c795a9e485dcf0380133;141bb40e798be54dd970;igual;1.0;3;19;10:06:41;10:49:01;"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";partial_or_unverified
+kick;vovo_smith;vovo_smith;122697246;c795a9e485dcf0380133;82070c4d2706f5c76a21;igual;1.0;4;40;10:06:41;11:20:03;"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";partial_or_unverified
+kick;vovo_smith;vovo_smith;122697246;141bb40e798be54dd970;82070c4d2706f5c76a21;igual;1.0;1;20;10:49:01;11:20:03;"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";partial_or_unverified
+kick;vovo_smith;vovo_smith;122697246;141bb40e798be54dd970;907fe91b9c3a1e3153e5;igual;1.0;3;40;10:49:01;11:43:32;"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";partial_or_unverified
+kick;vovo_smith;vovo_smith;122697246;82070c4d2706f5c76a21;907fe91b9c3a1e3153e5;igual;1.0;2;19;11:20:03;11:43:32;"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";partial_or_unverified
+kick;vovo_smith;vovo_smith;122697246;82070c4d2706f5c76a21;ef0210dea0d26c275a05;igual;1.0;5;82;11:20:03;12:49:37;"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";partial_or_unverified
+kick;vovo_smith;vovo_smith;122697246;907fe91b9c3a1e3153e5;ef0210dea0d26c275a05;igual;1.0;3;62;11:43:32;12:49:37;"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";partial_or_unverified
+kick;vovo_smith;vovo_smith;122697246;68cb6f8282912562b805;f79c4894ee9ab0ac79a6;igual;1.0;3;59;12:01:34;13:18:40;"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";partial_or_unverified
+kick;vovo_smith;vovo_smith;122697246;d813b5ebdbdec1e6e84d;72b536e29c186136b20b;igual;1.0;3;62;12:11:05;13:46:42;"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";partial_or_unverified
+kick;vovo_smith;vovo_smith;122697246;d813b5ebdbdec1e6e84d;a2f20536066a29c910d5;igual;1.0;4;83;12:11:05;14:16:00;"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";partial_or_unverified
+kick;vovo_smith;vovo_smith;122697246;f79c4894ee9ab0ac79a6;5d0a1c238b7cef647b2f;igual;1.0;3;63;13:18:40;14:50:37;"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";partial_or_unverified
+kick;vovo_smith;vovo_smith;122697246;72b536e29c186136b20b;a2f20536066a29c910d5;igual;1.0;1;20;13:46:42;14:16:00;"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";partial_or_unverified
+kick;vovo_smith;vovo_smith;122697246;00237677da3c94a194a6;9a37acd49d08ac4ff9c0;igual;1.0;1;20;15:03:49;15:33:01;"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";partial_or_unverified
+kick;vovo_smith;vovo_smith;122697246;00237677da3c94a194a6;91dcc0cd118e8cbf87fd;igual;1.0;2;41;15:03:49;16:07:34;"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";partial_or_unverified
+kick;vovo_smith;vovo_smith;122697246;00237677da3c94a194a6;7aed7514d9acbd31036b;parecida;0.8814;3;61;15:03:49;16:45:19;"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";partial_or_unverified
+kick;vovo_smith;vovo_smith;122697246;9a37acd49d08ac4ff9c0;91dcc0cd118e8cbf87fd;igual;1.0;1;20;15:33:01;16:07:34;"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";partial_or_unverified
+kick;vovo_smith;vovo_smith;122697246;9a37acd49d08ac4ff9c0;7aed7514d9acbd31036b;parecida;0.8814;2;40;15:33:01;16:45:19;"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";partial_or_unverified
+kick;vovo_smith;vovo_smith;122697246;91dcc0cd118e8cbf87fd;7aed7514d9acbd31036b;parecida;0.8814;1;19;16:07:34;16:45:19;"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";partial_or_unverified
+kick;capitanviolette;vovo_smith;122697246;f5bfd8eba53c836b88b8;6dc608238e1f357855bc;igual;1.0;1;0;09:16:56;09:16:56;[emote:4148144:catblobDance];[emote:4148144:catblobDance];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;df23b7e8715322669361;a8bf3c2dcb7cdd1f3624;igual;1.0;1;29;09:18:32;09:33:37;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;df23b7e8715322669361;87b20dfee6cc656c8820;igual;1.0;2;46;09:18:32;09:48:34;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;df23b7e8715322669361;6985a6e9b67fbcb12c36;igual;1.0;3;63;09:18:32;10:03:36;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;df23b7e8715322669361;95cd0256e71063a18d5c;igual;1.0;4;81;09:18:32;10:18:35;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;df23b7e8715322669361;cf70157f7b5cfc499189;igual;1.0;5;88;09:18:32;10:33:37;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;a8bf3c2dcb7cdd1f3624;87b20dfee6cc656c8820;igual;1.0;1;16;09:33:37;09:48:34;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;a8bf3c2dcb7cdd1f3624;6985a6e9b67fbcb12c36;igual;1.0;2;33;09:33:37;10:03:36;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;a8bf3c2dcb7cdd1f3624;95cd0256e71063a18d5c;igual;1.0;3;51;09:33:37;10:18:35;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;a8bf3c2dcb7cdd1f3624;cf70157f7b5cfc499189;igual;1.0;4;58;09:33:37;10:33:37;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;a8bf3c2dcb7cdd1f3624;cd6415d3df67db9de5ce;igual;1.0;5;62;09:33:37;10:48:37;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;87b20dfee6cc656c8820;6985a6e9b67fbcb12c36;igual;1.0;1;16;09:48:34;10:03:36;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;87b20dfee6cc656c8820;95cd0256e71063a18d5c;igual;1.0;2;34;09:48:34;10:18:35;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;87b20dfee6cc656c8820;cf70157f7b5cfc499189;igual;1.0;3;41;09:48:34;10:33:37;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;87b20dfee6cc656c8820;cd6415d3df67db9de5ce;igual;1.0;4;45;09:48:34;10:48:37;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;87b20dfee6cc656c8820;0b6ac2beb2c190b368b4;igual;1.0;5;55;09:48:34;11:03:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;6985a6e9b67fbcb12c36;95cd0256e71063a18d5c;igual;1.0;1;17;10:03:36;10:18:35;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;6985a6e9b67fbcb12c36;cf70157f7b5cfc499189;igual;1.0;2;24;10:03:36;10:33:37;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;6985a6e9b67fbcb12c36;cd6415d3df67db9de5ce;igual;1.0;3;28;10:03:36;10:48:37;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;6985a6e9b67fbcb12c36;0b6ac2beb2c190b368b4;igual;1.0;4;38;10:03:36;11:03:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;6985a6e9b67fbcb12c36;b3d45b0389f35a2ae881;igual;1.0;5;47;10:03:36;11:18:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;95cd0256e71063a18d5c;cf70157f7b5cfc499189;igual;1.0;1;6;10:18:35;10:33:37;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;95cd0256e71063a18d5c;cd6415d3df67db9de5ce;igual;1.0;2;10;10:18:35;10:48:37;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;95cd0256e71063a18d5c;0b6ac2beb2c190b368b4;igual;1.0;3;20;10:18:35;11:03:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;95cd0256e71063a18d5c;b3d45b0389f35a2ae881;igual;1.0;4;29;10:18:35;11:18:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;95cd0256e71063a18d5c;47288b0a28736fdb33f4;igual;1.0;5;34;10:18:35;11:33:34;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;cf70157f7b5cfc499189;cd6415d3df67db9de5ce;igual;1.0;1;3;10:33:37;10:48:37;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;cf70157f7b5cfc499189;0b6ac2beb2c190b368b4;igual;1.0;2;13;10:33:37;11:03:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;cf70157f7b5cfc499189;b3d45b0389f35a2ae881;igual;1.0;3;22;10:33:37;11:18:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;cf70157f7b5cfc499189;47288b0a28736fdb33f4;igual;1.0;4;27;10:33:37;11:33:34;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;cf70157f7b5cfc499189;459f40e8437d6fa3b985;igual;1.0;5;51;10:33:37;11:48:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;cd6415d3df67db9de5ce;0b6ac2beb2c190b368b4;igual;1.0;1;9;10:48:37;11:03:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;cd6415d3df67db9de5ce;b3d45b0389f35a2ae881;igual;1.0;2;18;10:48:37;11:18:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;cd6415d3df67db9de5ce;47288b0a28736fdb33f4;igual;1.0;3;23;10:48:37;11:33:34;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;cd6415d3df67db9de5ce;459f40e8437d6fa3b985;igual;1.0;4;47;10:48:37;11:48:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;cd6415d3df67db9de5ce;e0cc231064efa79db664;igual;1.0;5;66;10:48:37;12:03:32;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;0b6ac2beb2c190b368b4;b3d45b0389f35a2ae881;igual;1.0;1;8;11:03:33;11:18:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;0b6ac2beb2c190b368b4;47288b0a28736fdb33f4;igual;1.0;2;13;11:03:33;11:33:34;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;0b6ac2beb2c190b368b4;459f40e8437d6fa3b985;igual;1.0;3;37;11:03:33;11:48:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;0b6ac2beb2c190b368b4;e0cc231064efa79db664;igual;1.0;4;56;11:03:33;12:03:32;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;0b6ac2beb2c190b368b4;44f6967c5e3ef6cfa272;igual;1.0;5;79;11:03:33;12:18:36;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;b3d45b0389f35a2ae881;47288b0a28736fdb33f4;igual;1.0;1;4;11:18:33;11:33:34;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;b3d45b0389f35a2ae881;459f40e8437d6fa3b985;igual;1.0;2;28;11:18:33;11:48:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;b3d45b0389f35a2ae881;e0cc231064efa79db664;igual;1.0;3;47;11:18:33;12:03:32;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;b3d45b0389f35a2ae881;44f6967c5e3ef6cfa272;igual;1.0;4;70;11:18:33;12:18:36;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;b3d45b0389f35a2ae881;d45853397d1c9cbdee0b;igual;1.0;5;75;11:18:33;12:33:35;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;47288b0a28736fdb33f4;459f40e8437d6fa3b985;igual;1.0;1;23;11:33:34;11:48:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;47288b0a28736fdb33f4;e0cc231064efa79db664;igual;1.0;2;42;11:33:34;12:03:32;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;47288b0a28736fdb33f4;44f6967c5e3ef6cfa272;igual;1.0;3;65;11:33:34;12:18:36;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;47288b0a28736fdb33f4;d45853397d1c9cbdee0b;igual;1.0;4;70;11:33:34;12:33:35;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;47288b0a28736fdb33f4;a62cad8accdea7098605;igual;1.0;5;78;11:33:34;12:48:37;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;459f40e8437d6fa3b985;e0cc231064efa79db664;igual;1.0;1;18;11:48:33;12:03:32;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;459f40e8437d6fa3b985;44f6967c5e3ef6cfa272;igual;1.0;2;41;11:48:33;12:18:36;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;459f40e8437d6fa3b985;d45853397d1c9cbdee0b;igual;1.0;3;46;11:48:33;12:33:35;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;459f40e8437d6fa3b985;a62cad8accdea7098605;igual;1.0;4;54;11:48:33;12:48:37;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;459f40e8437d6fa3b985;3110d38cda238546c3b7;igual;1.0;5;62;11:48:33;13:03:37;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;e0cc231064efa79db664;44f6967c5e3ef6cfa272;igual;1.0;1;22;12:03:32;12:18:36;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;e0cc231064efa79db664;d45853397d1c9cbdee0b;igual;1.0;2;27;12:03:32;12:33:35;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;e0cc231064efa79db664;a62cad8accdea7098605;igual;1.0;3;35;12:03:32;12:48:37;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;e0cc231064efa79db664;3110d38cda238546c3b7;igual;1.0;4;43;12:03:32;13:03:37;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;e0cc231064efa79db664;6573d24c84c565a62700;igual;1.0;5;56;12:03:32;13:18:35;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;44f6967c5e3ef6cfa272;d45853397d1c9cbdee0b;igual;1.0;1;4;12:18:36;12:33:35;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;44f6967c5e3ef6cfa272;a62cad8accdea7098605;igual;1.0;2;12;12:18:36;12:48:37;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;44f6967c5e3ef6cfa272;3110d38cda238546c3b7;igual;1.0;3;20;12:18:36;13:03:37;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;44f6967c5e3ef6cfa272;6573d24c84c565a62700;igual;1.0;4;33;12:18:36;13:18:35;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;44f6967c5e3ef6cfa272;06f4eaa5e17aea37d2a5;igual;1.0;5;43;12:18:36;13:33:38;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;d45853397d1c9cbdee0b;a62cad8accdea7098605;igual;1.0;1;7;12:33:35;12:48:37;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;d45853397d1c9cbdee0b;3110d38cda238546c3b7;igual;1.0;2;15;12:33:35;13:03:37;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;d45853397d1c9cbdee0b;6573d24c84c565a62700;igual;1.0;3;28;12:33:35;13:18:35;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;d45853397d1c9cbdee0b;06f4eaa5e17aea37d2a5;igual;1.0;4;38;12:33:35;13:33:38;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;d45853397d1c9cbdee0b;6cb3db170e719d23addc;igual;1.0;5;53;12:33:35;13:48:35;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;a62cad8accdea7098605;3110d38cda238546c3b7;igual;1.0;1;7;12:48:37;13:03:37;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;a62cad8accdea7098605;6573d24c84c565a62700;igual;1.0;2;20;12:48:37;13:18:35;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;a62cad8accdea7098605;06f4eaa5e17aea37d2a5;igual;1.0;3;30;12:48:37;13:33:38;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;a62cad8accdea7098605;6cb3db170e719d23addc;igual;1.0;4;45;12:48:37;13:48:35;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;a62cad8accdea7098605;93ed2d9cd7e607e34813;igual;1.0;5;53;12:48:37;14:03:34;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;3110d38cda238546c3b7;6573d24c84c565a62700;igual;1.0;1;12;13:03:37;13:18:35;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;3110d38cda238546c3b7;06f4eaa5e17aea37d2a5;igual;1.0;2;22;13:03:37;13:33:38;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;3110d38cda238546c3b7;6cb3db170e719d23addc;igual;1.0;3;37;13:03:37;13:48:35;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;3110d38cda238546c3b7;93ed2d9cd7e607e34813;igual;1.0;4;45;13:03:37;14:03:34;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;3110d38cda238546c3b7;99bb22cda3d3ec1f1080;igual;1.0;5;60;13:03:37;14:18:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;6573d24c84c565a62700;06f4eaa5e17aea37d2a5;igual;1.0;1;9;13:18:35;13:33:38;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;6573d24c84c565a62700;6cb3db170e719d23addc;igual;1.0;2;24;13:18:35;13:48:35;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;6573d24c84c565a62700;93ed2d9cd7e607e34813;igual;1.0;3;32;13:18:35;14:03:34;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;6573d24c84c565a62700;99bb22cda3d3ec1f1080;igual;1.0;4;47;13:18:35;14:18:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;6573d24c84c565a62700;e62b08c941235dae9e7f;igual;1.0;5;53;13:18:35;14:33:36;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;06f4eaa5e17aea37d2a5;6cb3db170e719d23addc;igual;1.0;1;14;13:33:38;13:48:35;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;06f4eaa5e17aea37d2a5;93ed2d9cd7e607e34813;igual;1.0;2;22;13:33:38;14:03:34;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;06f4eaa5e17aea37d2a5;99bb22cda3d3ec1f1080;igual;1.0;3;37;13:33:38;14:18:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;06f4eaa5e17aea37d2a5;e62b08c941235dae9e7f;igual;1.0;4;43;13:33:38;14:33:36;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;06f4eaa5e17aea37d2a5;96e3389ea65588962a37;igual;1.0;5;51;13:33:38;14:48:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;6cb3db170e719d23addc;93ed2d9cd7e607e34813;igual;1.0;1;7;13:48:35;14:03:34;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;6cb3db170e719d23addc;99bb22cda3d3ec1f1080;igual;1.0;2;22;13:48:35;14:18:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;6cb3db170e719d23addc;e62b08c941235dae9e7f;igual;1.0;3;28;13:48:35;14:33:36;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;6cb3db170e719d23addc;96e3389ea65588962a37;igual;1.0;4;36;13:48:35;14:48:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;6cb3db170e719d23addc;19f8fe2d3593ffd6b21e;igual;1.0;5;58;13:48:35;15:03:36;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;93ed2d9cd7e607e34813;99bb22cda3d3ec1f1080;igual;1.0;1;14;14:03:34;14:18:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;93ed2d9cd7e607e34813;e62b08c941235dae9e7f;igual;1.0;2;20;14:03:34;14:33:36;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;93ed2d9cd7e607e34813;96e3389ea65588962a37;igual;1.0;3;28;14:03:34;14:48:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;93ed2d9cd7e607e34813;19f8fe2d3593ffd6b21e;igual;1.0;4;50;14:03:34;15:03:36;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;93ed2d9cd7e607e34813;b05b5a816400bdbc5131;igual;1.0;5;60;14:03:34;15:18:37;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;99bb22cda3d3ec1f1080;e62b08c941235dae9e7f;igual;1.0;1;5;14:18:33;14:33:36;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;99bb22cda3d3ec1f1080;96e3389ea65588962a37;igual;1.0;2;13;14:18:33;14:48:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;99bb22cda3d3ec1f1080;19f8fe2d3593ffd6b21e;igual;1.0;3;35;14:18:33;15:03:36;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;99bb22cda3d3ec1f1080;b05b5a816400bdbc5131;igual;1.0;4;45;14:18:33;15:18:37;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;99bb22cda3d3ec1f1080;fd4e6dbce973e5e1246a;igual;1.0;5;55;14:18:33;15:32:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;e62b08c941235dae9e7f;96e3389ea65588962a37;igual;1.0;1;7;14:33:36;14:48:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;e62b08c941235dae9e7f;19f8fe2d3593ffd6b21e;igual;1.0;2;29;14:33:36;15:03:36;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;e62b08c941235dae9e7f;b05b5a816400bdbc5131;igual;1.0;3;39;14:33:36;15:18:37;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;e62b08c941235dae9e7f;fd4e6dbce973e5e1246a;igual;1.0;4;49;14:33:36;15:32:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;e62b08c941235dae9e7f;687e61468f2e2fb7e4a9;igual;1.0;5;61;14:33:36;15:47:38;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;96e3389ea65588962a37;19f8fe2d3593ffd6b21e;igual;1.0;1;21;14:48:33;15:03:36;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;96e3389ea65588962a37;b05b5a816400bdbc5131;igual;1.0;2;31;14:48:33;15:18:37;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;96e3389ea65588962a37;fd4e6dbce973e5e1246a;igual;1.0;3;41;14:48:33;15:32:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;96e3389ea65588962a37;687e61468f2e2fb7e4a9;igual;1.0;4;53;14:48:33;15:47:38;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;96e3389ea65588962a37;c2e9033aa50b0a744d10;igual;1.0;5;58;14:48:33;16:02:34;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;19f8fe2d3593ffd6b21e;b05b5a816400bdbc5131;igual;1.0;1;9;15:03:36;15:18:37;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;19f8fe2d3593ffd6b21e;fd4e6dbce973e5e1246a;igual;1.0;2;19;15:03:36;15:32:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;19f8fe2d3593ffd6b21e;687e61468f2e2fb7e4a9;igual;1.0;3;31;15:03:36;15:47:38;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;19f8fe2d3593ffd6b21e;c2e9033aa50b0a744d10;igual;1.0;4;36;15:03:36;16:02:34;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;19f8fe2d3593ffd6b21e;a29e12ef052bb9d98ceb;igual;1.0;5;44;15:03:36;16:17:38;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;b05b5a816400bdbc5131;fd4e6dbce973e5e1246a;igual;1.0;1;9;15:18:37;15:32:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;b05b5a816400bdbc5131;687e61468f2e2fb7e4a9;igual;1.0;2;21;15:18:37;15:47:38;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;b05b5a816400bdbc5131;c2e9033aa50b0a744d10;igual;1.0;3;26;15:18:37;16:02:34;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;b05b5a816400bdbc5131;a29e12ef052bb9d98ceb;igual;1.0;4;34;15:18:37;16:17:38;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;b05b5a816400bdbc5131;0a8036bdeea8988da815;igual;1.0;5;45;15:18:37;16:32:37;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;fd4e6dbce973e5e1246a;687e61468f2e2fb7e4a9;igual;1.0;1;11;15:32:33;15:47:38;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;fd4e6dbce973e5e1246a;c2e9033aa50b0a744d10;igual;1.0;2;16;15:32:33;16:02:34;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;fd4e6dbce973e5e1246a;a29e12ef052bb9d98ceb;igual;1.0;3;24;15:32:33;16:17:38;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;fd4e6dbce973e5e1246a;0a8036bdeea8988da815;igual;1.0;4;35;15:32:33;16:32:37;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;fd4e6dbce973e5e1246a;a8ea910dce06adafd71b;igual;1.0;5;46;15:32:33;16:47:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;687e61468f2e2fb7e4a9;c2e9033aa50b0a744d10;igual;1.0;1;4;15:47:38;16:02:34;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;687e61468f2e2fb7e4a9;a29e12ef052bb9d98ceb;igual;1.0;2;12;15:47:38;16:17:38;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;687e61468f2e2fb7e4a9;0a8036bdeea8988da815;igual;1.0;3;23;15:47:38;16:32:37;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;687e61468f2e2fb7e4a9;a8ea910dce06adafd71b;igual;1.0;4;34;15:47:38;16:47:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;687e61468f2e2fb7e4a9;e4edb038ee4e5bd35905;igual;1.0;5;38;15:47:38;17:02:35;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;c2e9033aa50b0a744d10;a29e12ef052bb9d98ceb;igual;1.0;1;7;16:02:34;16:17:38;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;c2e9033aa50b0a744d10;0a8036bdeea8988da815;igual;1.0;2;18;16:02:34;16:32:37;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;c2e9033aa50b0a744d10;a8ea910dce06adafd71b;igual;1.0;3;29;16:02:34;16:47:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;c2e9033aa50b0a744d10;e4edb038ee4e5bd35905;igual;1.0;4;33;16:02:34;17:02:35;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;a29e12ef052bb9d98ceb;0a8036bdeea8988da815;igual;1.0;1;10;16:17:38;16:32:37;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;a29e12ef052bb9d98ceb;a8ea910dce06adafd71b;igual;1.0;2;21;16:17:38;16:47:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;a29e12ef052bb9d98ceb;e4edb038ee4e5bd35905;igual;1.0;3;25;16:17:38;17:02:35;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;0a8036bdeea8988da815;a8ea910dce06adafd71b;igual;1.0;1;10;16:32:37;16:47:33;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;0a8036bdeea8988da815;e4edb038ee4e5bd35905;igual;1.0;2;14;16:32:37;17:02:35;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;Fagames;vovo_smith;122697246;a8ea910dce06adafd71b;e4edb038ee4e5bd35905;igual;1.0;1;3;16:47:33;17:02:35;pra cima! [emote:5748054:collectiblesClap];pra cima! [emote:5748054:collectiblesClap];partial_or_unverified
+kick;SraDori;vovo_smith;122697246;ac2832cb25e07e0d3589;0e529d5e4f86aefdcfbc;igual;1.0;4;42;11:45:51;12:14:10;[emote:5747936:collectiblesWICKED];[emote:5747936:collectiblesWICKED];partial_or_unverified
+kick;SraDori;vovo_smith;122697246;e942a7294130ffa76d0d;6a2a504ddc47d597ead3;igual;1.0;3;161;12:14:10;16:07:26;[emote:5748042:collectiblesAAAA];[emote:5748042:collectiblesAAAA];partial_or_unverified
+kick;Block37;vovo_smith;122697246;4d6ae9443d1718b51f91;6275aeca5f6e2f6d6028;igual;1.0;2;35;09:49:12;10:22:23;happy day my friend [emote:4389536:theblock37up];happy day my friend [emote:4389536:theblock37up];partial_or_unverified
+kick;Touhhou;vovo_smith;122697246;24cc01ffb7b531e841d2;85d516b9da3edd0e0d24;igual;1.0;1;0;09:50:48;09:50:48;[emote:5748120:collectiblesGG];[emote:5748120:collectiblesGG];partial_or_unverified
+kick;Touhhou;vovo_smith;122697246;24cc01ffb7b531e841d2;3a862e25663d93ee792f;igual;1.0;2;1;09:50:48;09:50:48;[emote:5748120:collectiblesGG];[emote:5748120:collectiblesGG];partial_or_unverified
+kick;Touhhou;vovo_smith;122697246;85d516b9da3edd0e0d24;3a862e25663d93ee792f;igual;1.0;1;0;09:50:48;09:50:48;[emote:5748120:collectiblesGG];[emote:5748120:collectiblesGG];partial_or_unverified
+kick;LEDtheGOAT;vovo_smith;122697246;962c44470b724c2b55b9;c284eea7bd7e191a7f46;igual;1.0;1;4;10:10:38;10:17:13;W;W;partial_or_unverified
+kick;LEDtheGOAT;vovo_smith;122697246;962c44470b724c2b55b9;3e442003341fdad39a44;igual;1.0;2;51;10:10:38;11:38:27;W;W;partial_or_unverified
+kick;LEDtheGOAT;vovo_smith;122697246;c284eea7bd7e191a7f46;3e442003341fdad39a44;igual;1.0;1;46;10:17:13;11:38:27;W;W;partial_or_unverified
+kick;LEDtheGOAT;vovo_smith;122697246;353a77c2042e52ac2d78;dd3acc024a14194307e0;igual;1.0;4;65;12:10:46;13:52:11;[emote:2004084:ledthegoatW][emote:4189826:ledthegoatVibes];[emote:2004084:ledthegoatW][emote:4189826:ledthegoatVibes];partial_or_unverified
+kick;LEDtheGOAT;vovo_smith;122697246;353a77c2042e52ac2d78;2ab88c26707618124f6f;igual;1.0;5;71;12:10:46;13:59:06;[emote:2004084:ledthegoatW][emote:4189826:ledthegoatVibes];[emote:2004084:ledthegoatW][emote:4189826:ledthegoatVibes];partial_or_unverified
+kick;LEDtheGOAT;vovo_smith;122697246;dd3acc024a14194307e0;2ab88c26707618124f6f;igual;1.0;1;5;13:52:11;13:59:06;[emote:2004084:ledthegoatW][emote:4189826:ledthegoatVibes];[emote:2004084:ledthegoatW][emote:4189826:ledthegoatVibes];partial_or_unverified
+kick;Trovinho;vovo_smith;122697246;24ad1c92c7a7239a6c7c;24aa6aa28147452184f1;igual;1.0;3;28;10:05:00;10:54:41;[emote:39251:beeBobble];[emote:39251:beeBobble];partial_or_unverified
+kick;Trovinho;vovo_smith;122697246;1530dc28a59c1b5503a9;abd7ce54421258762436;igual;1.0;5;106;11:37:49;13:42:54;[emote:37218:Clap];[emote:37218:Clap];partial_or_unverified
+kick;Trovinho;vovo_smith;122697246;eec6b098b34f0bfb7c30;6d1f54833749513e0b38;igual;1.0;1;57;11:38:01;12:20:11;[emote:5748006:collectiblesGoldenRT];[emote:5748006:collectiblesGoldenRT];partial_or_unverified
+kick;ErenLore;vovo_smith;122697246;2647ee811d27c319a1f0;9fae959fdc9091bc953d;igual;1.0;2;235;11:19:48;16:23:40;[emote:39402:Flowie],[emote:4578562:ErenLoreW];[emote:39402:Flowie],[emote:4578562:ErenLoreW];partial_or_unverified
+kick;eMbappedy;vovo_smith;122697246;878f99be71c6c979c7a1;cd23f3da8b46d08bda2d;igual;1.0;2;149;11:32:59;14:21:11;Só assistindo, curto demais.;Só assistindo, curto demais.;partial_or_unverified
+kick;valpink;vovo_smith;122697246;4cbd9142bce22594e4e3;39693321ed424dae69cd;igual;1.0;1;0;11:35:59;11:35:59;[emote:4050203:valpinklove2];[emote:4050203:valpinklove2];partial_or_unverified
+kick;valpink;vovo_smith;122697246;4cbd9142bce22594e4e3;a8daa1314240821e2f15;igual;1.0;2;1;11:35:59;11:36:00;[emote:4050203:valpinklove2];[emote:4050203:valpinklove2];partial_or_unverified
+kick;valpink;vovo_smith;122697246;39693321ed424dae69cd;a8daa1314240821e2f15;igual;1.0;1;0;11:35:59;11:36:00;[emote:4050203:valpinklove2];[emote:4050203:valpinklove2];partial_or_unverified
+kick;xxgoyard;vovo_smith;122697246;e8ba79cc4425ed026e14;f05a71bc0960e7397752;igual;1.0;3;2;11:52:03;11:52:03;[emote:1730752:emojiAngel];[emote:1730752:emojiAngel];partial_or_unverified
+kick;xxgoyard;vovo_smith;122697246;f8e31444c8ef2debed51;f64dea88ae7671874cd0;igual;1.0;1;0;11:52:03;11:52:03;[emote:1730754:emojiAwake];[emote:1730754:emojiAwake];partial_or_unverified
+kick;xxgoyard;vovo_smith;122697246;f8e31444c8ef2debed51;dabe42535d408284fe60;igual;1.0;3;2;11:52:03;11:52:03;[emote:1730754:emojiAwake];[emote:1730754:emojiAwake];partial_or_unverified
+kick;xxgoyard;vovo_smith;122697246;f8e31444c8ef2debed51;f21cdfc6d226a5290d61;igual;1.0;5;93;11:52:03;13:46:36;[emote:1730754:emojiAwake];[emote:1730754:emojiAwake];partial_or_unverified
+kick;xxgoyard;vovo_smith;122697246;f64dea88ae7671874cd0;dabe42535d408284fe60;igual;1.0;2;1;11:52:03;11:52:03;[emote:1730754:emojiAwake];[emote:1730754:emojiAwake];partial_or_unverified
+kick;xxgoyard;vovo_smith;122697246;f64dea88ae7671874cd0;f21cdfc6d226a5290d61;igual;1.0;4;92;11:52:03;13:46:36;[emote:1730754:emojiAwake];[emote:1730754:emojiAwake];partial_or_unverified
+kick;xxgoyard;vovo_smith;122697246;dabe42535d408284fe60;f21cdfc6d226a5290d61;igual;1.0;2;90;11:52:03;13:46:36;[emote:1730754:emojiAwake];[emote:1730754:emojiAwake];partial_or_unverified
+kick;xxgoyard;vovo_smith;122697246;dabe42535d408284fe60;f9298feba8ebcef32666;igual;1.0;5;93;11:52:03;13:46:37;[emote:1730754:emojiAwake];[emote:1730754:emojiAwake];partial_or_unverified
+kick;xxgoyard;vovo_smith;122697246;e7a940993f13c0d5df85;594ced53b2122233775c;igual;1.0;3;2;13:46:36;13:46:37;[emote:1730753:emojiAngry];[emote:1730753:emojiAngry];partial_or_unverified
+kick;xxgoyard;vovo_smith;122697246;f21cdfc6d226a5290d61;f9298feba8ebcef32666;igual;1.0;3;2;13:46:36;13:46:37;[emote:1730754:emojiAwake];[emote:1730754:emojiAwake];partial_or_unverified
+kick;BHZAOO;vovo_smith;122697246;1ed9094ab70dec4695e1;74df28f0d3ea7496861a;igual;1.0;1;0;11:58:49;11:58:49;[emote:5748050:collectiblesBLABBERING];[emote:5748050:collectiblesBLABBERING];partial_or_unverified
+kick;Lunaldoo;vovo_smith;122697246;00b51ec58ec7387ac922;430645db8158627d9bb3;igual;1.0;1;41;11:59:38;12:48:08;Joguinho bom esse ai em meu brother;Joguinho bom esse ai em meu brother;partial_or_unverified
+kick;Lunaldoo;vovo_smith;122697246;1b32c09a5064e46b2266;1a091467f9b4854991ef;igual;1.0;1;44;14:32:16;15:25:51;Fala amigo, vai dar uma esticada na livezinha hoje ?;Fala amigo, vai dar uma esticada na livezinha hoje ?;partial_or_unverified
+kick;XankuGaming;vovo_smith;122697246;51ba8c11d239af990bc7;3270e9fc3b741a888b7f;igual;1.0;2;55;12:34:54;13:55:26;[emote:5748078:collectiblesNOOOO];[emote:5748078:collectiblesNOOOO];partial_or_unverified
+kick;XankuGaming;vovo_smith;122697246;10c34eb2feca15d56c85;d3e41b68a2092b54feae;igual;1.0;2;55;12:35:00;13:55:32;[emote:5748106:collectiblesbye];[emote:5748106:collectiblesbye];partial_or_unverified
+kick;velhogamerfps;vovo_smith;122697246;4dab8c382067ab0dc0ed;c730b45859d98abb5415;igual;1.0;1;0;12:08:20;12:08:29;[emote:37230:POLICE];[emote:37230:POLICE];partial_or_unverified
+kick;velhogamerfps;vovo_smith;122697246;9dc6f45cd4e068e663dc;4e651cd1c890f64effda;igual;1.0;1;0;13:44:40;13:44:40;[emote:5748063:collectiblesFIRE];[emote:5748063:collectiblesFIRE];partial_or_unverified
+kick;velhogamerfps;vovo_smith;122697246;4e651cd1c890f64effda;e4fe803f00030eb3f5bc;igual;1.0;5;113;13:44:40;16:22:12;[emote:5748063:collectiblesFIRE];[emote:5748063:collectiblesFIRE];partial_or_unverified
+kick;velhogamerfps;vovo_smith;122697246;52d2dcaf33120b5628c4;9a861eebf459d34a6b7a;igual;1.0;1;6;16:06:49;16:22:12;[emote:37236:ThisIsFine];[emote:37236:ThisIsFine];partial_or_unverified
+kick;luffyredd;vovo_smith;122697246;ddfcfce4d228b19d03a2;edac23f9e8e94c17a204;igual;1.0;1;0;12:45:29;12:45:30;[emote:5748040:collectibleswidepeepoSmile];[emote:5748040:collectibleswidepeepoSmile];partial_or_unverified
+kick;KELSAN_100;vovo_smith;122697246;cbc4234191b28d7d8a2a;ae1ce86787aeae9a950d;igual;1.0;1;0;12:55:46;12:55:46;[emote:5748006:collectiblesGoldenRT];[emote:5748006:collectiblesGoldenRT];partial_or_unverified
+kick;KELSAN_100;vovo_smith;122697246;cbc4234191b28d7d8a2a;ba2e6ed5d148050c05bc;igual;1.0;2;5;12:55:46;13:05:03;[emote:5748006:collectiblesGoldenRT];[emote:5748006:collectiblesGoldenRT];partial_or_unverified
+kick;KELSAN_100;vovo_smith;122697246;cbc4234191b28d7d8a2a;341afb872e2e135df2fd;igual;1.0;3;6;12:55:46;13:05:03;[emote:5748006:collectiblesGoldenRT];[emote:5748006:collectiblesGoldenRT];partial_or_unverified
+kick;KELSAN_100;vovo_smith;122697246;ae1ce86787aeae9a950d;ba2e6ed5d148050c05bc;igual;1.0;1;4;12:55:46;13:05:03;[emote:5748006:collectiblesGoldenRT];[emote:5748006:collectiblesGoldenRT];partial_or_unverified
+kick;KELSAN_100;vovo_smith;122697246;ae1ce86787aeae9a950d;341afb872e2e135df2fd;igual;1.0;2;5;12:55:46;13:05:03;[emote:5748006:collectiblesGoldenRT];[emote:5748006:collectiblesGoldenRT];partial_or_unverified
+kick;KELSAN_100;vovo_smith;122697246;ba2e6ed5d148050c05bc;341afb872e2e135df2fd;igual;1.0;1;0;13:05:03;13:05:03;[emote:5748006:collectiblesGoldenRT];[emote:5748006:collectiblesGoldenRT];partial_or_unverified
+kick;KELSAN_100;vovo_smith;122697246;dde91010c858cdf87e5d;3ed3255a789eb24dfaf2;igual;1.0;1;0;14:35:26;14:35:26;[emote:5747997:collectiblesGoldenCLAP];[emote:5747997:collectiblesGoldenCLAP];partial_or_unverified
+kick;KELSAN_100;vovo_smith;122697246;dde91010c858cdf87e5d;e07bf74218103ca040dc;igual;1.0;2;29;14:35:26;15:05:55;[emote:5747997:collectiblesGoldenCLAP];[emote:5747997:collectiblesGoldenCLAP];partial_or_unverified
+kick;KELSAN_100;vovo_smith;122697246;dde91010c858cdf87e5d;08077be323393eb711fa;igual;1.0;3;30;14:35:26;15:05:55;[emote:5747997:collectiblesGoldenCLAP];[emote:5747997:collectiblesGoldenCLAP];partial_or_unverified
+kick;KELSAN_100;vovo_smith;122697246;3ed3255a789eb24dfaf2;e07bf74218103ca040dc;igual;1.0;1;28;14:35:26;15:05:55;[emote:5747997:collectiblesGoldenCLAP];[emote:5747997:collectiblesGoldenCLAP];partial_or_unverified
+kick;KELSAN_100;vovo_smith;122697246;3ed3255a789eb24dfaf2;08077be323393eb711fa;igual;1.0;2;29;14:35:26;15:05:55;[emote:5747997:collectiblesGoldenCLAP];[emote:5747997:collectiblesGoldenCLAP];partial_or_unverified
+kick;KELSAN_100;vovo_smith;122697246;e07bf74218103ca040dc;08077be323393eb711fa;igual;1.0;1;0;15:05:55;15:05:55;[emote:5747997:collectiblesGoldenCLAP];[emote:5747997:collectiblesGoldenCLAP];partial_or_unverified
+kick;DanielJoga;vovo_smith;122697246;3408f4ee04759b64fb82;ea46f3b2a00ed5009099;igual;1.0;2;1;13:12:51;13:12:51;[emote:5748082:collectiblesOMEGADANCE];[emote:5748082:collectiblesOMEGADANCE];partial_or_unverified
+kick;DanielJoga;vovo_smith;122697246;3408f4ee04759b64fb82;6a9c6024176092de2488;igual;1.0;5;48;13:12:51;14:15:03;[emote:5748082:collectiblesOMEGADANCE];[emote:5748082:collectiblesOMEGADANCE];partial_or_unverified
+kick;DanielJoga;vovo_smith;122697246;7a31fdfd7068f39ef34f;07d00a8afbc2caefa2ae;igual;1.0;2;45;13:12:51;14:15:03;[emote:5747986:collectiblespepoHmm];[emote:5747986:collectiblespepoHmm];partial_or_unverified
+kick;DanielJoga;vovo_smith;122697246;7a31fdfd7068f39ef34f;456d3b65757588dbac3d;igual;1.0;3;46;13:12:51;14:15:03;[emote:5747986:collectiblespepoHmm];[emote:5747986:collectiblespepoHmm];partial_or_unverified
+kick;DanielJoga;vovo_smith;122697246;7a31fdfd7068f39ef34f;c82e018840dc16674895;igual;1.0;5;78;13:12:51;14:53:32;[emote:5747986:collectiblespepoHmm];[emote:5747986:collectiblespepoHmm];partial_or_unverified
+kick;DanielJoga;vovo_smith;122697246;ea46f3b2a00ed5009099;6a9c6024176092de2488;igual;1.0;3;46;13:12:51;14:15:03;[emote:5748082:collectiblesOMEGADANCE];[emote:5748082:collectiblesOMEGADANCE];partial_or_unverified
+kick;DanielJoga;vovo_smith;122697246;07d00a8afbc2caefa2ae;456d3b65757588dbac3d;igual;1.0;1;0;14:15:03;14:15:03;[emote:5747986:collectiblespepoHmm];[emote:5747986:collectiblespepoHmm];partial_or_unverified
+kick;DanielJoga;vovo_smith;122697246;07d00a8afbc2caefa2ae;c82e018840dc16674895;igual;1.0;3;32;14:15:03;14:53:32;[emote:5747986:collectiblespepoHmm];[emote:5747986:collectiblespepoHmm];partial_or_unverified
+kick;DanielJoga;vovo_smith;122697246;07d00a8afbc2caefa2ae;e10284b5d5bfe67a6f70;igual;1.0;4;33;14:15:03;14:53:32;[emote:5747986:collectiblespepoHmm];[emote:5747986:collectiblespepoHmm];partial_or_unverified
+kick;DanielJoga;vovo_smith;122697246;456d3b65757588dbac3d;c82e018840dc16674895;igual;1.0;2;31;14:15:03;14:53:32;[emote:5747986:collectiblespepoHmm];[emote:5747986:collectiblespepoHmm];partial_or_unverified
+kick;DanielJoga;vovo_smith;122697246;456d3b65757588dbac3d;e10284b5d5bfe67a6f70;igual;1.0;3;32;14:15:03;14:53:32;[emote:5747986:collectiblespepoHmm];[emote:5747986:collectiblespepoHmm];partial_or_unverified
+kick;DanielJoga;vovo_smith;122697246;6a9c6024176092de2488;bac53bdfc5927bb7339f;igual;1.0;3;32;14:15:03;14:53:32;[emote:5748082:collectiblesOMEGADANCE];[emote:5748082:collectiblesOMEGADANCE];partial_or_unverified
+kick;DanielJoga;vovo_smith;122697246;c82e018840dc16674895;e10284b5d5bfe67a6f70;igual;1.0;1;0;14:53:32;14:53:32;[emote:5747986:collectiblespepoHmm];[emote:5747986:collectiblespepoHmm];partial_or_unverified
+kick;Gokublackbrgamer;vovo_smith;122697246;aa8d8a2e8014277e5033;9f2ec25099a62c229997;igual;1.0;1;86;14:27:20;16:29:26;Boa tarde! só vitoria;Boa tarde! só vitoria;partial_or_unverified
+kick;Atixlive;vovo_smith;122697246;6005b8d9f2bcc4c0692c;62ea11dec1fe1f3b7313;igual;1.0;1;0;16:23:43;16:23:43;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];partial_or_unverified
+kick;WyzeLives;vovo_smith;122697246;eb70b85bb06a22bcf173;1480e60769086fcd992f;igual;1.0;1;15;16:37:20;17:07:35;salveeeee;salveeeee;partial_or_unverified
+kick;Dkzera;vovo_smith;122697246;b80b040f9d5023a53f38;da6d809598e2406df525;igual;1.0;1;0;16:51:43;16:51:45;[emote:5747997:collectiblesGoldenCLAP];[emote:5747997:collectiblesGoldenCLAP];partial_or_unverified

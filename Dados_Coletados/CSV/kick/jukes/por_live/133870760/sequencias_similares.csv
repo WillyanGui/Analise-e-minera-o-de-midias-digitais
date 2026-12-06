@@ -1,0 +1,4 @@
+﻿plataforma;usuario;canal;id_live;id_ancora;id_seguinte;tipo_comparacao;similaridade;distancia_mensagens_usuario;mensagens_intercaladas_chat;horario_ancora;horario_seguinte;frase_ancora;frase_seguinte;cobertura_chat
+kick;theNinjayago;jukes;133870760;e4ad9865e8af04a28ae8;32a8ccaf8d43d59dc900;igual;1.0;1;0;16:18:58;16:18:59;PORRA BOB PQ NAO TIRA ESSE GATO NA INTERNET AI ??;PORRA BOB PQ NAO TIRA ESSE GATO NA INTERNET AI ??;partial_or_unverified
+kick;theNinjayago;jukes;133870760;e4ad9865e8af04a28ae8;4f5b8d066e11b205d4bc;igual;1.0;2;1;16:18:58;16:18:59;PORRA BOB PQ NAO TIRA ESSE GATO NA INTERNET AI ??;PORRA BOB PQ NAO TIRA ESSE GATO NA INTERNET AI ??;partial_or_unverified
+kick;theNinjayago;jukes;133870760;32a8ccaf8d43d59dc900;4f5b8d066e11b205d4bc;igual;1.0;1;0;16:18:59;16:18:59;PORRA BOB PQ NAO TIRA ESSE GATO NA INTERNET AI ??;PORRA BOB PQ NAO TIRA ESSE GATO NA INTERNET AI ??;partial_or_unverified

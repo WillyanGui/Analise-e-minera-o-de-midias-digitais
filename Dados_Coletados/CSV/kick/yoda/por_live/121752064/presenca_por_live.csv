@@ -1,0 +1,8 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;iBunny52;yoda;121752064;2026-08-11T16:05:00+00:00;2026-08-12T00:38:00+00:00;2;20:30:43;20:30:54;1;6;1;NAO;partial_or_unverified
+kick;johferreira;yoda;121752064;2026-08-11T16:05:00+00:00;2026-08-12T00:38:00+00:00;1;20:30:43;20:30:43;2;2;1;NAO;partial_or_unverified
+kick;Crisdtk;yoda;121752064;2026-08-11T16:05:00+00:00;2026-08-12T00:38:00+00:00;2;20:30:47;20:31:04;3;7;1;NAO;partial_or_unverified
+kick;haasapenas;yoda;121752064;2026-08-11T16:05:00+00:00;2026-08-12T00:38:00+00:00;2;20:30:49;20:30:52;4;5;1;NAO;partial_or_unverified
+kick;lKinectl;yoda;121752064;2026-08-11T16:05:00+00:00;2026-08-12T00:38:00+00:00;1;20:31:14;20:31:14;8;8;1;NAO;partial_or_unverified
+kick;Fossabot;yoda;121752064;2026-08-11T16:05:00+00:00;2026-08-12T00:38:00+00:00;1;20:33:08;20:33:08;9;9;1;NAO;partial_or_unverified
+kick;Pinneco;yoda;121752064;2026-08-11T16:05:00+00:00;2026-08-12T00:38:00+00:00;1;20:34:34;20:34:34;10;10;1;NAO;partial_or_unverified

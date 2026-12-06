@@ -1,0 +1,5 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+twitch;arianegbar;gaules;318929329780;2026-09-01T16:50:21+00:00;2026-09-02T11:30:07+00:00;1;06:57:38;06:57:38;1;1;1;NAO;partial_or_unverified
+twitch;fherdinando;gaules;318929329780;2026-09-01T16:50:21+00:00;2026-09-02T11:30:07+00:00;3;06:57:40;07:30:10;2;10;3;NAO;partial_or_unverified
+twitch;Gaules;gaules;318929329780;2026-09-01T16:50:21+00:00;2026-09-02T11:30:07+00:00;5;06:57:41;07:25:25;3;9;2;NAO;partial_or_unverified
+twitch;tomzinho_ets2;gaules;318929329780;2026-09-01T16:50:21+00:00;2026-09-02T11:30:07+00:00;1;07:23:17;07:23:17;6;6;1;NAO;partial_or_unverified

@@ -1,0 +1,3 @@
+﻿plataforma;usuario;canal;id_live;id_ancora;id_seguinte;tipo_comparacao;similaridade;distancia_mensagens_usuario;mensagens_intercaladas_chat;horario_ancora;horario_seguinte;frase_ancora;frase_seguinte;cobertura_chat
+kick;Barko19;vovo_smith;126586794;915291fd84f8168417fd;5f43e242a65ad2ed3469;parecida;0.8657;2;34;09:14:15;09:26:32;Oi vovo smith, o que tá rolando?;vovo smith no ar, o que tá rolando?;partial_or_unverified
+kick;SonicVei;vovo_smith;126586794;927c8b729fdba71f0e77;f3acb1cdb9cd0c6ba94f;igual;1.0;2;95;09:00:06;09:30:05;[emote:5748003:collectiblesGoldenLULW];[emote:5748003:collectiblesGoldenLULW];partial_or_unverified

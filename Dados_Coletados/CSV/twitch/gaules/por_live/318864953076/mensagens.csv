@@ -1,0 +1,21 @@
+﻿plataforma;usuario;canal;id_live;id_mensagem;ordem_cronologica;horario_exibido;janela_5min;conteudo;tipo_mensagem;repetiu_na_mesma_live;ocorrencias_usuario_na_live;texto_repetido_no_chat_da_live;usuarios_com_mesmo_texto_na_live;repetiu_em_outras_lives;ocorrencias_usuario_total;id_frase;inicio_live_utc;data_completa_mensagem_utc;timestamp_status;cobertura_chat;badges;emotes;ordem_fonte;periodo_7d;periodo_30d;periodo_90d
+twitch;Lanxaa;gaules;318864953076;8c82486a7de97c6373c9;1;12:07:27;12:05;"'@eredintw não
+";texto;NAO;1;NAO;1;;;cc7b6ab8ee4aec3f513a;2026-08-25T00:36:52+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;9;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;leopopoldo;gaules;318864953076;ce352c0a66a8ee09616d;2;12:14:08;12:10;"livepix.gg/leopoldin01  pix
+";texto;NAO;1;NAO;1;;;16f80feb72d007aba959;2026-08-25T00:36:52+00:00;;display_only;partial_or_unverified;;;8;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318864953076;ba91060c7c49c5db34ef;3;12:14:08;12:10;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;;;f839425730e6c5585e8b;2026-08-25T00:36:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Nightbot;gaules;318864953076;2e435c3edbff425684b5;4;12:14:09;12:10;"'@leopopoldo -> I'm only trying to help. [stop posting links] [warning]
+";texto;NAO;1;NAO;1;;;8d1bb249726f21af4a6f;2026-08-25T00:36:52+00:00;;display_only;partial_or_unverified;Moderator;;6;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318864953076;f8ff53055c8ee253a293;5;12:14:23;12:10;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;NAO;1;NAO;1;;;c2c284de4ffdf7bd8e70;2026-08-25T00:36:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Artorius_;gaules;318864953076;3b881671103d8c5aeaf8;6;12:21:06;12:20;"Maluco segue desde 2021 e inventa de so mandar o Pix...
+";texto;NAO;1;NAO;1;;;1f9014aea672832633c6;2026-08-25T00:36:52+00:00;;display_only;partial_or_unverified;;;4;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318864953076;121ed73ffda3fa6cc3dc;7;12:21:07;12:20;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;;;557401aef1b42bdfa8f0;2026-08-25T00:36:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Lanxaa;gaules;318864953076;3f7aa4e0bb00964f27cc;8;12:21:12;12:20;"'@Artorius_ loucura né
+";texto;NAO;1;NAO;1;;;25ec1954536d01664400;2026-08-25T00:36:52+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;2;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318864953076;96ac5494dd6d451d895d;9;12:21:24;12:20;"Confira os periféricos da Corsair https://corsairbr.short.gy/GaulesK70pro
+";texto;NAO;1;NAO;1;;;ff380a82858e1c3fc7e1;2026-08-25T00:36:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318864953076;0bae0742b08c851fb7b3;10;12:21:24;12:20;"https://www.g3x.gg -> Se torne Sócio Fundador do G3X, participe da criação do Centro de Treinamento do nosso time e garanta seu kit exclusivo! [emote:gaulesG3XFC]
+";texto;NAO;1;NAO;1;;;fbf91fb0531825a2153b;2026-08-25T00:36:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;gaulesG3XFC;0;INDEFINIDO;INDEFINIDO;INDEFINIDO

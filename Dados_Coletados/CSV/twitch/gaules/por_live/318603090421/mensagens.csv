@@ -1,0 +1,21 @@
+﻿plataforma;usuario;canal;id_live;id_mensagem;ordem_cronologica;horario_exibido;janela_5min;conteudo;tipo_mensagem;repetiu_na_mesma_live;ocorrencias_usuario_na_live;texto_repetido_no_chat_da_live;usuarios_com_mesmo_texto_na_live;repetiu_em_outras_lives;ocorrencias_usuario_total;id_frase;inicio_live_utc;data_completa_mensagem_utc;timestamp_status;cobertura_chat;badges;emotes;ordem_fonte;periodo_7d;periodo_30d;periodo_90d
+twitch;guutocps;gaules;318603090421;018fde11d718d37723ee;1;17:22:51;17:20;"'@0xCarva deve voltar com pz [emote::)]
+";texto;NAO;1;NAO;1;;;817e48dde70e5461598f;2026-08-02T03:20:58+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;:);9;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318603090421;992e611cbb9330514a1d;2;17:22:51;17:20;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;SIM;3;SIM;1;;;7be08941a3d02b4b6363;2026-08-02T03:20:58+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318603090421;0566b6ed037b045dfb90;3;17:22:51;17:20;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;SIM;3;SIM;1;;;7be08941a3d02b4b6363;2026-08-02T03:20:58+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318603090421;9c30d55b597b3a60c092;4;17:22:51;17:20;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;SIM;3;SIM;1;;;7be08941a3d02b4b6363;2026-08-02T03:20:58+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;0xCarva;gaules;318603090421;e6151084f5deedefe804;5;17:23:44;17:20;"voltou [emote:gaulesGod]
+";texto;SIM;2;SIM;1;;;a3171bbdc3d9993b34f4;2026-08-02T03:20:58+00:00;;display_only;partial_or_unverified;;gaulesGod;5;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;0xCarva;gaules;318603090421;30ebb2f71ff0f0b81271;6;17:23:44;17:20;"voltou [emote:gaulesGod]
+";texto;SIM;2;SIM;1;;;a3171bbdc3d9993b34f4;2026-08-02T03:20:58+00:00;;display_only;partial_or_unverified;;gaulesGod;4;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318603090421;de65657abe915ea32dfe;7;17:23:58;17:20;"COMUNIDADE OFICIAL AGON BY AOC! Entre no Discord: https://discord.gg/agon
+";texto;SIM;2;SIM;1;;;37edcc9ee01d79af0c85;2026-08-02T03:20:58+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318603090421;308e5e3c2ad39477b320;8;17:23:58;17:20;"COMUNIDADE OFICIAL AGON BY AOC! Entre no Discord: https://discord.gg/agon
+";texto;SIM;2;SIM;1;;;37edcc9ee01d79af0c85;2026-08-02T03:20:58+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318603090421;a24a4c2f3bf0fb0ac13b;9;17:23:58;17:20;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;SIM;2;SIM;1;;;f839425730e6c5585e8b;2026-08-02T03:20:58+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318603090421;74cc1b5afffc40788001;10;17:23:58;17:20;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;SIM;2;SIM;1;;;f839425730e6c5585e8b;2026-08-02T03:20:58+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;INDEFINIDO;INDEFINIDO;INDEFINIDO

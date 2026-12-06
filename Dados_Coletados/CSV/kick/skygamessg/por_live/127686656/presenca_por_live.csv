@@ -1,0 +1,12 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;KickBot;skygamessg;127686656;2026-09-17T03:17:00+00:00;2026-09-17T04:51:00+00:00;13;23:34:27;00:37:17;1;64;8;SIM;complete_reported_total
+kick;'@Kicklet;skygamessg;127686656;2026-09-17T03:17:00+00:00;2026-09-17T04:51:00+00:00;10;23:34:28;00:34:31;2;57;5;SIM;complete_reported_total
+kick;Jhon_Alm;skygamessg;127686656;2026-09-17T03:17:00+00:00;2026-09-17T04:51:00+00:00;9;23:39:37;23:47:48;5;21;3;SIM;complete_reported_total
+kick;Ainando1;skygamessg;127686656;2026-09-17T03:17:00+00:00;2026-09-17T04:51:00+00:00;7;23:42:41;00:18:24;8;53;3;SIM;complete_reported_total
+kick;BotRix;skygamessg;127686656;2026-09-17T03:17:00+00:00;2026-09-17T04:51:00+00:00;4;23:46:23;00:38:24;17;67;4;SIM;complete_reported_total
+kick;ChriisTB;skygamessg;127686656;2026-09-17T03:17:00+00:00;2026-09-17T04:51:00+00:00;9;23:51:56;00:00:04;22;43;3;NAO;complete_reported_total
+kick;PersefoneNix;skygamessg;127686656;2026-09-17T03:17:00+00:00;2026-09-17T04:51:00+00:00;3;00:13:29;00:13:45;44;46;1;NAO;complete_reported_total
+kick;Survivor_DC;skygamessg;127686656;2026-09-17T03:17:00+00:00;2026-09-17T04:51:00+00:00;5;00:14:38;00:16:34;47;52;2;NAO;complete_reported_total
+kick;BigodaTv;skygamessg;127686656;2026-09-17T03:17:00+00:00;2026-09-17T04:51:00+00:00;2;00:35:35;00:35:35;59;60;1;NAO;complete_reported_total
+kick;LouiseVillany;skygamessg;127686656;2026-09-17T03:17:00+00:00;2026-09-17T04:51:00+00:00;3;00:36:07;00:36:08;61;63;1;SIM;complete_reported_total
+kick;LionXPlay;skygamessg;127686656;2026-09-17T03:17:00+00:00;2026-09-17T04:51:00+00:00;2;00:37:59;00:38:00;65;66;1;SIM;complete_reported_total

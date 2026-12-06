@@ -1,0 +1,7 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;Pacotedelimao;yoda;128734667;2026-09-23T16:00:30+00:00;2026-09-23T22:37:00+00:00;1;18:28:29;18:28:29;1;1;1;NAO;partial_or_unverified
+kick;guidonato;yoda;128734667;2026-09-23T16:00:30+00:00;2026-09-23T22:37:00+00:00;1;18:28:30;18:28:30;2;2;1;NAO;partial_or_unverified
+kick;JVBNascimento;yoda;128734667;2026-09-23T16:00:30+00:00;2026-09-23T22:37:00+00:00;1;18:29:41;18:29:41;3;3;1;NAO;partial_or_unverified
+kick;4bbyzada;yoda;128734667;2026-09-23T16:00:30+00:00;2026-09-23T22:37:00+00:00;3;18:30:00;18:30:17;4;6;1;NAO;partial_or_unverified
+kick;Fossabot;yoda;128734667;2026-09-23T16:00:30+00:00;2026-09-23T22:37:00+00:00;3;18:30:19;18:33:18;7;10;1;NAO;partial_or_unverified
+kick;ATT_OficiaL;yoda;128734667;2026-09-23T16:00:30+00:00;2026-09-23T22:37:00+00:00;1;18:31:44;18:31:44;9;9;1;NAO;partial_or_unverified

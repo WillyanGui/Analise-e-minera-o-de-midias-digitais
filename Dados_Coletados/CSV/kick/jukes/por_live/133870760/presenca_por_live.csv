@@ -1,0 +1,7 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;BotRix;jukes;133870760;2026-10-23T17:31:00+00:00;2026-10-23T20:19:00+00:00;2;16:18:31;16:18:47;1;6;1;NAO;partial_or_unverified
+kick;danih2012;jukes;133870760;2026-10-23T17:31:00+00:00;2026-10-23T20:19:00+00:00;2;16:18:31;16:18:45;2;5;1;NAO;partial_or_unverified
+kick;pocoyou13;jukes;133870760;2026-10-23T17:31:00+00:00;2026-10-23T20:19:00+00:00;1;16:18:32;16:18:32;3;3;1;NAO;partial_or_unverified
+kick;sinxdoyan;jukes;133870760;2026-10-23T17:31:00+00:00;2026-10-23T20:19:00+00:00;1;16:18:37;16:18:37;4;4;1;NAO;partial_or_unverified
+kick;aerogois;jukes;133870760;2026-10-23T17:31:00+00:00;2026-10-23T20:19:00+00:00;1;16:18:54;16:18:54;7;7;1;NAO;partial_or_unverified
+kick;theNinjayago;jukes;133870760;2026-10-23T17:31:00+00:00;2026-10-23T20:19:00+00:00;3;16:18:58;16:18:59;8;10;1;SIM;partial_or_unverified

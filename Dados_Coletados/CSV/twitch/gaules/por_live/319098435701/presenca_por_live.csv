@@ -1,0 +1,4 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+twitch;Gaules;gaules;319098435701;2026-09-29T20:11:23+00:00;2026-10-01T06:07:51+00:00;7;00:17:32;02:05:51;1;10;5;NAO;partial_or_unverified
+twitch;zkttz_1337;gaules;319098435701;2026-09-29T20:11:23+00:00;2026-10-01T06:07:51+00:00;2;00:20:14;02:05:50;3;9;2;NAO;partial_or_unverified
+twitch;robertocesarlopes;gaules;319098435701;2026-09-29T20:11:23+00:00;2026-10-01T06:07:51+00:00;1;01:47:28;01:47:28;6;6;1;NAO;partial_or_unverified

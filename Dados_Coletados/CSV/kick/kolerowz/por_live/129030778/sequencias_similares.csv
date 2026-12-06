@@ -1,0 +1,4 @@
+﻿plataforma;usuario;canal;id_live;id_ancora;id_seguinte;tipo_comparacao;similaridade;distancia_mensagens_usuario;mensagens_intercaladas_chat;horario_ancora;horario_seguinte;frase_ancora;frase_seguinte;cobertura_chat
+kick;orbit_lunarwarden87790;kolerowz;129030778;8a902afe68573c1ee870;2ae1aef9456d62e16d04;igual;1.0;3;24;08:39:36;10:04:28;Hey stranger, still running the show?;Hey stranger, still running the show?;complete_reported_total
+kick;orbit_lunarwarden87790;kolerowz;129030778;b2473528c00c94f83a94;683c3c211bebdaeeb372;igual;1.0;3;24;08:39:40;10:04:31;Don't work too hard, leave some success for the rest of us.;Don't work too hard, leave some success for the rest of us.;complete_reported_total
+kick;orbit_lunarwarden87790;kolerowz;129030778;a82f02513b22ac0a4697;c8abb1b1bbc8e935d82d;igual;1.0;3;24;08:39:43;10:04:35;hq ai stream upgrades botkiva com;hq ai stream upgrades botkiva com;complete_reported_total

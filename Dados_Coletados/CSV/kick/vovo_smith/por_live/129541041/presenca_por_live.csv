@@ -1,0 +1,4 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;kecofenixgames;vovo_smith;129541041;2026-09-28T11:54:00+00:00;2026-09-28T12:10:00+00:00;1;07:54:31;07:54:31;1;1;1;NAO;complete_reported_total
+kick;ghostdowncool123;vovo_smith;129541041;2026-09-28T11:54:00+00:00;2026-09-28T12:10:00+00:00;1;07:57:45;07:57:45;2;2;1;NAO;complete_reported_total
+kick;lootzinho;vovo_smith;129541041;2026-09-28T11:54:00+00:00;2026-09-28T12:10:00+00:00;2;08:03:35;08:03:38;3;4;1;NAO;complete_reported_total

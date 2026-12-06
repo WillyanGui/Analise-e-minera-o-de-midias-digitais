@@ -1,0 +1,12 @@
+{
+  "days": 7,
+  "stream_ids": [
+    "131044324",
+    "131214451",
+    "131385451"
+  ],
+  "selection_basis": "individual_verified_dates",
+  "errors": [],
+  "page_limit_reached": false,
+  "coverage": "Only already collected lives; does not guarantee all streams in period."
+}

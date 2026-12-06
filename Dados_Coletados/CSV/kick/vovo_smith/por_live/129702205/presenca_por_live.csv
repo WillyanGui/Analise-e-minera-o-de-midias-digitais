@@ -1,0 +1,9 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;Burningameplay;vovo_smith;129702205;2026-09-29T12:06:00+00:00;2026-09-29T12:23:30+00:00;7;08:11:54;08:22:30;1;26;2;SIM;partial_or_unverified
+kick;BotRix;vovo_smith;129702205;2026-09-29T12:06:00+00:00;2026-09-29T12:23:30+00:00;2;08:12:37;08:22:51;6;27;2;NAO;partial_or_unverified
+kick;Tyderiam;vovo_smith;129702205;2026-09-29T12:06:00+00:00;2026-09-29T12:23:30+00:00;6;08:13:27;08:14:42;8;13;1;NAO;partial_or_unverified
+kick;CINTHIA_KING;vovo_smith;129702205;2026-09-29T12:06:00+00:00;2026-09-29T12:23:30+00:00;1;08:16:32;08:16:32;14;14;1;NAO;partial_or_unverified
+kick;yenso7;vovo_smith;129702205;2026-09-29T12:06:00+00:00;2026-09-29T12:23:30+00:00;2;08:17:06;08:17:17;15;16;1;NAO;partial_or_unverified
+kick;kidsmigalha;vovo_smith;129702205;2026-09-29T12:06:00+00:00;2026-09-29T12:23:30+00:00;3;08:20:05;08:20:08;17;19;1;NAO;partial_or_unverified
+kick;MuseologoDiretoria;vovo_smith;129702205;2026-09-29T12:06:00+00:00;2026-09-29T12:23:30+00:00;5;08:20:37;08:20:38;20;24;1;SIM;partial_or_unverified
+kick;TatuTrevoso;vovo_smith;129702205;2026-09-29T12:06:00+00:00;2026-09-29T12:23:30+00:00;1;08:22:02;08:22:02;25;25;1;NAO;partial_or_unverified

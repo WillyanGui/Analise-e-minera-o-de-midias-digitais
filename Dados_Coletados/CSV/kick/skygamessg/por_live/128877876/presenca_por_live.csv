@@ -1,0 +1,13 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;imkingoo;skygamessg;128877876;2026-09-24T13:29:00+00:00;2026-09-24T15:25:30+00:00;21;09:29:44;10:21:11;1;62;7;NAO;complete_reported_total
+kick;BotRix;skygamessg;128877876;2026-09-24T13:29:00+00:00;2026-09-24T15:25:30+00:00;5;09:30:24;11:07:54;5;73;4;SIM;complete_reported_total
+kick;KickBot;skygamessg;128877876;2026-09-24T13:29:00+00:00;2026-09-24T15:25:30+00:00;6;09:33:31;10:21:39;8;63;4;SIM;complete_reported_total
+kick;RAFATEKKEN;skygamessg;128877876;2026-09-24T13:29:00+00:00;2026-09-24T15:25:30+00:00;22;09:34:53;11:07:43;10;72;5;SIM;complete_reported_total
+kick;ThorTTV;skygamessg;128877876;2026-09-24T13:29:00+00:00;2026-09-24T15:25:30+00:00;2;09:36:26;11:24:38;13;74;2;SIM;complete_reported_total
+kick;'@MissXss;skygamessg;128877876;2026-09-24T13:29:00+00:00;2026-09-24T15:25:30+00:00;2;09:37:15;10:01:38;19;38;2;NAO;complete_reported_total
+kick;FANTASMA_GIRL;skygamessg;128877876;2026-09-24T13:29:00+00:00;2026-09-24T15:25:30+00:00;7;09:59:16;10:14:59;35;54;2;NAO;complete_reported_total
+kick;'@Kicklet;skygamessg;128877876;2026-09-24T13:29:00+00:00;2026-09-24T15:25:30+00:00;2;10:01:39;10:01:46;39;40;1;NAO;complete_reported_total
+kick;skygamessg;skygamessg;128877876;2026-09-24T13:29:00+00:00;2026-09-24T15:25:30+00:00;2;10:07:31;10:22:37;45;64;2;NAO;complete_reported_total
+kick;Dr4GON_NOIA;skygamessg;128877876;2026-09-24T13:29:00+00:00;2026-09-24T15:25:30+00:00;1;10:17:23;10:17:23;56;56;1;NAO;complete_reported_total
+kick;CaramelaR4;skygamessg;128877876;2026-09-24T13:29:00+00:00;2026-09-24T15:25:30+00:00;1;10:18:45;10:18:45;57;57;1;NAO;complete_reported_total
+kick;Dollface_Amordepessoa;skygamessg;128877876;2026-09-24T13:29:00+00:00;2026-09-24T15:25:30+00:00;3;10:25:01;10:33:48;65;69;2;NAO;complete_reported_total

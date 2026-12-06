@@ -1,0 +1,286 @@
+﻿plataforma;usuario;canal;id_live;id_ancora;id_seguinte;tipo_comparacao;similaridade;distancia_mensagens_usuario;mensagens_intercaladas_chat;horario_ancora;horario_seguinte;frase_ancora;frase_seguinte;cobertura_chat
+kick;Mugao12;vovo_smith;127568189;c302c952394d352fac88;56f7a8ff11098d3aa313;igual;1.0;1;76;17:42:20;18:17:56;vamo que vamoooo;vamo que vamoooo;complete_reported_total
+kick;Atixlive;vovo_smith;127568189;cc680c62dd21584907d1;3c339e2322d80e73e30c;igual;1.0;1;0;14:36:09;14:36:09;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];complete_reported_total
+kick;Atixlive;vovo_smith;127568189;cc680c62dd21584907d1;882f1b38097183e9365a;igual;1.0;2;181;14:36:09;16:17:52;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];complete_reported_total
+kick;Atixlive;vovo_smith;127568189;cc680c62dd21584907d1;ddb9a66d22992beedcf9;igual;1.0;3;182;14:36:09;16:17:52;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];complete_reported_total
+kick;Atixlive;vovo_smith;127568189;cc680c62dd21584907d1;8bbd40c49eca793f99d5;igual;1.0;4;351;14:36:09;17:32:18;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];complete_reported_total
+kick;Atixlive;vovo_smith;127568189;cc680c62dd21584907d1;f7e1e2e276fb8f7bef20;igual;1.0;5;352;14:36:09;17:32:18;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];complete_reported_total
+kick;Atixlive;vovo_smith;127568189;3c339e2322d80e73e30c;882f1b38097183e9365a;igual;1.0;1;180;14:36:09;16:17:52;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];complete_reported_total
+kick;Atixlive;vovo_smith;127568189;3c339e2322d80e73e30c;ddb9a66d22992beedcf9;igual;1.0;2;181;14:36:09;16:17:52;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];complete_reported_total
+kick;Atixlive;vovo_smith;127568189;3c339e2322d80e73e30c;8bbd40c49eca793f99d5;igual;1.0;3;350;14:36:09;17:32:18;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];complete_reported_total
+kick;Atixlive;vovo_smith;127568189;3c339e2322d80e73e30c;f7e1e2e276fb8f7bef20;igual;1.0;4;351;14:36:09;17:32:18;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];complete_reported_total
+kick;Atixlive;vovo_smith;127568189;3c339e2322d80e73e30c;f4797b5bfbf1e42d51bb;igual;1.0;5;468;14:36:09;18:24:54;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];complete_reported_total
+kick;Atixlive;vovo_smith;127568189;882f1b38097183e9365a;ddb9a66d22992beedcf9;igual;1.0;1;0;16:17:52;16:17:52;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];complete_reported_total
+kick;Atixlive;vovo_smith;127568189;882f1b38097183e9365a;8bbd40c49eca793f99d5;igual;1.0;2;169;16:17:52;17:32:18;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];complete_reported_total
+kick;Atixlive;vovo_smith;127568189;882f1b38097183e9365a;f7e1e2e276fb8f7bef20;igual;1.0;3;170;16:17:52;17:32:18;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];complete_reported_total
+kick;Atixlive;vovo_smith;127568189;882f1b38097183e9365a;f4797b5bfbf1e42d51bb;igual;1.0;4;287;16:17:52;18:24:54;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];complete_reported_total
+kick;Atixlive;vovo_smith;127568189;882f1b38097183e9365a;19155eb36264a4235f9f;igual;1.0;5;288;16:17:52;18:24:54;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];complete_reported_total
+kick;Atixlive;vovo_smith;127568189;ddb9a66d22992beedcf9;8bbd40c49eca793f99d5;igual;1.0;1;168;16:17:52;17:32:18;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];complete_reported_total
+kick;Atixlive;vovo_smith;127568189;ddb9a66d22992beedcf9;f7e1e2e276fb8f7bef20;igual;1.0;2;169;16:17:52;17:32:18;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];complete_reported_total
+kick;Atixlive;vovo_smith;127568189;ddb9a66d22992beedcf9;f4797b5bfbf1e42d51bb;igual;1.0;3;286;16:17:52;18:24:54;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];complete_reported_total
+kick;Atixlive;vovo_smith;127568189;ddb9a66d22992beedcf9;19155eb36264a4235f9f;igual;1.0;4;287;16:17:52;18:24:54;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];complete_reported_total
+kick;Atixlive;vovo_smith;127568189;8bbd40c49eca793f99d5;f7e1e2e276fb8f7bef20;igual;1.0;1;0;17:32:18;17:32:18;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];complete_reported_total
+kick;Atixlive;vovo_smith;127568189;8bbd40c49eca793f99d5;f4797b5bfbf1e42d51bb;igual;1.0;2;117;17:32:18;18:24:54;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];complete_reported_total
+kick;Atixlive;vovo_smith;127568189;8bbd40c49eca793f99d5;19155eb36264a4235f9f;igual;1.0;3;118;17:32:18;18:24:54;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];complete_reported_total
+kick;Atixlive;vovo_smith;127568189;f7e1e2e276fb8f7bef20;f4797b5bfbf1e42d51bb;igual;1.0;1;116;17:32:18;18:24:54;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];complete_reported_total
+kick;Atixlive;vovo_smith;127568189;f7e1e2e276fb8f7bef20;19155eb36264a4235f9f;igual;1.0;2;117;17:32:18;18:24:54;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];complete_reported_total
+kick;Atixlive;vovo_smith;127568189;f4797b5bfbf1e42d51bb;19155eb36264a4235f9f;igual;1.0;1;0;18:24:54;18:24:54;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];complete_reported_total
+kick;LipeMegaGames2;vovo_smith;127568189;1deb273b243e93b80c3d;8f54abe11c5d5590c8b4;igual;1.0;2;231;16:32:30;18:17:54;[emote:39251:beeBobble];[emote:39251:beeBobble];complete_reported_total
+kick;BotRix;vovo_smith;127568189;221bddaf67dd83f26c5f;a5134c87981eb8561cb8;igual;1.0;5;44;14:38:33;15:05:08;"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";complete_reported_total
+kick;BotRix;vovo_smith;127568189;494d0069837162dba83f;51bfae713ddb732f0226;igual;1.0;3;42;14:51:34;15:18:33;"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";complete_reported_total
+kick;BotRix;vovo_smith;127568189;a5134c87981eb8561cb8;1933fdf24c1c38e9a4b9;igual;1.0;5;44;15:05:08;15:34:04;"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";complete_reported_total
+kick;BotRix;vovo_smith;127568189;1f90e6bea5f7c2179295;26326f5230bed86e729a;igual;1.0;1;18;15:42:13;15:52:28;"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";complete_reported_total
+kick;BotRix;vovo_smith;127568189;e02d67ff55fc16029715;d53f895434a32788339e;igual;1.0;5;65;15:54:45;16:27:12;"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";complete_reported_total
+kick;BotRix;vovo_smith;127568189;804de88cc117b693c1c2;bcbf8ba39e055a87ab8d;igual;1.0;4;64;16:10:48;16:36:12;"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";complete_reported_total
+kick;BotRix;vovo_smith;127568189;d53f895434a32788339e;ca0b64aa0bb28d5cc006;igual;1.0;3;43;16:27:12;16:50:11;"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";complete_reported_total
+kick;BotRix;vovo_smith;127568189;bcbf8ba39e055a87ab8d;b0db03bc16b4dd2c491c;igual;1.0;4;43;16:36:12;16:59:44;"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";complete_reported_total
+kick;BotRix;vovo_smith;127568189;b0db03bc16b4dd2c491c;e9ef1579c31c1276f755;igual;1.0;4;67;16:59:44;17:29:43;"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";complete_reported_total
+kick;BotRix;vovo_smith;127568189;4c85e62653ac30cca178;59335910c48ccf5c940e;igual;1.0;2;27;17:39:46;17:54:16;"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";complete_reported_total
+kick;BotRix;vovo_smith;127568189;4c85e62653ac30cca178;4fca7ae341234ffd1968;igual;1.0;4;65;17:39:46;18:07:50;"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";complete_reported_total
+kick;BotRix;vovo_smith;127568189;73d20a39479b1bc355a0;d49263c965ab9b3ac519;igual;1.0;4;65;17:49:12;18:18:43;"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";complete_reported_total
+kick;BotRix;vovo_smith;127568189;59335910c48ccf5c940e;4fca7ae341234ffd1968;igual;1.0;2;37;17:54:16;18:07:50;"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";complete_reported_total
+kick;BotRix;vovo_smith;127568189;59335910c48ccf5c940e;0c06759fb034c06c08d5;igual;1.0;5;100;17:54:16;18:38:49;"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";complete_reported_total
+kick;BotRix;vovo_smith;127568189;b37372e83387d63be2e8;e45b036592870a34df9d;igual;1.0;3;64;17:59:20;18:27:17;"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";complete_reported_total
+kick;BotRix;vovo_smith;127568189;4fca7ae341234ffd1968;0c06759fb034c06c08d5;igual;1.0;3;62;18:07:50;18:38:49;"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";complete_reported_total
+kick;BotRix;vovo_smith;127568189;d49263c965ab9b3ac519;c83ece5e4c182650ae4a;igual;1.0;4;63;18:18:43;18:48:13;"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";complete_reported_total
+kick;BotRix;vovo_smith;127568189;e45b036592870a34df9d;6ad453c1961a535cd2ea;igual;1.0;5;64;18:27:17;18:59:43;"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";complete_reported_total
+kick;CaduGaming02;vovo_smith;127568189;e596eee63de791d3d85b;b1a88586aeb4699d1c80;igual;1.0;3;242;16:15:03;18:01:37;[emote:5756511:FLASHBANG];[emote:5756511:FLASHBANG];complete_reported_total
+kick;BHGAMESSS;vovo_smith;127568189;1fcf50a860f56fd3f208;fee6e6468795077457b2;igual;1.0;1;0;16:11:29;16:11:29;[emote:5458310:bhgamesssBHfeliz];[emote:5458310:bhgamesssBHfeliz];complete_reported_total
+kick;BHGAMESSS;vovo_smith;127568189;1fcf50a860f56fd3f208;f37c695a9039a2d123c1;igual;1.0;3;54;16:11:29;16:32:31;[emote:5458310:bhgamesssBHfeliz];[emote:5458310:bhgamesssBHfeliz];complete_reported_total
+kick;BHGAMESSS;vovo_smith;127568189;1fcf50a860f56fd3f208;7afc2f01d0fb0e65a018;igual;1.0;4;55;16:11:29;16:32:32;[emote:5458310:bhgamesssBHfeliz];[emote:5458310:bhgamesssBHfeliz];complete_reported_total
+kick;BHGAMESSS;vovo_smith;127568189;fee6e6468795077457b2;f37c695a9039a2d123c1;igual;1.0;2;53;16:11:29;16:32:31;[emote:5458310:bhgamesssBHfeliz];[emote:5458310:bhgamesssBHfeliz];complete_reported_total
+kick;BHGAMESSS;vovo_smith;127568189;fee6e6468795077457b2;7afc2f01d0fb0e65a018;igual;1.0;3;54;16:11:29;16:32:32;[emote:5458310:bhgamesssBHfeliz];[emote:5458310:bhgamesssBHfeliz];complete_reported_total
+kick;BHGAMESSS;vovo_smith;127568189;f37c695a9039a2d123c1;7afc2f01d0fb0e65a018;igual;1.0;1;0;16:32:31;16:32:32;[emote:5458310:bhgamesssBHfeliz];[emote:5458310:bhgamesssBHfeliz];complete_reported_total
+kick;MartinMcffly;vovo_smith;127568189;b92d398ebcb7f9ff5473;3e5fca15f2441f90bd31;igual;1.0;4;239;16:23:08;18:07:46;[emote:4148076:HaHaa];[emote:4148076:HaHaa];complete_reported_total
+kick;Merdoich34;vovo_smith;127568189;ac899b9decc1aead6110;44252c17951f5ea5a010;igual;1.0;1;0;17:58:35;17:58:35;[emote:1730789:emojiKing];[emote:1730789:emojiKing];complete_reported_total
+kick;AdventuresGames;vovo_smith;127568189;7bde007299d8b7c09604;b0d1e1f93a03415632fb;igual;1.0;1;0;18:02:06;18:02:11;[emote:1730769:emojiDJ];[emote:1730769:emojiDJ];complete_reported_total
+kick;AdventuresGames;vovo_smith;127568189;7bde007299d8b7c09604;c0214d1288c847fa68b5;igual;1.0;2;1;18:02:06;18:02:18;[emote:1730769:emojiDJ];[emote:1730769:emojiDJ];complete_reported_total
+kick;AdventuresGames;vovo_smith;127568189;b0d1e1f93a03415632fb;c0214d1288c847fa68b5;igual;1.0;1;0;18:02:11;18:02:18;[emote:1730769:emojiDJ];[emote:1730769:emojiDJ];complete_reported_total

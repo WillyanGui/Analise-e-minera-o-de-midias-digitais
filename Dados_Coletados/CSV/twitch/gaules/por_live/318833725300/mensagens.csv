@@ -1,0 +1,21 @@
+﻿plataforma;usuario;canal;id_live;id_mensagem;ordem_cronologica;horario_exibido;janela_5min;conteudo;tipo_mensagem;repetiu_na_mesma_live;ocorrencias_usuario_na_live;texto_repetido_no_chat_da_live;usuarios_com_mesmo_texto_na_live;repetiu_em_outras_lives;ocorrencias_usuario_total;id_frase;inicio_live_utc;data_completa_mensagem_utc;timestamp_status;cobertura_chat;badges;emotes;ordem_fonte;periodo_7d;periodo_30d;periodo_90d
+twitch;Gaules;gaules;318833725300;abd9318160a2226a3dd7;1;14:03:36;14:00;"Agora você é um guerreiro gaules e está livre dos ads e ainda ganhou 1000 gaupoints! Use os emotes sem moderação, @ITALOBRAGIONI! 👊🏻
+";texto;NAO;1;NAO;1;;;0df18740969bb575fb35;2026-08-21T11:12:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;9;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318833725300;f64e753c162dda080788;2;14:03:36;14:00;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;;;557401aef1b42bdfa8f0;2026-08-21T11:12:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;thiagocfc_;gaules;318833725300;8c80ce10eb9fa55488d5;3;14:11:57;14:10;"!followage
+";comando;NAO;1;NAO;1;;;08b994ccba0a34cfcd26;2026-08-21T11:12:21+00:00;;display_only;partial_or_unverified;Subscriber;;7;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318833725300;4a9aac627437febaa419;4;14:11:57;14:10;"'@thiagocfc_ segue o canal há 6 anos 5 meses 2 dias 2 horas 13 minutos !
+";texto;NAO;1;NAO;1;;;0ee17dd7bf74b26116fe;2026-08-21T11:12:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318833725300;cf9b190b3cf765f77538;5;14:11:57;14:10;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;;;f839425730e6c5585e8b;2026-08-21T11:12:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;RikeFernandes;gaules;318833725300;68f7c4b7c6edb77b214d;6;14:12:05;14:10;"F
+";texto;NAO;1;SIM;2;;;4744d8fa7ed04f67d330;2026-08-21T11:12:21+00:00;;display_only;partial_or_unverified;;;4;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318833725300;090926d5257e4460053c;7;14:12:12;14:10;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;NAO;1;NAO;1;;;c2c284de4ffdf7bd8e70;2026-08-21T11:12:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318833725300;750b0d90cbcf7f809e52;8;14:12:12;14:10;"https://www.g3x.gg -> Se torne Sócio Fundador do G3X, participe da criação do Centro de Treinamento do nosso time e garanta seu kit exclusivo! [emote:gaulesG3XFC]
+";texto;NAO;1;NAO;1;;;fbf91fb0531825a2153b;2026-08-21T11:12:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;gaulesG3XFC;2;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;mls_fps1;gaules;318833725300;7a396ac01ef40fad2bd7;9;14:14:08;14:10;"f
+";texto;NAO;1;SIM;2;;;e1eec61e08f42bc69850;2026-08-21T11:12:21+00:00;;display_only;partial_or_unverified;;;1;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318833725300;98975cd6a3f4203b29c8;10;14:14:08;14:10;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;NAO;1;NAO;1;;;9dbeef4c89a1dfad0478;2026-08-21T11:12:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;INDEFINIDO;INDEFINIDO;INDEFINIDO

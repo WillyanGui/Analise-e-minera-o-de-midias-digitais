@@ -1,0 +1,582 @@
+﻿plataforma;canal;id_live;usuario_ancora;id_ancora;frase_ancora;horario_ancora;posicao_depois;usuario_seguinte;id_seguinte;mensagem_seguinte;horario_seguinte;mesmo_usuario;cobertura_chat
+kick;skygamessg;122178553;Arezitha;1e194574ac9b6e397500;[emote:5748025:collectiblesclappi];00:28:28;1;ErenLore;dd61207ebc557b4f6235;[emote:4578562:ErenLoreW];00:29:17;NAO;partial_or_unverified
+kick;skygamessg;122178553;Arezitha;1e194574ac9b6e397500;[emote:5748025:collectiblesclappi];00:28:28;2;ErenLore;6fda4883833b2e6f529d;[emote:39402:Flowie];00:29:23;NAO;partial_or_unverified
+kick;skygamessg;122178553;Arezitha;1e194574ac9b6e397500;[emote:5748025:collectiblesclappi];00:28:28;3;ErenLore;905f59274f492d3379bd;[emote:4578562:ErenLoreW];00:29:24;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;dd61207ebc557b4f6235;[emote:4578562:ErenLoreW];00:29:17;1;ErenLore;6fda4883833b2e6f529d;[emote:39402:Flowie];00:29:23;SIM;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;dd61207ebc557b4f6235;[emote:4578562:ErenLoreW];00:29:17;2;ErenLore;905f59274f492d3379bd;[emote:4578562:ErenLoreW];00:29:24;SIM;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;dd61207ebc557b4f6235;[emote:4578562:ErenLoreW];00:29:17;3;ViibePlay;db3e6480675843c4121c;Boooa noite, demorei mais chegueiii!!! vamos pra cima estou com vc!!;00:33:22;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;6fda4883833b2e6f529d;[emote:39402:Flowie];00:29:23;1;ErenLore;905f59274f492d3379bd;[emote:4578562:ErenLoreW];00:29:24;SIM;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;6fda4883833b2e6f529d;[emote:39402:Flowie];00:29:23;2;ViibePlay;db3e6480675843c4121c;Boooa noite, demorei mais chegueiii!!! vamos pra cima estou com vc!!;00:33:22;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;6fda4883833b2e6f529d;[emote:39402:Flowie];00:29:23;3;ViibePlay;3e8237cfeb65c0b0ac77;[emote:5756676:SenpaiWhoo];00:33:23;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;905f59274f492d3379bd;[emote:4578562:ErenLoreW];00:29:24;1;ViibePlay;db3e6480675843c4121c;Boooa noite, demorei mais chegueiii!!! vamos pra cima estou com vc!!;00:33:22;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;905f59274f492d3379bd;[emote:4578562:ErenLoreW];00:29:24;2;ViibePlay;3e8237cfeb65c0b0ac77;[emote:5756676:SenpaiWhoo];00:33:23;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;905f59274f492d3379bd;[emote:4578562:ErenLoreW];00:29:24;3;ViibePlay;20175708496c04dce004;[emote:5756676:SenpaiWhoo];00:33:24;NAO;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;3e8237cfeb65c0b0ac77;[emote:5756676:SenpaiWhoo];00:33:23;1;ViibePlay;20175708496c04dce004;[emote:5756676:SenpaiWhoo];00:33:24;SIM;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;3e8237cfeb65c0b0ac77;[emote:5756676:SenpaiWhoo];00:33:23;2;ViibePlay;6f42a90ea28ca3020f79;[emote:5756676:SenpaiWhoo];00:33:24;SIM;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;3e8237cfeb65c0b0ac77;[emote:5756676:SenpaiWhoo];00:33:23;3;ViibePlay;ccc1af5aec02d77d99bf;[emote:5756676:SenpaiWhoo];00:33:24;SIM;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;20175708496c04dce004;[emote:5756676:SenpaiWhoo];00:33:24;1;ViibePlay;6f42a90ea28ca3020f79;[emote:5756676:SenpaiWhoo];00:33:24;SIM;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;20175708496c04dce004;[emote:5756676:SenpaiWhoo];00:33:24;2;ViibePlay;ccc1af5aec02d77d99bf;[emote:5756676:SenpaiWhoo];00:33:24;SIM;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;20175708496c04dce004;[emote:5756676:SenpaiWhoo];00:33:24;3;Dollface_Amordepessoa;53d5bd76c43648f3ba91;voltou;00:37:21;NAO;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;6f42a90ea28ca3020f79;[emote:5756676:SenpaiWhoo];00:33:24;1;ViibePlay;ccc1af5aec02d77d99bf;[emote:5756676:SenpaiWhoo];00:33:24;SIM;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;6f42a90ea28ca3020f79;[emote:5756676:SenpaiWhoo];00:33:24;2;Dollface_Amordepessoa;53d5bd76c43648f3ba91;voltou;00:37:21;NAO;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;6f42a90ea28ca3020f79;[emote:5756676:SenpaiWhoo];00:33:24;3;KickBot;7d64441f54fe35c3adf4;🔥 Chat tá tímido hoje ou é impressão minha?;00:38:02;NAO;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;ccc1af5aec02d77d99bf;[emote:5756676:SenpaiWhoo];00:33:24;1;Dollface_Amordepessoa;53d5bd76c43648f3ba91;voltou;00:37:21;NAO;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;ccc1af5aec02d77d99bf;[emote:5756676:SenpaiWhoo];00:33:24;2;KickBot;7d64441f54fe35c3adf4;🔥 Chat tá tímido hoje ou é impressão minha?;00:38:02;NAO;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;ccc1af5aec02d77d99bf;[emote:5756676:SenpaiWhoo];00:33:24;3;ViibePlay;b0351ea53267c965a6d9;[emote:5756676:SenpaiWhoo];00:40:58;SIM;partial_or_unverified
+kick;skygamessg;122178553;KickBot;7d64441f54fe35c3adf4;🔥 Chat tá tímido hoje ou é impressão minha?;00:38:02;1;ViibePlay;b0351ea53267c965a6d9;[emote:5756676:SenpaiWhoo];00:40:58;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;7d64441f54fe35c3adf4;🔥 Chat tá tímido hoje ou é impressão minha?;00:38:02;2;ViibePlay;539058617b29eed6112c;[emote:5756676:SenpaiWhoo];00:40:58;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;7d64441f54fe35c3adf4;🔥 Chat tá tímido hoje ou é impressão minha?;00:38:02;3;ViibePlay;bae724fb484546dee2f2;[emote:5756676:SenpaiWhoo];00:40:58;NAO;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;b0351ea53267c965a6d9;[emote:5756676:SenpaiWhoo];00:40:58;1;ViibePlay;539058617b29eed6112c;[emote:5756676:SenpaiWhoo];00:40:58;SIM;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;b0351ea53267c965a6d9;[emote:5756676:SenpaiWhoo];00:40:58;2;ViibePlay;bae724fb484546dee2f2;[emote:5756676:SenpaiWhoo];00:40:58;SIM;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;b0351ea53267c965a6d9;[emote:5756676:SenpaiWhoo];00:40:58;3;EchoSpike;c44223fd32ebd3cf13ed;[emote:5748007:collectiblesGoldenW]Grind LFGGG;00:41:42;NAO;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;539058617b29eed6112c;[emote:5756676:SenpaiWhoo];00:40:58;1;ViibePlay;bae724fb484546dee2f2;[emote:5756676:SenpaiWhoo];00:40:58;SIM;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;539058617b29eed6112c;[emote:5756676:SenpaiWhoo];00:40:58;2;EchoSpike;c44223fd32ebd3cf13ed;[emote:5748007:collectiblesGoldenW]Grind LFGGG;00:41:42;NAO;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;539058617b29eed6112c;[emote:5756676:SenpaiWhoo];00:40:58;3;Dollface_Amordepessoa;4e8d494bf09d1cec0a11;vai ate que horas?;00:44:28;NAO;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;bae724fb484546dee2f2;[emote:5756676:SenpaiWhoo];00:40:58;1;EchoSpike;c44223fd32ebd3cf13ed;[emote:5748007:collectiblesGoldenW]Grind LFGGG;00:41:42;NAO;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;bae724fb484546dee2f2;[emote:5756676:SenpaiWhoo];00:40:58;2;Dollface_Amordepessoa;4e8d494bf09d1cec0a11;vai ate que horas?;00:44:28;NAO;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;bae724fb484546dee2f2;[emote:5756676:SenpaiWhoo];00:40:58;3;Dollface_Amordepessoa;699d3f654cfdaf0df40c;acha;00:44:46;NAO;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;6d5691ca2263be044cf3;[emote:5756676:SenpaiWhoo];00:47:44;1;ViibePlay;87be60870a404a31e210;[emote:5756676:SenpaiWhoo];00:47:45;SIM;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;6d5691ca2263be044cf3;[emote:5756676:SenpaiWhoo];00:47:44;2;ViibePlay;2d68c7794794eb8d2f43;boraaa papai;00:48:03;SIM;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;6d5691ca2263be044cf3;[emote:5756676:SenpaiWhoo];00:47:44;3;LouiseVillany;a546ad787fda4468e439;[emote:5748083:collectiblespeepoFAT];00:48:08;NAO;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;87be60870a404a31e210;[emote:5756676:SenpaiWhoo];00:47:45;1;ViibePlay;2d68c7794794eb8d2f43;boraaa papai;00:48:03;SIM;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;87be60870a404a31e210;[emote:5756676:SenpaiWhoo];00:47:45;2;LouiseVillany;a546ad787fda4468e439;[emote:5748083:collectiblespeepoFAT];00:48:08;NAO;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;87be60870a404a31e210;[emote:5756676:SenpaiWhoo];00:47:45;3;LouiseVillany;39924e2f437e25176e80;[emote:5748083:collectiblespeepoFAT];00:48:10;NAO;partial_or_unverified
+kick;skygamessg;122178553;LouiseVillany;a546ad787fda4468e439;[emote:5748083:collectiblespeepoFAT];00:48:08;1;LouiseVillany;39924e2f437e25176e80;[emote:5748083:collectiblespeepoFAT];00:48:10;SIM;partial_or_unverified
+kick;skygamessg;122178553;LouiseVillany;a546ad787fda4468e439;[emote:5748083:collectiblespeepoFAT];00:48:08;2;Dollface_Amordepessoa;7ed31278b690c5f3a64b;ate daqui;00:51:23;NAO;partial_or_unverified
+kick;skygamessg;122178553;LouiseVillany;a546ad787fda4468e439;[emote:5748083:collectiblespeepoFAT];00:48:08;3;Dollface_Amordepessoa;bbf04a9a1ce276d9273c;a pouco;00:51:27;NAO;partial_or_unverified
+kick;skygamessg;122178553;LouiseVillany;39924e2f437e25176e80;[emote:5748083:collectiblespeepoFAT];00:48:10;1;Dollface_Amordepessoa;7ed31278b690c5f3a64b;ate daqui;00:51:23;NAO;partial_or_unverified
+kick;skygamessg;122178553;LouiseVillany;39924e2f437e25176e80;[emote:5748083:collectiblespeepoFAT];00:48:10;2;Dollface_Amordepessoa;bbf04a9a1ce276d9273c;a pouco;00:51:27;NAO;partial_or_unverified
+kick;skygamessg;122178553;LouiseVillany;39924e2f437e25176e80;[emote:5748083:collectiblespeepoFAT];00:48:10;3;KickBot;685b04718e27deb27da1;🚀 Quem chegou agora já chega deixando o follow 👀;00:51:49;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;685b04718e27deb27da1;🚀 Quem chegou agora já chega deixando o follow 👀;00:51:49;1;EchoSpike;20666d07b7f281eb9215;one luv;00:53:26;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;685b04718e27deb27da1;🚀 Quem chegou agora já chega deixando o follow 👀;00:51:49;2;SEMNOMETV;b5ec2cd16dd63ffce96e;Boa stream! Estou no suporte — como estão as coisas? 🗣🗣️;00:55:14;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;685b04718e27deb27da1;🚀 Quem chegou agora já chega deixando o follow 👀;00:51:49;3;call_tortatv;bff077ec35b800605bdf;[emote:5800426:call_tortatviorio];00:56:25;NAO;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;bff077ec35b800605bdf;[emote:5800426:call_tortatviorio];00:56:25;1;CrisResidentEvil;2ee9d737e0597c6582fd;Tô aqui desde o começo e valeu cada minuto!;00:57:06;NAO;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;bff077ec35b800605bdf;[emote:5800426:call_tortatviorio];00:56:25;2;EchoSpike;716ac6f1f84e6519c125;[emote:5748033:collectibleswideVIBE];00:59:21;NAO;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;bff077ec35b800605bdf;[emote:5800426:call_tortatviorio];00:56:25;3;ViibePlay;b81a127530e0dc4c423c;[emote:5756676:SenpaiWhoo];01:01:47;NAO;partial_or_unverified
+kick;skygamessg;122178553;CrisResidentEvil;2ee9d737e0597c6582fd;Tô aqui desde o começo e valeu cada minuto!;00:57:06;1;EchoSpike;716ac6f1f84e6519c125;[emote:5748033:collectibleswideVIBE];00:59:21;NAO;partial_or_unverified
+kick;skygamessg;122178553;CrisResidentEvil;2ee9d737e0597c6582fd;Tô aqui desde o começo e valeu cada minuto!;00:57:06;2;ViibePlay;b81a127530e0dc4c423c;[emote:5756676:SenpaiWhoo];01:01:47;NAO;partial_or_unverified
+kick;skygamessg;122178553;CrisResidentEvil;2ee9d737e0597c6582fd;Tô aqui desde o começo e valeu cada minuto!;00:57:06;3;ViibePlay;e890b97cb8941c4442d4;[emote:5756676:SenpaiWhoo];01:01:47;NAO;partial_or_unverified
+kick;skygamessg;122178553;EchoSpike;716ac6f1f84e6519c125;[emote:5748033:collectibleswideVIBE];00:59:21;1;ViibePlay;b81a127530e0dc4c423c;[emote:5756676:SenpaiWhoo];01:01:47;NAO;partial_or_unverified
+kick;skygamessg;122178553;EchoSpike;716ac6f1f84e6519c125;[emote:5748033:collectibleswideVIBE];00:59:21;2;ViibePlay;e890b97cb8941c4442d4;[emote:5756676:SenpaiWhoo];01:01:47;NAO;partial_or_unverified
+kick;skygamessg;122178553;EchoSpike;716ac6f1f84e6519c125;[emote:5748033:collectibleswideVIBE];00:59:21;3;ViibePlay;8aa69cb4c6f83f15e7b3;[emote:5756676:SenpaiWhoo];01:01:47;NAO;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;b81a127530e0dc4c423c;[emote:5756676:SenpaiWhoo];01:01:47;1;ViibePlay;e890b97cb8941c4442d4;[emote:5756676:SenpaiWhoo];01:01:47;SIM;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;b81a127530e0dc4c423c;[emote:5756676:SenpaiWhoo];01:01:47;2;ViibePlay;8aa69cb4c6f83f15e7b3;[emote:5756676:SenpaiWhoo];01:01:47;SIM;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;b81a127530e0dc4c423c;[emote:5756676:SenpaiWhoo];01:01:47;3;ViibePlay;cb2e6f0ce2c3dcae9157;[emote:5756676:SenpaiWhoo];01:01:48;SIM;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;e890b97cb8941c4442d4;[emote:5756676:SenpaiWhoo];01:01:47;1;ViibePlay;8aa69cb4c6f83f15e7b3;[emote:5756676:SenpaiWhoo];01:01:47;SIM;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;e890b97cb8941c4442d4;[emote:5756676:SenpaiWhoo];01:01:47;2;ViibePlay;cb2e6f0ce2c3dcae9157;[emote:5756676:SenpaiWhoo];01:01:48;SIM;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;e890b97cb8941c4442d4;[emote:5756676:SenpaiWhoo];01:01:47;3;DragonsGames;97b836651cb624ef27cf;booooooooooora!;01:01:51;NAO;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;8aa69cb4c6f83f15e7b3;[emote:5756676:SenpaiWhoo];01:01:47;1;ViibePlay;cb2e6f0ce2c3dcae9157;[emote:5756676:SenpaiWhoo];01:01:48;SIM;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;8aa69cb4c6f83f15e7b3;[emote:5756676:SenpaiWhoo];01:01:47;2;DragonsGames;97b836651cb624ef27cf;booooooooooora!;01:01:51;NAO;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;8aa69cb4c6f83f15e7b3;[emote:5756676:SenpaiWhoo];01:01:47;3;DragonsGames;7ce669da0fc7e2326516;[emote:805015:bluetearzBlackheart];01:01:52;NAO;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;cb2e6f0ce2c3dcae9157;[emote:5756676:SenpaiWhoo];01:01:48;1;DragonsGames;97b836651cb624ef27cf;booooooooooora!;01:01:51;NAO;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;cb2e6f0ce2c3dcae9157;[emote:5756676:SenpaiWhoo];01:01:48;2;DragonsGames;7ce669da0fc7e2326516;[emote:805015:bluetearzBlackheart];01:01:52;NAO;partial_or_unverified
+kick;skygamessg;122178553;ViibePlay;cb2e6f0ce2c3dcae9157;[emote:5756676:SenpaiWhoo];01:01:48;3;DragonsGames;da874812de1f1f3da627;[emote:5232905:donnieeb00peace];01:01:52;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;5e70c42ae7da01cac4ce;🔥 Chat tá tímido hoje ou é impressão minha?;01:05:04;1;LouiseVillany;2cdebbb11920e37e72b4;[emote:5748083:collectiblespeepoFAT];01:10:15;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;5e70c42ae7da01cac4ce;🔥 Chat tá tímido hoje ou é impressão minha?;01:05:04;2;LouiseVillany;17985fbda74eeb494b60;thanana nanana;01:10:22;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;5e70c42ae7da01cac4ce;🔥 Chat tá tímido hoje ou é impressão minha?;01:05:04;3;LouiseVillany;09afeea338ee10276f90;vai vai vai;01:10:26;NAO;partial_or_unverified
+kick;skygamessg;122178553;LouiseVillany;2cdebbb11920e37e72b4;[emote:5748083:collectiblespeepoFAT];01:10:15;1;LouiseVillany;17985fbda74eeb494b60;thanana nanana;01:10:22;SIM;partial_or_unverified
+kick;skygamessg;122178553;LouiseVillany;2cdebbb11920e37e72b4;[emote:5748083:collectiblespeepoFAT];01:10:15;2;LouiseVillany;09afeea338ee10276f90;vai vai vai;01:10:26;SIM;partial_or_unverified
+kick;skygamessg;122178553;LouiseVillany;2cdebbb11920e37e72b4;[emote:5748083:collectiblespeepoFAT];01:10:15;3;CaxuxaaPlayy;2bd429f3da497ef38dd9;[emote:3667787:queenofdarknesstvcd2];01:15:13;NAO;partial_or_unverified
+kick;skygamessg;122178553;CaxuxaaPlayy;2bd429f3da497ef38dd9;[emote:3667787:queenofdarknesstvcd2];01:15:13;1;CaxuxaaPlayy;39be9a30b493a6c9deb9;[emote:3667787:queenofdarknesstvcd2];01:15:14;SIM;partial_or_unverified
+kick;skygamessg;122178553;CaxuxaaPlayy;2bd429f3da497ef38dd9;[emote:3667787:queenofdarknesstvcd2];01:15:13;2;CaxuxaaPlayy;6bf9d57eea37ab664dac;[emote:3667787:queenofdarknesstvcd2];01:15:14;SIM;partial_or_unverified
+kick;skygamessg;122178553;CaxuxaaPlayy;2bd429f3da497ef38dd9;[emote:3667787:queenofdarknesstvcd2];01:15:13;3;CaxuxaaPlayy;2885931f3d61923eda70;Boa noite amigoo;01:15:25;SIM;partial_or_unverified
+kick;skygamessg;122178553;CaxuxaaPlayy;39be9a30b493a6c9deb9;[emote:3667787:queenofdarknesstvcd2];01:15:14;1;CaxuxaaPlayy;6bf9d57eea37ab664dac;[emote:3667787:queenofdarknesstvcd2];01:15:14;SIM;partial_or_unverified
+kick;skygamessg;122178553;CaxuxaaPlayy;39be9a30b493a6c9deb9;[emote:3667787:queenofdarknesstvcd2];01:15:14;2;CaxuxaaPlayy;2885931f3d61923eda70;Boa noite amigoo;01:15:25;SIM;partial_or_unverified
+kick;skygamessg;122178553;CaxuxaaPlayy;39be9a30b493a6c9deb9;[emote:3667787:queenofdarknesstvcd2];01:15:14;3;CaxuxaaPlayy;bb3822d99e6cc91bc4e0;pra cima brabo;01:15:37;SIM;partial_or_unverified
+kick;skygamessg;122178553;CaxuxaaPlayy;6bf9d57eea37ab664dac;[emote:3667787:queenofdarknesstvcd2];01:15:14;1;CaxuxaaPlayy;2885931f3d61923eda70;Boa noite amigoo;01:15:25;SIM;partial_or_unverified
+kick;skygamessg;122178553;CaxuxaaPlayy;6bf9d57eea37ab664dac;[emote:3667787:queenofdarknesstvcd2];01:15:14;2;CaxuxaaPlayy;bb3822d99e6cc91bc4e0;pra cima brabo;01:15:37;SIM;partial_or_unverified
+kick;skygamessg;122178553;CaxuxaaPlayy;6bf9d57eea37ab664dac;[emote:3667787:queenofdarknesstvcd2];01:15:14;3;call_tortatv;ab45059b53954701c159;[emote:5889234:call_tortatvjoe];01:15:41;NAO;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;32b9236956544695133c;[emote:5800374:call_tortatvsherm];01:15:54;1;call_tortatv;35440dabc8e7c32856cf;[emote:5800374:call_tortatvsherm];01:16:00;SIM;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;32b9236956544695133c;[emote:5800374:call_tortatvsherm];01:15:54;2;call_tortatv;4061f2d61327bc54c13b;[emote:5800374:call_tortatvsherm];01:16:01;SIM;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;32b9236956544695133c;[emote:5800374:call_tortatvsherm];01:15:54;3;Libardoni;09e9e4dc8352b03d2876;[emote:39402:Flowie];01:18:39;NAO;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;35440dabc8e7c32856cf;[emote:5800374:call_tortatvsherm];01:16:00;1;call_tortatv;4061f2d61327bc54c13b;[emote:5800374:call_tortatvsherm];01:16:01;SIM;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;35440dabc8e7c32856cf;[emote:5800374:call_tortatvsherm];01:16:00;2;Libardoni;09e9e4dc8352b03d2876;[emote:39402:Flowie];01:18:39;NAO;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;35440dabc8e7c32856cf;[emote:5800374:call_tortatvsherm];01:16:00;3;Libardoni;8a77a9d745d1b1eb8bb2;[emote:39402:Flowie];01:18:39;NAO;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;4061f2d61327bc54c13b;[emote:5800374:call_tortatvsherm];01:16:01;1;Libardoni;09e9e4dc8352b03d2876;[emote:39402:Flowie];01:18:39;NAO;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;4061f2d61327bc54c13b;[emote:5800374:call_tortatvsherm];01:16:01;2;Libardoni;8a77a9d745d1b1eb8bb2;[emote:39402:Flowie];01:18:39;NAO;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;4061f2d61327bc54c13b;[emote:5800374:call_tortatvsherm];01:16:01;3;KickBot;dae363687969683470b0;'@Libardoni acabou de presentear com 1 tênis!;01:18:44;NAO;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;09e9e4dc8352b03d2876;[emote:39402:Flowie];01:18:39;1;Libardoni;8a77a9d745d1b1eb8bb2;[emote:39402:Flowie];01:18:39;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;09e9e4dc8352b03d2876;[emote:39402:Flowie];01:18:39;2;KickBot;dae363687969683470b0;'@Libardoni acabou de presentear com 1 tênis!;01:18:44;NAO;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;09e9e4dc8352b03d2876;[emote:39402:Flowie];01:18:39;3;KickBot;7436b717c96c6021e634;'@Otessete acabou de presentear com 1 tênis!;01:18:51;NAO;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;8a77a9d745d1b1eb8bb2;[emote:39402:Flowie];01:18:39;1;KickBot;dae363687969683470b0;'@Libardoni acabou de presentear com 1 tênis!;01:18:44;NAO;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;8a77a9d745d1b1eb8bb2;[emote:39402:Flowie];01:18:39;2;KickBot;7436b717c96c6021e634;'@Otessete acabou de presentear com 1 tênis!;01:18:51;NAO;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;8a77a9d745d1b1eb8bb2;[emote:39402:Flowie];01:18:39;3;Libardoni;6259ce228072d75ed2cc;tem que treina mais em;01:18:52;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;cd0904b6ca813c69cb3f;[emote:5748120:collectiblesGG];01:19:33;1;Libardoni;41d0c2b328d937c6265b;[emote:5748043:collectiblesAINTNOWAY];01:19:41;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;cd0904b6ca813c69cb3f;[emote:5748120:collectiblesGG];01:19:33;2;Libardoni;4ab4cd1af6ee1f57217f;vou mudar amanha;01:21:11;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;cd0904b6ca813c69cb3f;[emote:5748120:collectiblesGG];01:19:33;3;Libardoni;f71fcc80a4300a6500d5;kkkkkkkkkkkkk;01:21:12;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;41d0c2b328d937c6265b;[emote:5748043:collectiblesAINTNOWAY];01:19:41;1;Libardoni;4ab4cd1af6ee1f57217f;vou mudar amanha;01:21:11;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;41d0c2b328d937c6265b;[emote:5748043:collectiblesAINTNOWAY];01:19:41;2;Libardoni;f71fcc80a4300a6500d5;kkkkkkkkkkkkk;01:21:12;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;41d0c2b328d937c6265b;[emote:5748043:collectiblesAINTNOWAY];01:19:41;3;Libardoni;002e81c5eda7d9cdd1eb;se acalme;01:21:16;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;48e47f636b7ec31cc18a;kkk;01:21:17;1;Libardoni;4dce66d2c9627b8f6d80;so testes;01:21:19;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;48e47f636b7ec31cc18a;kkk;01:21:17;2;EchoSpike;2f67c9e0ed92a6635e97;[emote:5748033:collectibleswideVIBE];01:21:25;NAO;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;48e47f636b7ec31cc18a;kkk;01:21:17;3;EchoSpike;34d3836d2943067c9725;[emote:5748033:collectibleswideVIBE];01:21:27;NAO;partial_or_unverified
+kick;skygamessg;122178553;EchoSpike;2f67c9e0ed92a6635e97;[emote:5748033:collectibleswideVIBE];01:21:25;1;EchoSpike;34d3836d2943067c9725;[emote:5748033:collectibleswideVIBE];01:21:27;SIM;partial_or_unverified
+kick;skygamessg;122178553;EchoSpike;2f67c9e0ed92a6635e97;[emote:5748033:collectibleswideVIBE];01:21:25;2;Libardoni;d9840f50c389e61a2732;!spin;01:21:46;NAO;partial_or_unverified
+kick;skygamessg;122178553;EchoSpike;2f67c9e0ed92a6635e97;[emote:5748033:collectibleswideVIBE];01:21:25;3;Libardoni;b2ed6bd2ef1a26a51e10;!spin;01:21:47;NAO;partial_or_unverified
+kick;skygamessg;122178553;EchoSpike;34d3836d2943067c9725;[emote:5748033:collectibleswideVIBE];01:21:27;1;Libardoni;d9840f50c389e61a2732;!spin;01:21:46;NAO;partial_or_unverified
+kick;skygamessg;122178553;EchoSpike;34d3836d2943067c9725;[emote:5748033:collectibleswideVIBE];01:21:27;2;Libardoni;b2ed6bd2ef1a26a51e10;!spin;01:21:47;NAO;partial_or_unverified
+kick;skygamessg;122178553;EchoSpike;34d3836d2943067c9725;[emote:5748033:collectibleswideVIBE];01:21:27;3;Libardoni;dfc739a3c237c8e51934;!spin;01:21:47;NAO;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;d9840f50c389e61a2732;!spin;01:21:46;1;Libardoni;b2ed6bd2ef1a26a51e10;!spin;01:21:47;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;d9840f50c389e61a2732;!spin;01:21:46;2;Libardoni;dfc739a3c237c8e51934;!spin;01:21:47;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;d9840f50c389e61a2732;!spin;01:21:46;3;Libardoni;167cb0931dd543a2df73;cade;01:21:49;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;b2ed6bd2ef1a26a51e10;!spin;01:21:47;1;Libardoni;dfc739a3c237c8e51934;!spin;01:21:47;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;b2ed6bd2ef1a26a51e10;!spin;01:21:47;2;Libardoni;167cb0931dd543a2df73;cade;01:21:49;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;b2ed6bd2ef1a26a51e10;!spin;01:21:47;3;KickBot;8692a31ae0172515ebac;🚀 Quem chegou agora já chega deixando o follow 👀;01:22:29;NAO;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;dfc739a3c237c8e51934;!spin;01:21:47;1;Libardoni;167cb0931dd543a2df73;cade;01:21:49;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;dfc739a3c237c8e51934;!spin;01:21:47;2;KickBot;8692a31ae0172515ebac;🚀 Quem chegou agora já chega deixando o follow 👀;01:22:29;NAO;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;dfc739a3c237c8e51934;!spin;01:21:47;3;'@MissXss;6bad6033e121a7780b74;'@LouiseVillany visited our channel with 117 viewers. Thank you for your visit, welcome [emote:37245:peepoDJ] [emote:37245:peepoDJ] [emote:37245:peepoDJ];01:24:17;NAO;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;167cb0931dd543a2df73;cade;01:21:49;1;KickBot;8692a31ae0172515ebac;🚀 Quem chegou agora já chega deixando o follow 👀;01:22:29;NAO;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;167cb0931dd543a2df73;cade;01:21:49;2;'@MissXss;6bad6033e121a7780b74;'@LouiseVillany visited our channel with 117 viewers. Thank you for your visit, welcome [emote:37245:peepoDJ] [emote:37245:peepoDJ] [emote:37245:peepoDJ];01:24:17;NAO;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;167cb0931dd543a2df73;cade;01:21:49;3;VandaoWinchester;8a4a97eea7af866f0652;bom dia na melhor forma 💚 tmj;01:24:33;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;8692a31ae0172515ebac;🚀 Quem chegou agora já chega deixando o follow 👀;01:22:29;1;'@MissXss;6bad6033e121a7780b74;'@LouiseVillany visited our channel with 117 viewers. Thank you for your visit, welcome [emote:37245:peepoDJ] [emote:37245:peepoDJ] [emote:37245:peepoDJ];01:24:17;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;8692a31ae0172515ebac;🚀 Quem chegou agora já chega deixando o follow 👀;01:22:29;2;VandaoWinchester;8a4a97eea7af866f0652;bom dia na melhor forma 💚 tmj;01:24:33;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;8692a31ae0172515ebac;🚀 Quem chegou agora já chega deixando o follow 👀;01:22:29;3;VandaoWinchester;b24087ec1c685a2be9c5;[emote:5748067:collectiblesLETSGO];01:24:34;NAO;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;c71d10031dafc13944bb;[emote:5748043:collectiblesAINTNOWAY];01:25:05;1;LouiseVillany;5a0396bb08cbed636a87;Boa noite;01:25:10;NAO;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;c71d10031dafc13944bb;[emote:5748043:collectiblesAINTNOWAY];01:25:05;2;LouiseVillany;29d5888e28ff6bd75f5d;Boa live;01:25:15;NAO;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;c71d10031dafc13944bb;[emote:5748043:collectiblesAINTNOWAY];01:25:05;3;Libardoni;2198481501c9b8208bb7;[emote:5748120:collectiblesGG];01:25:16;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;2198481501c9b8208bb7;[emote:5748120:collectiblesGG];01:25:16;1;LouiseVillany;e645fe2eb6556cf8664e;[emote:39251:beeBobble][emote:39251:beeBobble][emote:39251:beeBobble];01:25:21;NAO;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;2198481501c9b8208bb7;[emote:5748120:collectiblesGG];01:25:16;2;Libardoni;a0c0411c68b81aaa011b;kkk;01:25:29;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;2198481501c9b8208bb7;[emote:5748120:collectiblesGG];01:25:16;3;Libardoni;94fa3ab22e23f488401c;isso;01:25:32;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;a0c0411c68b81aaa011b;kkk;01:25:29;1;Libardoni;94fa3ab22e23f488401c;isso;01:25:32;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;a0c0411c68b81aaa011b;kkk;01:25:29;2;LouiseVillany;5097bb623d96939f5f26;Obrigada;01:25:34;NAO;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;a0c0411c68b81aaa011b;kkk;01:25:29;3;Libardoni;dd708a3f048c3295577a;deu sorte que não foi no pra me manda um sub;01:25:45;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;94fa3ab22e23f488401c;isso;01:25:32;1;LouiseVillany;5097bb623d96939f5f26;Obrigada;01:25:34;NAO;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;94fa3ab22e23f488401c;isso;01:25:32;2;Libardoni;dd708a3f048c3295577a;deu sorte que não foi no pra me manda um sub;01:25:45;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;94fa3ab22e23f488401c;isso;01:25:32;3;Libardoni;9f4d34db0f1b3919563b;kkkkkkkkkk;01:25:47;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;b2d07c65e007b988dd92;isso;01:26:15;1;Libardoni;0b0aa84df0053d14d8a3;kkkkkkkkk;01:26:17;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;b2d07c65e007b988dd92;isso;01:26:15;2;Libardoni;0dbea545d18b1c72eef2;kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk;01:26:41;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;b2d07c65e007b988dd92;isso;01:26:15;3;KickBot;71205e8fb847910e3943;🔥 Chat tá tímido hoje ou é impressão minha?;01:26:41;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;71205e8fb847910e3943;🔥 Chat tá tímido hoje ou é impressão minha?;01:26:41;1;Libardoni;4862189e2ad0463ee59e;kkkkkkkkkkkkkkkk;01:26:43;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;71205e8fb847910e3943;🔥 Chat tá tímido hoje ou é impressão minha?;01:26:41;2;Dhelra;801ff60b214395136d85;[emote:5747859:collectiblesCooked];01:27:00;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;71205e8fb847910e3943;🔥 Chat tá tímido hoje ou é impressão minha?;01:26:41;3;Dhelra;034f8a0e31ef758b8106;[emote:5748041:collectibleswideratJAM];01:27:00;NAO;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;4862189e2ad0463ee59e;kkkkkkkkkkkkkkkk;01:26:43;1;Dhelra;801ff60b214395136d85;[emote:5747859:collectiblesCooked];01:27:00;NAO;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;4862189e2ad0463ee59e;kkkkkkkkkkkkkkkk;01:26:43;2;Dhelra;034f8a0e31ef758b8106;[emote:5748041:collectibleswideratJAM];01:27:00;NAO;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;4862189e2ad0463ee59e;kkkkkkkkkkkkkkkk;01:26:43;3;Dhelra;cc472e3565debb2bbbcc;[emote:5747859:collectiblesCooked];01:27:01;NAO;partial_or_unverified
+kick;skygamessg;122178553;Dhelra;801ff60b214395136d85;[emote:5747859:collectiblesCooked];01:27:00;1;Dhelra;034f8a0e31ef758b8106;[emote:5748041:collectibleswideratJAM];01:27:00;SIM;partial_or_unverified
+kick;skygamessg;122178553;Dhelra;801ff60b214395136d85;[emote:5747859:collectiblesCooked];01:27:00;2;Dhelra;cc472e3565debb2bbbcc;[emote:5747859:collectiblesCooked];01:27:01;SIM;partial_or_unverified
+kick;skygamessg;122178553;Dhelra;801ff60b214395136d85;[emote:5747859:collectiblesCooked];01:27:00;3;Dhelra;f9ea37f2b82f840f7d86;[emote:5747859:collectiblesCooked];01:27:01;SIM;partial_or_unverified
+kick;skygamessg;122178553;Dhelra;034f8a0e31ef758b8106;[emote:5748041:collectibleswideratJAM];01:27:00;1;Dhelra;cc472e3565debb2bbbcc;[emote:5747859:collectiblesCooked];01:27:01;SIM;partial_or_unverified
+kick;skygamessg;122178553;Dhelra;034f8a0e31ef758b8106;[emote:5748041:collectibleswideratJAM];01:27:00;2;Dhelra;f9ea37f2b82f840f7d86;[emote:5747859:collectiblesCooked];01:27:01;SIM;partial_or_unverified
+kick;skygamessg;122178553;Dhelra;034f8a0e31ef758b8106;[emote:5748041:collectibleswideratJAM];01:27:00;3;Dhelra;edf969b4a174857952ab;[emote:5748041:collectibleswideratJAM];01:27:01;SIM;partial_or_unverified
+kick;skygamessg;122178553;Dhelra;cc472e3565debb2bbbcc;[emote:5747859:collectiblesCooked];01:27:01;1;Dhelra;f9ea37f2b82f840f7d86;[emote:5747859:collectiblesCooked];01:27:01;SIM;partial_or_unverified
+kick;skygamessg;122178553;Dhelra;cc472e3565debb2bbbcc;[emote:5747859:collectiblesCooked];01:27:01;2;Dhelra;edf969b4a174857952ab;[emote:5748041:collectibleswideratJAM];01:27:01;SIM;partial_or_unverified
+kick;skygamessg;122178553;Dhelra;cc472e3565debb2bbbcc;[emote:5747859:collectiblesCooked];01:27:01;3;EchoSpike;19fe1f2e24e36d1f56be;blessed stream much luv;01:27:10;NAO;partial_or_unverified
+kick;skygamessg;122178553;Dhelra;f9ea37f2b82f840f7d86;[emote:5747859:collectiblesCooked];01:27:01;1;Dhelra;edf969b4a174857952ab;[emote:5748041:collectibleswideratJAM];01:27:01;SIM;partial_or_unverified
+kick;skygamessg;122178553;Dhelra;f9ea37f2b82f840f7d86;[emote:5747859:collectiblesCooked];01:27:01;2;EchoSpike;19fe1f2e24e36d1f56be;blessed stream much luv;01:27:10;NAO;partial_or_unverified
+kick;skygamessg;122178553;Dhelra;f9ea37f2b82f840f7d86;[emote:5747859:collectiblesCooked];01:27:01;3;ChrisAM;7b56fc14691d7e8d62c2;[emote:3806344:l0-l0Westside];01:32:57;NAO;partial_or_unverified
+kick;skygamessg;122178553;Dhelra;edf969b4a174857952ab;[emote:5748041:collectibleswideratJAM];01:27:01;1;EchoSpike;19fe1f2e24e36d1f56be;blessed stream much luv;01:27:10;NAO;partial_or_unverified
+kick;skygamessg;122178553;Dhelra;edf969b4a174857952ab;[emote:5748041:collectibleswideratJAM];01:27:01;2;ChrisAM;7b56fc14691d7e8d62c2;[emote:3806344:l0-l0Westside];01:32:57;NAO;partial_or_unverified
+kick;skygamessg;122178553;Dhelra;edf969b4a174857952ab;[emote:5748041:collectibleswideratJAM];01:27:01;3;call_tortatv;3b068a14d5cf0e652f2a;[emote:5743546:call_tortatvcallrs];01:33:04;NAO;partial_or_unverified
+kick;skygamessg;122178553;ChrisAM;7b56fc14691d7e8d62c2;[emote:3806344:l0-l0Westside];01:32:57;1;call_tortatv;3b068a14d5cf0e652f2a;[emote:5743546:call_tortatvcallrs];01:33:04;NAO;partial_or_unverified
+kick;skygamessg;122178553;ChrisAM;7b56fc14691d7e8d62c2;[emote:3806344:l0-l0Westside];01:32:57;2;call_tortatv;d1c0c312425fdd21140b;[emote:5800426:call_tortatviorio];01:33:04;NAO;partial_or_unverified
+kick;skygamessg;122178553;ChrisAM;7b56fc14691d7e8d62c2;[emote:3806344:l0-l0Westside];01:32:57;3;call_tortatv;2d7fe4815f9b5ec31a98;[emote:5750896:call_tortatvcalliorii];01:33:05;NAO;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;d1c0c312425fdd21140b;[emote:5800426:call_tortatviorio];01:33:04;1;call_tortatv;2d7fe4815f9b5ec31a98;[emote:5750896:call_tortatvcalliorii];01:33:05;SIM;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;d1c0c312425fdd21140b;[emote:5800426:call_tortatviorio];01:33:04;2;EchoSpike;f16075343bde4bf3c455;lfggg;01:40:54;NAO;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;d1c0c312425fdd21140b;[emote:5800426:call_tortatviorio];01:33:04;3;Libardoni;c5e888c00c9916776853;!spin;01:47:11;NAO;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;c5e888c00c9916776853;!spin;01:47:11;1;Libardoni;4f632cb156b7aeef8722;meu deus;01:47:46;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;c5e888c00c9916776853;!spin;01:47:11;2;Libardoni;1f56284df2c49b3f00f5;kkkkkkkkkkkkkkkk;01:47:47;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;c5e888c00c9916776853;!spin;01:47:11;3;KickBot;8e44cbda1bce4c8c6e65;🔥 Chat tá tímido hoje ou é impressão minha?;01:48:08;NAO;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;1f56284df2c49b3f00f5;kkkkkkkkkkkkkkkk;01:47:47;1;KickBot;8e44cbda1bce4c8c6e65;🔥 Chat tá tímido hoje ou é impressão minha?;01:48:08;NAO;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;1f56284df2c49b3f00f5;kkkkkkkkkkkkkkkk;01:47:47;2;Libardoni;5bc141b78de627b34b3a;cade;01:53:56;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;1f56284df2c49b3f00f5;kkkkkkkkkkkkkkkk;01:47:47;3;Libardoni;3729fc89001591595fad;!spin;01:54:01;SIM;partial_or_unverified
+kick;skygamessg;122178553;KickBot;8e44cbda1bce4c8c6e65;🔥 Chat tá tímido hoje ou é impressão minha?;01:48:08;1;Libardoni;5bc141b78de627b34b3a;cade;01:53:56;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;8e44cbda1bce4c8c6e65;🔥 Chat tá tímido hoje ou é impressão minha?;01:48:08;2;Libardoni;3729fc89001591595fad;!spin;01:54:01;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;8e44cbda1bce4c8c6e65;🔥 Chat tá tímido hoje ou é impressão minha?;01:48:08;3;Libardoni;2a416a208595afa8067f;to esperando até agora;01:54:09;NAO;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;5bc141b78de627b34b3a;cade;01:53:56;1;Libardoni;3729fc89001591595fad;!spin;01:54:01;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;5bc141b78de627b34b3a;cade;01:53:56;2;Libardoni;2a416a208595afa8067f;to esperando até agora;01:54:09;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;5bc141b78de627b34b3a;cade;01:53:56;3;Libardoni;91b883afdf866fa276b9;vai ir no chat gpt persquisa uma;01:54:25;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;3729fc89001591595fad;!spin;01:54:01;1;Libardoni;2a416a208595afa8067f;to esperando até agora;01:54:09;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;3729fc89001591595fad;!spin;01:54:01;2;Libardoni;91b883afdf866fa276b9;vai ir no chat gpt persquisa uma;01:54:25;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;3729fc89001591595fad;!spin;01:54:01;3;Libardoni;dc3f7b94b6524beaf2ee;é foda;01:54:28;SIM;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;17ed8c963c9444bc89d3;[emote:5800426:call_tortatviorio];01:59:49;1;CrisResidentEvil;814f71743ecc0f98e95e;Tô aqui assistindo o skygamessg e não consigo sair!;02:02:29;NAO;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;17ed8c963c9444bc89d3;[emote:5800426:call_tortatviorio];01:59:49;2;Libardoni;c2c4f17e44be7a0d0850;!spin;02:02:55;NAO;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;17ed8c963c9444bc89d3;[emote:5800426:call_tortatviorio];01:59:49;3;Libardoni;409e33495592cefed2b5;quero ganha;02:02:57;NAO;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;c2c4f17e44be7a0d0850;!spin;02:02:55;1;Libardoni;409e33495592cefed2b5;quero ganha;02:02:57;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;c2c4f17e44be7a0d0850;!spin;02:02:55;2;Libardoni;c8b251b5d000570fd269;paga pra nois;02:03:00;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;c2c4f17e44be7a0d0850;!spin;02:02:55;3;EchoSpike;3469cc33bdce4636a13a;still here chillin and vibin [emote:5748094:collectiblesSNIFFA];02:03:19;NAO;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;79f22378449d92b3a452;[emote:5748043:collectiblesAINTNOWAY];02:03:24;1;Libardoni;d3175bfa0dc9ac18198f;[emote:39402:Flowie];02:03:26;SIM;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;79f22378449d92b3a452;[emote:5748043:collectiblesAINTNOWAY];02:03:24;2;KickBot;1b5cd8a49271121ca501;🔥 Chat tá tímido hoje ou é impressão minha?;02:04:29;NAO;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;79f22378449d92b3a452;[emote:5748043:collectiblesAINTNOWAY];02:03:24;3;xFrYdA;f5954a9de4cdb8c78e87;!spin;02:05:22;NAO;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;d3175bfa0dc9ac18198f;[emote:39402:Flowie];02:03:26;1;KickBot;1b5cd8a49271121ca501;🔥 Chat tá tímido hoje ou é impressão minha?;02:04:29;NAO;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;d3175bfa0dc9ac18198f;[emote:39402:Flowie];02:03:26;2;xFrYdA;f5954a9de4cdb8c78e87;!spin;02:05:22;NAO;partial_or_unverified
+kick;skygamessg;122178553;Libardoni;d3175bfa0dc9ac18198f;[emote:39402:Flowie];02:03:26;3;ErenLore;1e5ac44d6e2df4f60e57;[emote:4578562:ErenLoreW];02:08:04;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;1b5cd8a49271121ca501;🔥 Chat tá tímido hoje ou é impressão minha?;02:04:29;1;xFrYdA;f5954a9de4cdb8c78e87;!spin;02:05:22;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;1b5cd8a49271121ca501;🔥 Chat tá tímido hoje ou é impressão minha?;02:04:29;2;ErenLore;1e5ac44d6e2df4f60e57;[emote:4578562:ErenLoreW];02:08:04;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;1b5cd8a49271121ca501;🔥 Chat tá tímido hoje ou é impressão minha?;02:04:29;3;ErenLore;c1ac4a5385db0be7bfb0;[emote:39402:Flowie];02:08:04;NAO;partial_or_unverified
+kick;skygamessg;122178553;xFrYdA;f5954a9de4cdb8c78e87;!spin;02:05:22;1;ErenLore;1e5ac44d6e2df4f60e57;[emote:4578562:ErenLoreW];02:08:04;NAO;partial_or_unverified
+kick;skygamessg;122178553;xFrYdA;f5954a9de4cdb8c78e87;!spin;02:05:22;2;ErenLore;c1ac4a5385db0be7bfb0;[emote:39402:Flowie];02:08:04;NAO;partial_or_unverified
+kick;skygamessg;122178553;xFrYdA;f5954a9de4cdb8c78e87;!spin;02:05:22;3;ErenLore;166eba50c2d71e7c544f;[emote:4578562:ErenLoreW];02:08:09;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;1e5ac44d6e2df4f60e57;[emote:4578562:ErenLoreW];02:08:04;1;ErenLore;c1ac4a5385db0be7bfb0;[emote:39402:Flowie];02:08:04;SIM;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;1e5ac44d6e2df4f60e57;[emote:4578562:ErenLoreW];02:08:04;2;ErenLore;166eba50c2d71e7c544f;[emote:4578562:ErenLoreW];02:08:09;SIM;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;1e5ac44d6e2df4f60e57;[emote:4578562:ErenLoreW];02:08:04;3;EchoSpike;b9bb175a3481e2cd7584;[emote:5748094:collectiblesSNIFFA] [emote:5748094:collectiblesSNIFFA] [emote:5748094:collectiblesSNIFFA];02:22:33;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;c1ac4a5385db0be7bfb0;[emote:39402:Flowie];02:08:04;1;ErenLore;166eba50c2d71e7c544f;[emote:4578562:ErenLoreW];02:08:09;SIM;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;c1ac4a5385db0be7bfb0;[emote:39402:Flowie];02:08:04;2;EchoSpike;b9bb175a3481e2cd7584;[emote:5748094:collectiblesSNIFFA] [emote:5748094:collectiblesSNIFFA] [emote:5748094:collectiblesSNIFFA];02:22:33;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;c1ac4a5385db0be7bfb0;[emote:39402:Flowie];02:08:04;3;EchoSpike;d8f3b29da3e20c9d43aa;coffee timee;02:23:55;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;166eba50c2d71e7c544f;[emote:4578562:ErenLoreW];02:08:09;1;EchoSpike;b9bb175a3481e2cd7584;[emote:5748094:collectiblesSNIFFA] [emote:5748094:collectiblesSNIFFA] [emote:5748094:collectiblesSNIFFA];02:22:33;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;166eba50c2d71e7c544f;[emote:4578562:ErenLoreW];02:08:09;2;EchoSpike;d8f3b29da3e20c9d43aa;coffee timee;02:23:55;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;166eba50c2d71e7c544f;[emote:4578562:ErenLoreW];02:08:09;3;KickBot;a5643909aa7e416d4b3b;Obrigado por seguir @ashraFPS;02:24:43;NAO;partial_or_unverified
+kick;skygamessg;122178553;ashraFPS;63a7d9bb47627a5c536e;[emote:5748007:collectiblesGoldenW];02:24:43;1;'@MissXss;8a063950d3609251a53c;'@ashraFPS followed us! Welcome! Together with you, we are now a team of 1131 and we are happy to have you with us.;02:24:44;NAO;partial_or_unverified
+kick;skygamessg;122178553;ashraFPS;63a7d9bb47627a5c536e;[emote:5748007:collectiblesGoldenW];02:24:43;2;ashraFPS;bd0680a7a226bd8eb9e9;W stream and Great vibes!;02:24:45;SIM;partial_or_unverified
+kick;skygamessg;122178553;ashraFPS;63a7d9bb47627a5c536e;[emote:5748007:collectiblesGoldenW];02:24:43;3;ashraFPS;ae12498d22c54d86a9e5;[emote:5748007:collectiblesGoldenW];02:24:45;SIM;partial_or_unverified
+kick;skygamessg;122178553;ashraFPS;ae12498d22c54d86a9e5;[emote:5748007:collectiblesGoldenW];02:24:45;1;ashraFPS;619b66e38012a3914ff9;[emote:5748007:collectiblesGoldenW];02:24:46;SIM;partial_or_unverified
+kick;skygamessg;122178553;ashraFPS;ae12498d22c54d86a9e5;[emote:5748007:collectiblesGoldenW];02:24:45;2;ashraFPS;602d0f2c546189153141;[emote:5748007:collectiblesGoldenW];02:24:46;SIM;partial_or_unverified
+kick;skygamessg;122178553;ashraFPS;ae12498d22c54d86a9e5;[emote:5748007:collectiblesGoldenW];02:24:45;3;KickBot;194ec02bc38cbad71aa3;'@iMouseeey acabou de presentear com 1 tênis!;02:25:07;NAO;partial_or_unverified
+kick;skygamessg;122178553;ashraFPS;619b66e38012a3914ff9;[emote:5748007:collectiblesGoldenW];02:24:46;1;ashraFPS;602d0f2c546189153141;[emote:5748007:collectiblesGoldenW];02:24:46;SIM;partial_or_unverified
+kick;skygamessg;122178553;ashraFPS;619b66e38012a3914ff9;[emote:5748007:collectiblesGoldenW];02:24:46;2;KickBot;194ec02bc38cbad71aa3;'@iMouseeey acabou de presentear com 1 tênis!;02:25:07;NAO;partial_or_unverified
+kick;skygamessg;122178553;ashraFPS;619b66e38012a3914ff9;[emote:5748007:collectiblesGoldenW];02:24:46;3;call_tortatv;1e0e115d4ab13f892751;[emote:5889215:call_tortatvhau];02:25:17;NAO;partial_or_unverified
+kick;skygamessg;122178553;ashraFPS;602d0f2c546189153141;[emote:5748007:collectiblesGoldenW];02:24:46;1;KickBot;194ec02bc38cbad71aa3;'@iMouseeey acabou de presentear com 1 tênis!;02:25:07;NAO;partial_or_unverified
+kick;skygamessg;122178553;ashraFPS;602d0f2c546189153141;[emote:5748007:collectiblesGoldenW];02:24:46;2;call_tortatv;1e0e115d4ab13f892751;[emote:5889215:call_tortatvhau];02:25:17;NAO;partial_or_unverified
+kick;skygamessg;122178553;ashraFPS;602d0f2c546189153141;[emote:5748007:collectiblesGoldenW];02:24:46;3;call_tortatv;0341eb95b9754d9b46a1;tudo certinho ae;02:25:24;NAO;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;1e0e115d4ab13f892751;[emote:5889215:call_tortatvhau];02:25:17;1;call_tortatv;0341eb95b9754d9b46a1;tudo certinho ae;02:25:24;SIM;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;1e0e115d4ab13f892751;[emote:5889215:call_tortatvhau];02:25:17;2;call_tortatv;49189fed503933278920;to por aqui tb;02:25:28;SIM;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;1e0e115d4ab13f892751;[emote:5889215:call_tortatvhau];02:25:17;3;KickBot;15a95c83ea38d5bd2c72;🔥 Chat tá tímido hoje ou é impressão minha?;02:26:10;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;15a95c83ea38d5bd2c72;🔥 Chat tá tímido hoje ou é impressão minha?;02:26:10;1;KickBot;9b067f1cb1f4f2785d5f;Obrigado por seguir @FANTASMA_GIRL;02:28:55;SIM;partial_or_unverified
+kick;skygamessg;122178553;KickBot;15a95c83ea38d5bd2c72;🔥 Chat tá tímido hoje ou é impressão minha?;02:26:10;2;'@MissXss;733412cd641844fc56b7;'@FANTASMA_GIRL followed us! Welcome! Together with you, we are now a team of 1132 and we are happy to have you with us.;02:28:56;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;15a95c83ea38d5bd2c72;🔥 Chat tá tímido hoje ou é impressão minha?;02:26:10;3;FANTASMA_GIRL;363e681c2fba49aeeaf6;achei;02:29:11;NAO;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;77ff685d68b00fe2bdcb;[emote:5747880:collectiblesglorp][emote:5747880:collectiblesglorp];02:29:17;1;FANTASMA_GIRL;9d90da1a64eef120e94d;misericordia;02:29:20;SIM;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;77ff685d68b00fe2bdcb;[emote:5747880:collectiblesglorp][emote:5747880:collectiblesglorp];02:29:17;2;FANTASMA_GIRL;3b9491b934f4ef42e8ab;kakakkakaka;02:29:44;SIM;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;77ff685d68b00fe2bdcb;[emote:5747880:collectiblesglorp][emote:5747880:collectiblesglorp];02:29:17;3;FANTASMA_GIRL;5f80a3e5c996e0942b00;[emote:5747880:collectiblesglorp][emote:5747880:collectiblesglorp];02:29:49;SIM;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;5f80a3e5c996e0942b00;[emote:5747880:collectiblesglorp][emote:5747880:collectiblesglorp];02:29:49;1;FANTASMA_GIRL;1034821d04929c197fe9;misericordia a frida vai e te bate disso;02:30:04;SIM;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;5f80a3e5c996e0942b00;[emote:5747880:collectiblesglorp][emote:5747880:collectiblesglorp];02:29:49;2;FANTASMA_GIRL;37d54925be03091177cf;[emote:2782363:tinapichunezukoLETSGO][emote:2782363:tinapichunezukoLETSGO];02:30:06;SIM;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;5f80a3e5c996e0942b00;[emote:5747880:collectiblesglorp][emote:5747880:collectiblesglorp];02:29:49;3;FANTASMA_GIRL;664b4fd2655807866ee2;olko;02:30:22;SIM;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;0742776b9f6f624d897f;[emote:5747950:collectiblesKEKL];02:30:39;1;FANTASMA_GIRL;247bfd13e05041f14ad1;[emote:5747950:collectiblesKEKL];02:30:40;SIM;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;0742776b9f6f624d897f;[emote:5747950:collectiblesKEKL];02:30:39;2;xFrYdA;ddaa34b737874150a714;eu q resgato;02:30:52;NAO;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;0742776b9f6f624d897f;[emote:5747950:collectiblesKEKL];02:30:39;3;xFrYdA;6d8b303660afb11293f5;tira pra ver se nao apanha;02:30:59;NAO;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;247bfd13e05041f14ad1;[emote:5747950:collectiblesKEKL];02:30:40;1;xFrYdA;ddaa34b737874150a714;eu q resgato;02:30:52;NAO;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;247bfd13e05041f14ad1;[emote:5747950:collectiblesKEKL];02:30:40;2;xFrYdA;6d8b303660afb11293f5;tira pra ver se nao apanha;02:30:59;NAO;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;247bfd13e05041f14ad1;[emote:5747950:collectiblesKEKL];02:30:40;3;FANTASMA_GIRL;e9dd5f2054b967f4ec77;kakaka;02:31:00;SIM;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;a67a87bc0331079b9816;[emote:5748042:collectiblesAAAA];02:31:41;1;FANTASMA_GIRL;3b4732eadc267361cfc3;[emote:5748042:collectiblesAAAA];02:31:42;SIM;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;a67a87bc0331079b9816;[emote:5748042:collectiblesAAAA];02:31:41;2;FANTASMA_GIRL;1203a8e0f0555640d8e5;[emote:5748042:collectiblesAAAA];02:31:42;SIM;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;a67a87bc0331079b9816;[emote:5748042:collectiblesAAAA];02:31:41;3;FANTASMA_GIRL;40800780b0335f4362da;kakakkaka;02:32:03;SIM;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;3b4732eadc267361cfc3;[emote:5748042:collectiblesAAAA];02:31:42;1;FANTASMA_GIRL;1203a8e0f0555640d8e5;[emote:5748042:collectiblesAAAA];02:31:42;SIM;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;3b4732eadc267361cfc3;[emote:5748042:collectiblesAAAA];02:31:42;2;FANTASMA_GIRL;40800780b0335f4362da;kakakkaka;02:32:03;SIM;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;3b4732eadc267361cfc3;[emote:5748042:collectiblesAAAA];02:31:42;3;FANTASMA_GIRL;9403add637398323ed17;mds cara;02:32:12;SIM;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;1203a8e0f0555640d8e5;[emote:5748042:collectiblesAAAA];02:31:42;1;FANTASMA_GIRL;40800780b0335f4362da;kakakkaka;02:32:03;SIM;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;1203a8e0f0555640d8e5;[emote:5748042:collectiblesAAAA];02:31:42;2;FANTASMA_GIRL;9403add637398323ed17;mds cara;02:32:12;SIM;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;1203a8e0f0555640d8e5;[emote:5748042:collectiblesAAAA];02:31:42;3;NAMOSCA;a5a18fc4b0eacb0d0ebe;obrigado pela live skygamessg [emote:37232:PeepoClap];02:32:26;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;a3a82b10b95b9fe52ef7;🚀 Quem chegou agora já chega deixando o follow 👀;02:33:58;1;Jonnyquestsupreme;3f0ffa785276c8185e94;[emote:5748023:collectiblesLMAO];02:34:35;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;a3a82b10b95b9fe52ef7;🚀 Quem chegou agora já chega deixando o follow 👀;02:33:58;2;MinaNoNihon;97d5584650606489a3d1;[emote:5876936:mina-s2-nihonMInadizOI];02:38:03;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;a3a82b10b95b9fe52ef7;🚀 Quem chegou agora já chega deixando o follow 👀;02:33:58;3;MinaNoNihon;fff0e1550e520e232a16;[emote:5570312:mina-s2-nihonsablelovez];02:38:10;NAO;partial_or_unverified
+kick;skygamessg;122178553;ChrisAM;7d1f655ea902226269ed;[emote:3806344:l0-l0Westside];02:39:20;1;MinaNoNihon;9c49d0aab09607ef6071;vai lançar dia 19;02:39:22;NAO;partial_or_unverified
+kick;skygamessg;122178553;ChrisAM;7d1f655ea902226269ed;[emote:3806344:l0-l0Westside];02:39:20;2;MinaNoNihon;1a9040389a598c122065;do sapo?;02:39:26;NAO;partial_or_unverified
+kick;skygamessg;122178553;ChrisAM;7d1f655ea902226269ed;[emote:3806344:l0-l0Westside];02:39:20;3;MinaNoNihon;3755f47b5e20207770cb;nao jogou com o Lion/;02:39:34;NAO;partial_or_unverified
+kick;skygamessg;122178553;ChrisAM;eacdf122fc34a9e4f602;[emote:3806344:l0-l0Westside];02:49:55;1;Dollface_Amordepessoa;3451353e0d4f8846e012;e quem manda tbm kkkkk;02:49:58;NAO;partial_or_unverified
+kick;skygamessg;122178553;ChrisAM;eacdf122fc34a9e4f602;[emote:3806344:l0-l0Westside];02:49:55;2;FANTASMA_GIRL;5d7cb41734fe15e94e3e;[emote:5748122:collectiblespepeD][emote:5748122:collectiblespepeD][emote:5748122:collectiblespepeD];02:50:02;NAO;partial_or_unverified
+kick;skygamessg;122178553;ChrisAM;eacdf122fc34a9e4f602;[emote:3806344:l0-l0Westside];02:49:55;3;KickBot;a80420fcf2eee6d1f08c;🔥 Chat tá tímido hoje ou é impressão minha?;02:50:21;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;a80420fcf2eee6d1f08c;🔥 Chat tá tímido hoje ou é impressão minha?;02:50:21;1;FANTASMA_GIRL;5f93761931bfccb070ab;[emote:4446090:tinapichuJUMPIE][emote:4446090:tinapichuJUMPIE];02:50:25;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;a80420fcf2eee6d1f08c;🔥 Chat tá tímido hoje ou é impressão minha?;02:50:21;2;Dollface_Amordepessoa;d0493ae176f38940b1c1;a coitada da kell toma cada susto;02:51:00;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;a80420fcf2eee6d1f08c;🔥 Chat tá tímido hoje ou é impressão minha?;02:50:21;3;imkingoo;a3c123ac6b6fe63e74fc;eu durmo e acordo e vc ta morto;02:51:24;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;fd55c0e904b2a8e52dd1;[emote:5635447:bebell4ga];02:51:26;1;imkingoo;5a23f62c8aa6ff04d9a1;culpa do Jonny;02:51:54;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;fd55c0e904b2a8e52dd1;[emote:5635447:bebell4ga];02:51:26;2;imkingoo;f9195e009010c9c81a56;[emote:5756381:modCheck];02:54:15;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;fd55c0e904b2a8e52dd1;[emote:5635447:bebell4ga];02:51:26;3;call_tortatv;5dfc29b67d72e29af52c;[emote:5889215:call_tortatvhau];02:57:17;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;f9195e009010c9c81a56;[emote:5756381:modCheck];02:54:15;1;call_tortatv;5dfc29b67d72e29af52c;[emote:5889215:call_tortatvhau];02:57:17;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;f9195e009010c9c81a56;[emote:5756381:modCheck];02:54:15;2;imkingoo;3fd23fa49f6a645dd5f6;[emote:5635447:bebell4ga];03:00:38;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;f9195e009010c9c81a56;[emote:5756381:modCheck];02:54:15;3;CrisResidentEvil;936d73c6da0aa6f19727;skygamessg tá entregando demais, parabéns cara!;03:05:46;NAO;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;5dfc29b67d72e29af52c;[emote:5889215:call_tortatvhau];02:57:17;1;imkingoo;3fd23fa49f6a645dd5f6;[emote:5635447:bebell4ga];03:00:38;NAO;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;5dfc29b67d72e29af52c;[emote:5889215:call_tortatvhau];02:57:17;2;CrisResidentEvil;936d73c6da0aa6f19727;skygamessg tá entregando demais, parabéns cara!;03:05:46;NAO;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;5dfc29b67d72e29af52c;[emote:5889215:call_tortatvhau];02:57:17;3;Arezitha;2a16cac119c36aeb6475;[emote:5748025:collectiblesclappi];03:11:12;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;3fd23fa49f6a645dd5f6;[emote:5635447:bebell4ga];03:00:38;1;CrisResidentEvil;936d73c6da0aa6f19727;skygamessg tá entregando demais, parabéns cara!;03:05:46;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;3fd23fa49f6a645dd5f6;[emote:5635447:bebell4ga];03:00:38;2;Arezitha;2a16cac119c36aeb6475;[emote:5748025:collectiblesclappi];03:11:12;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;3fd23fa49f6a645dd5f6;[emote:5635447:bebell4ga];03:00:38;3;Arezitha;61c2562e9cc572f7fe20;larga isso;03:11:17;NAO;partial_or_unverified
+kick;skygamessg;122178553;Arezitha;2a16cac119c36aeb6475;[emote:5748025:collectiblesclappi];03:11:12;1;Arezitha;61c2562e9cc572f7fe20;larga isso;03:11:17;SIM;partial_or_unverified
+kick;skygamessg;122178553;Arezitha;2a16cac119c36aeb6475;[emote:5748025:collectiblesclappi];03:11:12;2;Arezitha;69baa57a2b14aa097293;[emote:5748116:collectiblesAmogus];03:11:27;SIM;partial_or_unverified
+kick;skygamessg;122178553;Arezitha;2a16cac119c36aeb6475;[emote:5748025:collectiblesclappi];03:11:12;3;call_tortatv;a6a7d085ba17886e3f72;[emote:5800318:call_tortatvcalinoo];03:14:20;NAO;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;a6a7d085ba17886e3f72;[emote:5800318:call_tortatvcalinoo];03:14:20;1;call_tortatv;bfd0f04deb36b1565b21;[emote:5800318:call_tortatvcalinoo];03:14:21;SIM;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;a6a7d085ba17886e3f72;[emote:5800318:call_tortatvcalinoo];03:14:20;2;Dr4GON_NOIA;8d32b263c2d42e247aab;daleee sky bom dia pangaré;03:15:47;NAO;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;a6a7d085ba17886e3f72;[emote:5800318:call_tortatvcalinoo];03:14:20;3;imkingoo;5e9e865014c7d7478077;[emote:5747995:collectiblesThinking];03:18:20;NAO;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;bfd0f04deb36b1565b21;[emote:5800318:call_tortatvcalinoo];03:14:21;1;Dr4GON_NOIA;8d32b263c2d42e247aab;daleee sky bom dia pangaré;03:15:47;NAO;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;bfd0f04deb36b1565b21;[emote:5800318:call_tortatvcalinoo];03:14:21;2;imkingoo;5e9e865014c7d7478077;[emote:5747995:collectiblesThinking];03:18:20;NAO;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;bfd0f04deb36b1565b21;[emote:5800318:call_tortatvcalinoo];03:14:21;3;KickBot;cde684e729d52aac8001;🚀 Quem chegou agora já chega deixando o follow 👀;03:18:34;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;5e9e865014c7d7478077;[emote:5747995:collectiblesThinking];03:18:20;1;KickBot;cde684e729d52aac8001;🚀 Quem chegou agora já chega deixando o follow 👀;03:18:34;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;5e9e865014c7d7478077;[emote:5747995:collectiblesThinking];03:18:20;2;imkingoo;e7095b2744f036e32309;chamou de pangaré;03:18:36;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;5e9e865014c7d7478077;[emote:5747995:collectiblesThinking];03:18:20;3;'@MissXss;1d2f200d46a1922410f1;'@iMouseeey has left the team and unfollowed. We will miss you, hope to see you again soon. [emote:5756675:peepoRiot];03:18:48;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;cde684e729d52aac8001;🚀 Quem chegou agora já chega deixando o follow 👀;03:18:34;1;imkingoo;e7095b2744f036e32309;chamou de pangaré;03:18:36;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;cde684e729d52aac8001;🚀 Quem chegou agora já chega deixando o follow 👀;03:18:34;2;'@MissXss;1d2f200d46a1922410f1;'@iMouseeey has left the team and unfollowed. We will miss you, hope to see you again soon. [emote:5756675:peepoRiot];03:18:48;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;cde684e729d52aac8001;🚀 Quem chegou agora já chega deixando o follow 👀;03:18:34;3;Dr4GON_NOIA;45030529a4f8689a21d3;vo nd;03:20:38;NAO;partial_or_unverified
+kick;skygamessg;122178553;Dr4GON_NOIA;d786883054a0faf059a5;[emote:5748064:collectiblesCOGGERS];03:20:54;1;SEMNOMETV;1c83c2d935bd659f5981;Boa live! Suporte presente — quer que eu monitore o feed? 🛰🛰️👁👁️;03:21:05;NAO;partial_or_unverified
+kick;skygamessg;122178553;Dr4GON_NOIA;d786883054a0faf059a5;[emote:5748064:collectiblesCOGGERS];03:20:54;2;call_tortatv;4ce49f5f4089337116e1;[emote:5800318:call_tortatvcalinoo];03:37:19;NAO;partial_or_unverified
+kick;skygamessg;122178553;Dr4GON_NOIA;d786883054a0faf059a5;[emote:5748064:collectiblesCOGGERS];03:20:54;3;call_tortatv;2235f2de079d7b3cf6d3;[emote:5800313:call_tortatvcalino];03:37:19;NAO;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;4ce49f5f4089337116e1;[emote:5800318:call_tortatvcalinoo];03:37:19;1;call_tortatv;2235f2de079d7b3cf6d3;[emote:5800313:call_tortatvcalino];03:37:19;SIM;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;4ce49f5f4089337116e1;[emote:5800318:call_tortatvcalinoo];03:37:19;2;Dollface_Amordepessoa;513bb357b01b10e74cb2;ei;03:53:51;NAO;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;4ce49f5f4089337116e1;[emote:5800318:call_tortatvcalinoo];03:37:19;3;Dollface_Amordepessoa;365aebab33ceab93b0f1;desgraça;03:55:22;NAO;partial_or_unverified
+kick;skygamessg;122178553;Dollface_Amordepessoa;f9e8e2342f565ddb428c;kkkkkkkkkkk;03:55:27;1;Dollface_Amordepessoa;b2525d17e3413c29f80c;sono bateu ja;03:55:53;SIM;partial_or_unverified
+kick;skygamessg;122178553;Dollface_Amordepessoa;f9e8e2342f565ddb428c;kkkkkkkkkkk;03:55:27;2;Dollface_Amordepessoa;223c6e410c3b8dfabb03;vou passar o dono da voz pra fazer audios;03:56:30;SIM;partial_or_unverified
+kick;skygamessg;122178553;Dollface_Amordepessoa;f9e8e2342f565ddb428c;kkkkkkkkkkk;03:55:27;3;KickBot;55b7cdf0d9f6266c874b;🔥 Chat tá tímido hoje ou é impressão minha?;03:57:16;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;55b7cdf0d9f6266c874b;🔥 Chat tá tímido hoje ou é impressão minha?;03:57:16;1;CrisResidentEvil;a23b36d389480f90570f;Tô aqui desde o começo e valeu cada minuto!;04:03:27;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;55b7cdf0d9f6266c874b;🔥 Chat tá tímido hoje ou é impressão minha?;03:57:16;2;xFrYdA;3b3911e4530019f27fb8;[emote:5843266:libardoni02yeeeppp];04:12:47;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;55b7cdf0d9f6266c874b;🔥 Chat tá tímido hoje ou é impressão minha?;03:57:16;3;KickBot;ef1148d2540386b0c0b0;'@xFrYdA acabou de presentear com 1 tênis!;04:12:54;SIM;partial_or_unverified
+kick;skygamessg;122178553;CrisResidentEvil;a23b36d389480f90570f;Tô aqui desde o começo e valeu cada minuto!;04:03:27;1;xFrYdA;3b3911e4530019f27fb8;[emote:5843266:libardoni02yeeeppp];04:12:47;NAO;partial_or_unverified
+kick;skygamessg;122178553;CrisResidentEvil;a23b36d389480f90570f;Tô aqui desde o começo e valeu cada minuto!;04:03:27;2;KickBot;ef1148d2540386b0c0b0;'@xFrYdA acabou de presentear com 1 tênis!;04:12:54;NAO;partial_or_unverified
+kick;skygamessg;122178553;CrisResidentEvil;a23b36d389480f90570f;Tô aqui desde o começo e valeu cada minuto!;04:03:27;3;FerBetim;8134304fc1f0b2683812;Bom dia bora ótima sexta ai;04:13:07;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;a09ff1738a8f688b255e;[emote:4578562:ErenLoreW];04:36:44;1;ErenLore;5fd6ebb77c67eac77e50;[emote:39402:Flowie];04:36:48;SIM;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;a09ff1738a8f688b255e;[emote:4578562:ErenLoreW];04:36:44;2;ErenLore;e929e725998cc6e54568;[emote:4578562:ErenLoreW];04:36:49;SIM;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;a09ff1738a8f688b255e;[emote:4578562:ErenLoreW];04:36:44;3;Dollface_Amordepessoa;21fb0e209aee8b7b181a;[emote:5136119:skygamessghuuuuu][emote:5136125:skygamessgchoraaa];04:40:30;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;5fd6ebb77c67eac77e50;[emote:39402:Flowie];04:36:48;1;ErenLore;e929e725998cc6e54568;[emote:4578562:ErenLoreW];04:36:49;SIM;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;5fd6ebb77c67eac77e50;[emote:39402:Flowie];04:36:48;2;Dollface_Amordepessoa;21fb0e209aee8b7b181a;[emote:5136119:skygamessghuuuuu][emote:5136125:skygamessgchoraaa];04:40:30;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;5fd6ebb77c67eac77e50;[emote:39402:Flowie];04:36:48;3;feragamer14;7fbe532e491cb773bfa4;[emote:5747977:collectibleso7];04:44:54;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;e929e725998cc6e54568;[emote:4578562:ErenLoreW];04:36:49;1;Dollface_Amordepessoa;21fb0e209aee8b7b181a;[emote:5136119:skygamessghuuuuu][emote:5136125:skygamessgchoraaa];04:40:30;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;e929e725998cc6e54568;[emote:4578562:ErenLoreW];04:36:49;2;feragamer14;7fbe532e491cb773bfa4;[emote:5747977:collectibleso7];04:44:54;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;e929e725998cc6e54568;[emote:4578562:ErenLoreW];04:36:49;3;feragamer14;e4371d06465c8878c2cb;bom dia soldado;04:45:00;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;7e9c3f059e335a652a71;🔥 Chat tá tímido hoje ou é impressão minha?;04:47:22;1;dicasdodico;a1a8f4e52e5ad810c3f8;[emote:5748069:collectiblesLoading];04:51:05;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;7e9c3f059e335a652a71;🔥 Chat tá tímido hoje ou é impressão minha?;04:47:22;2;dicasdodico;8e6d11f319568a553d73;[emote:5748069:collectiblesLoading];04:51:05;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;7e9c3f059e335a652a71;🔥 Chat tá tímido hoje ou é impressão minha?;04:47:22;3;dicasdodico;bf003d61841e7f700465;mandioca;04:51:15;NAO;partial_or_unverified
+kick;skygamessg;122178553;dicasdodico;a1a8f4e52e5ad810c3f8;[emote:5748069:collectiblesLoading];04:51:05;1;dicasdodico;8e6d11f319568a553d73;[emote:5748069:collectiblesLoading];04:51:05;SIM;partial_or_unverified
+kick;skygamessg;122178553;dicasdodico;a1a8f4e52e5ad810c3f8;[emote:5748069:collectiblesLoading];04:51:05;2;dicasdodico;bf003d61841e7f700465;mandioca;04:51:15;SIM;partial_or_unverified
+kick;skygamessg;122178553;dicasdodico;a1a8f4e52e5ad810c3f8;[emote:5748069:collectiblesLoading];04:51:05;3;dicasdodico;fc709045031fb5f97b14;Bom dia;04:51:53;SIM;partial_or_unverified
+kick;skygamessg;122178553;dicasdodico;8e6d11f319568a553d73;[emote:5748069:collectiblesLoading];04:51:05;1;dicasdodico;bf003d61841e7f700465;mandioca;04:51:15;SIM;partial_or_unverified
+kick;skygamessg;122178553;dicasdodico;8e6d11f319568a553d73;[emote:5748069:collectiblesLoading];04:51:05;2;dicasdodico;fc709045031fb5f97b14;Bom dia;04:51:53;SIM;partial_or_unverified
+kick;skygamessg;122178553;dicasdodico;8e6d11f319568a553d73;[emote:5748069:collectiblesLoading];04:51:05;3;dicasdodico;63b1d1e7177b1fc34801;ta bom kkk;04:52:28;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;749d4ec023ca59d08570;[emote:5748034:collectibleshmmMeeting];04:52:54;1;cesinhasx;7b439d23cedd27ef8e08;tu quer?;04:54:37;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;749d4ec023ca59d08570;[emote:5748034:collectibleshmmMeeting];04:52:54;2;cesinhasx;7b300de6ca05d8f3cf89;s ou n?;04:54:41;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;749d4ec023ca59d08570;[emote:5748034:collectibleshmmMeeting];04:52:54;3;cesinhasx;21ae15beafa47407279a;quer ou nao quer?;04:54:45;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;bb26f51161c789a69da1;[emote:5748049:collectiblesAwkward];04:54:55;1;cesinhasx;01f617de2598694b2422;ou nao quer?;04:54:57;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;bb26f51161c789a69da1;[emote:5748049:collectiblesAwkward];04:54:55;2;cesinhasx;f08ba0006be423668011;entao ce queer;04:55:11;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;bb26f51161c789a69da1;[emote:5748049:collectiblesAwkward];04:54:55;3;cesinhasx;3ec6cb8e6b32d66cc477;hmmm;04:55:12;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;4f5835a55ee1bd0d49c8;🚀 Quem chegou agora já chega deixando o follow 👀;04:58:36;1;Raphaagamer;85fc73f17ec516821726;bom diaa , sextouuu;04:59:51;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;4f5835a55ee1bd0d49c8;🚀 Quem chegou agora já chega deixando o follow 👀;04:58:36;2;Raphaagamer;83e2cf978a6bfdad9916;[emote:4148144:catblobDance];04:59:52;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;4f5835a55ee1bd0d49c8;🚀 Quem chegou agora já chega deixando o follow 👀;04:58:36;3;KickBot;febba9f465817d31e757;'@imkingoo acabou de presentear com 1 tênis!;05:08:04;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;fef499050a5aca15b6bb;[emote:5748034:collectibleshmmMeeting];05:09:04;1;capitanviolette;c6f72441acdd22ccacba;Bom diaaa 💚;05:09:25;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;fef499050a5aca15b6bb;[emote:5748034:collectibleshmmMeeting];05:09:04;2;capitanviolette;a4540e47eec06135be45;[emote:4148144:catblobDance];05:09:26;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;fef499050a5aca15b6bb;[emote:5748034:collectibleshmmMeeting];05:09:04;3;imkingoo;129782aecbdc89c3ffe3;[emote:5748056:collectiblesCaughtIn4K];05:11:11;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;da48251ab08ccb4ed0ef;[emote:5747995:collectiblesThinking];05:25:02;1;ErenLore;b0f2cc42580effa91757;[emote:39402:Flowie];05:29:26;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;da48251ab08ccb4ed0ef;[emote:5747995:collectiblesThinking];05:25:02;2;ErenLore;2cad694dec7c2d1d91a3;[emote:4578562:ErenLoreW];05:29:26;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;da48251ab08ccb4ed0ef;[emote:5747995:collectiblesThinking];05:25:02;3;ErenLore;b52b8c53aefa9d0d7b0c;[emote:4578562:ErenLoreW];05:29:27;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;b0f2cc42580effa91757;[emote:39402:Flowie];05:29:26;1;ErenLore;2cad694dec7c2d1d91a3;[emote:4578562:ErenLoreW];05:29:26;SIM;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;b0f2cc42580effa91757;[emote:39402:Flowie];05:29:26;2;ErenLore;b52b8c53aefa9d0d7b0c;[emote:4578562:ErenLoreW];05:29:27;SIM;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;b0f2cc42580effa91757;[emote:39402:Flowie];05:29:26;3;KickBot;33ac133fcb06bb64b88f;🔥 Chat tá tímido hoje ou é impressão minha?;05:31:49;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;2cad694dec7c2d1d91a3;[emote:4578562:ErenLoreW];05:29:26;1;ErenLore;b52b8c53aefa9d0d7b0c;[emote:4578562:ErenLoreW];05:29:27;SIM;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;2cad694dec7c2d1d91a3;[emote:4578562:ErenLoreW];05:29:26;2;KickBot;33ac133fcb06bb64b88f;🔥 Chat tá tímido hoje ou é impressão minha?;05:31:49;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;2cad694dec7c2d1d91a3;[emote:4578562:ErenLoreW];05:29:26;3;call_tortatv;73ecb3c65dab78ce9493;[emote:5800374:call_tortatvsherm];05:34:23;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;b52b8c53aefa9d0d7b0c;[emote:4578562:ErenLoreW];05:29:27;1;KickBot;33ac133fcb06bb64b88f;🔥 Chat tá tímido hoje ou é impressão minha?;05:31:49;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;b52b8c53aefa9d0d7b0c;[emote:4578562:ErenLoreW];05:29:27;2;call_tortatv;73ecb3c65dab78ce9493;[emote:5800374:call_tortatvsherm];05:34:23;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;b52b8c53aefa9d0d7b0c;[emote:4578562:ErenLoreW];05:29:27;3;rjmaxrj21;b8bddab5847de6b13b51;[emote:4147910:BBoomer];06:04:25;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;33ac133fcb06bb64b88f;🔥 Chat tá tímido hoje ou é impressão minha?;05:31:49;1;call_tortatv;73ecb3c65dab78ce9493;[emote:5800374:call_tortatvsherm];05:34:23;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;33ac133fcb06bb64b88f;🔥 Chat tá tímido hoje ou é impressão minha?;05:31:49;2;rjmaxrj21;b8bddab5847de6b13b51;[emote:4147910:BBoomer];06:04:25;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;33ac133fcb06bb64b88f;🔥 Chat tá tímido hoje ou é impressão minha?;05:31:49;3;rjmaxrj21;fb46b19afd8d4bc8ad82;[emote:4147910:BBoomer];06:04:26;NAO;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;73ecb3c65dab78ce9493;[emote:5800374:call_tortatvsherm];05:34:23;1;rjmaxrj21;b8bddab5847de6b13b51;[emote:4147910:BBoomer];06:04:25;NAO;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;73ecb3c65dab78ce9493;[emote:5800374:call_tortatvsherm];05:34:23;2;rjmaxrj21;fb46b19afd8d4bc8ad82;[emote:4147910:BBoomer];06:04:26;NAO;partial_or_unverified
+kick;skygamessg;122178553;call_tortatv;73ecb3c65dab78ce9493;[emote:5800374:call_tortatvsherm];05:34:23;3;KickBot;a3f1d6116819aeb5c75f;'@Hookarik acabou de presentear com 1 tênis!;06:12:47;NAO;partial_or_unverified
+kick;skygamessg;122178553;rjmaxrj21;b8bddab5847de6b13b51;[emote:4147910:BBoomer];06:04:25;1;rjmaxrj21;fb46b19afd8d4bc8ad82;[emote:4147910:BBoomer];06:04:26;SIM;partial_or_unverified
+kick;skygamessg;122178553;rjmaxrj21;b8bddab5847de6b13b51;[emote:4147910:BBoomer];06:04:25;2;KickBot;a3f1d6116819aeb5c75f;'@Hookarik acabou de presentear com 1 tênis!;06:12:47;NAO;partial_or_unverified
+kick;skygamessg;122178553;rjmaxrj21;b8bddab5847de6b13b51;[emote:4147910:BBoomer];06:04:25;3;imkingoo;03f821d0a502f244167c;[emote:5748013:collectiblesRAGEY];06:27:09;NAO;partial_or_unverified
+kick;skygamessg;122178553;rjmaxrj21;fb46b19afd8d4bc8ad82;[emote:4147910:BBoomer];06:04:26;1;KickBot;a3f1d6116819aeb5c75f;'@Hookarik acabou de presentear com 1 tênis!;06:12:47;NAO;partial_or_unverified
+kick;skygamessg;122178553;rjmaxrj21;fb46b19afd8d4bc8ad82;[emote:4147910:BBoomer];06:04:26;2;imkingoo;03f821d0a502f244167c;[emote:5748013:collectiblesRAGEY];06:27:09;NAO;partial_or_unverified
+kick;skygamessg;122178553;rjmaxrj21;fb46b19afd8d4bc8ad82;[emote:4147910:BBoomer];06:04:26;3;imkingoo;e92374ac670a4b338c90;sei de nada;06:29:03;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;af73b8b0f120b30e858c;[emote:5756632:SUSSY];06:29:06;1;imkingoo;c0488fefd352a433840e;[emote:5747947:collectiblesarnoldHalt];06:29:18;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;af73b8b0f120b30e858c;[emote:5756632:SUSSY];06:29:06;2;imkingoo;68054fff946185c5b65f;!watchtime;06:29:31;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;af73b8b0f120b30e858c;[emote:5756632:SUSSY];06:29:06;3;BotRix;1320c68e84d3975c0705;'@imkingoo já ficou 1 dias 18 horas 30 min assistindo este canal.;06:29:32;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;875b5af11c19feb9c65e;[emote:5747995:collectiblesThinking];06:29:38;1;duartzin09;78b69c3e94fadbd9ef6d;slv sky;06:30:00;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;875b5af11c19feb9c65e;[emote:5747995:collectiblesThinking];06:29:38;2;duartzin09;4b1491e598b992b637a1;tem vaga ai?;06:30:07;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;875b5af11c19feb9c65e;[emote:5747995:collectiblesThinking];06:29:38;3;imkingoo;673d3267b23741717e3b;foi sorte;06:33:18;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;cc1afa3dcbc11ce2737c;[emote:5756381:modCheck];06:33:21;1;duartzin09;5c8682dc75da2e659af3;chama ai;06:33:42;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;cc1afa3dcbc11ce2737c;[emote:5756381:modCheck];06:33:21;2;duartzin09;1e3ad96cf2bd0be0293c;dc;06:33:45;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;cc1afa3dcbc11ce2737c;[emote:5756381:modCheck];06:33:21;3;imkingoo;d7cf21aa57e4dd049aee;todo mundo atrás de mim é?;06:33:48;SIM;partial_or_unverified
+kick;skygamessg;122178553;KickBot;f9384e57b77ab8b6ac28;🔥 Chat tá tímido hoje ou é impressão minha?;06:33:50;1;imkingoo;5edda977caccd7d7e1f0;[emote:5756632:SUSSY];06:33:51;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;f9384e57b77ab8b6ac28;🔥 Chat tá tímido hoje ou é impressão minha?;06:33:50;2;skygamessg;29398dac94a2d32f4298;https://discord.gg/UN4dYkYRa;06:34:40;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;f9384e57b77ab8b6ac28;🔥 Chat tá tímido hoje ou é impressão minha?;06:33:50;3;duartzin09;70a40410040f31d8ac0c;tem o server do meu pai ai?;06:34:53;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;5edda977caccd7d7e1f0;[emote:5756632:SUSSY];06:33:51;1;skygamessg;29398dac94a2d32f4298;https://discord.gg/UN4dYkYRa;06:34:40;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;5edda977caccd7d7e1f0;[emote:5756632:SUSSY];06:33:51;2;duartzin09;70a40410040f31d8ac0c;tem o server do meu pai ai?;06:34:53;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;5edda977caccd7d7e1f0;[emote:5756632:SUSSY];06:33:51;3;duartzin09;9e0e27eb980f1ad2ceeb;ou add eu ai melhor;06:35:00;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;ea6a5e236949d147dc6c;[emote:5748034:collectibleshmmMeeting];06:36:43;1;YgorGm01;70c31e0f0e0f4067308a;vamo q vamo;06:36:52;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;ea6a5e236949d147dc6c;[emote:5748034:collectibleshmmMeeting];06:36:43;2;YgorGm01;5b3a35b24168640e08c7;[emote:4148144:catblobDance];06:36:54;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;ea6a5e236949d147dc6c;[emote:5748034:collectibleshmmMeeting];06:36:43;3;imkingoo;b41d137cbb66eb27b738;modo construção é coisa de doente;06:40:10;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;5cb624223be5b8279339;[emote:5635447:bebell4ga];06:40:12;1;Raphaagamer;3e2886394c7dc812a80a;[emote:5747883:collectiblesaga];06:43:01;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;5cb624223be5b8279339;[emote:5635447:bebell4ga];06:40:12;2;KickBot;7d9418e129ee4e60ee00;🚀 Quem chegou agora já chega deixando o follow 👀;06:44:47;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;5cb624223be5b8279339;[emote:5635447:bebell4ga];06:40:12;3;xFrYdA;baed8193d68ff8519a44;Tem vaga ai;06:48:51;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;7d9418e129ee4e60ee00;🚀 Quem chegou agora já chega deixando o follow 👀;06:44:47;1;xFrYdA;baed8193d68ff8519a44;Tem vaga ai;06:48:51;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;7d9418e129ee4e60ee00;🚀 Quem chegou agora já chega deixando o follow 👀;06:44:47;2;xFrYdA;c6b5c15400b5ef3a72ee;?;06:48:54;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;7d9418e129ee4e60ee00;🚀 Quem chegou agora já chega deixando o follow 👀;06:44:47;3;xFrYdA;4391014a21463e810ba0;!spin;06:49:05;NAO;partial_or_unverified
+kick;skygamessg;122178553;xFrYdA;4391014a21463e810ba0;!spin;06:49:05;1;KickBot;215e05b4f8cba577b77d;'@xFrYdA acabou de presentear com 10 tênis!;06:49:55;NAO;partial_or_unverified
+kick;skygamessg;122178553;xFrYdA;4391014a21463e810ba0;!spin;06:49:05;2;xFrYdA;16afe16a4c1267c1b18b;[emote:4148144:catblobDance];06:49:58;SIM;partial_or_unverified
+kick;skygamessg;122178553;xFrYdA;4391014a21463e810ba0;!spin;06:49:05;3;Ninnadias;a50b7902ff466f4149c6;Oieee, bom diaa!!!! Chegando pra somar!!! eh noixx;06:57:27;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;65afcbac774d057e4909;[emote:5635447:bebell4ga];07:02:14;1;Tioluiz;c6c2ef16364375aff698;tive que ir com essa conta mesmo;07:02:16;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;65afcbac774d057e4909;[emote:5635447:bebell4ga];07:02:14;2;Tioluiz;22c7bd5d1d992eafef74;eu tenho moedas pracaralho;07:03:15;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;65afcbac774d057e4909;[emote:5635447:bebell4ga];07:02:14;3;Tioluiz;b4627dc7386b9e1552ac;aqui;07:03:16;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;7d8cd6776f4ba2824ff5;🔥 Chat tá tímido hoje ou é impressão minha?;07:06:32;1;Guerreira_Gamer;b90d9327992c7135fbee;bom dia;07:07:08;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;7d8cd6776f4ba2824ff5;🔥 Chat tá tímido hoje ou é impressão minha?;07:06:32;2;Guerreira_Gamer;37bf10fe54b1d370cc1b;otima live;07:07:11;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;7d8cd6776f4ba2824ff5;🔥 Chat tá tímido hoje ou é impressão minha?;07:06:32;3;imkingoo;0be8ed48b7514cc76747;[emote:5748034:collectibleshmmMeeting];07:07:12;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;0be8ed48b7514cc76747;[emote:5748034:collectibleshmmMeeting];07:07:12;1;KickBot;54511f68056c1c1f68ab;'@Guerreira_Gamer acabou de presentear com 1 tênis!;07:07:17;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;0be8ed48b7514cc76747;[emote:5748034:collectibleshmmMeeting];07:07:12;2;imkingoo;e3a4a112f31acb738878;reportados;07:09:31;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;0be8ed48b7514cc76747;[emote:5748034:collectibleshmmMeeting];07:07:12;3;imkingoo;deb067c34862e61d8c21;o duarte continuou na partida;07:13:34;SIM;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;1d9bcdd8d590042a96ba;[emote:5916530:tinapichuLoveWee];07:14:22;1;FANTASMA_GIRL;fd4ea3f58bd68d0e37ce;[emote:5916530:tinapichuLoveWee];07:14:22;SIM;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;1d9bcdd8d590042a96ba;[emote:5916530:tinapichuLoveWee];07:14:22;2;FANTASMA_GIRL;e6fe9812bb45fe8b1b24;fala pra dona frida se desmuta na live;07:14:41;SIM;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;1d9bcdd8d590042a96ba;[emote:5916530:tinapichuLoveWee];07:14:22;3;FANTASMA_GIRL;fb65d433e19d84a4f944;[emote:1988004:tinapichuSailormoonSIppy];07:14:55;SIM;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;fd4ea3f58bd68d0e37ce;[emote:5916530:tinapichuLoveWee];07:14:22;1;FANTASMA_GIRL;e6fe9812bb45fe8b1b24;fala pra dona frida se desmuta na live;07:14:41;SIM;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;fd4ea3f58bd68d0e37ce;[emote:5916530:tinapichuLoveWee];07:14:22;2;FANTASMA_GIRL;fb65d433e19d84a4f944;[emote:1988004:tinapichuSailormoonSIppy];07:14:55;SIM;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;fd4ea3f58bd68d0e37ce;[emote:5916530:tinapichuLoveWee];07:14:22;3;imkingoo;fe10bcac9089c6f65125;[emote:5747995:collectiblesThinking];07:15:45;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;fe10bcac9089c6f65125;[emote:5747995:collectiblesThinking];07:15:45;1;imkingoo;be9a4fd966c08886962b;assim q é bom;07:16:53;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;fe10bcac9089c6f65125;[emote:5747995:collectiblesThinking];07:15:45;2;ErenLore;ffbcc88022a529303b1c;[emote:4578562:ErenLoreW];07:19:21;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;fe10bcac9089c6f65125;[emote:5747995:collectiblesThinking];07:15:45;3;ErenLore;eaff09ba2ed3aa58fc5b;[emote:39402:Flowie];07:19:21;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;ffbcc88022a529303b1c;[emote:4578562:ErenLoreW];07:19:21;1;ErenLore;eaff09ba2ed3aa58fc5b;[emote:39402:Flowie];07:19:21;SIM;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;ffbcc88022a529303b1c;[emote:4578562:ErenLoreW];07:19:21;2;ErenLore;0c0abfe709fb7ee43b02;[emote:4578562:ErenLoreW];07:19:22;SIM;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;ffbcc88022a529303b1c;[emote:4578562:ErenLoreW];07:19:21;3;KickBot;9b205588c14228c99dcc;🚀 Quem chegou agora já chega deixando o follow 👀;07:21:37;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;eaff09ba2ed3aa58fc5b;[emote:39402:Flowie];07:19:21;1;ErenLore;0c0abfe709fb7ee43b02;[emote:4578562:ErenLoreW];07:19:22;SIM;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;eaff09ba2ed3aa58fc5b;[emote:39402:Flowie];07:19:21;2;KickBot;9b205588c14228c99dcc;🚀 Quem chegou agora já chega deixando o follow 👀;07:21:37;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;eaff09ba2ed3aa58fc5b;[emote:39402:Flowie];07:19:21;3;imkingoo;b40dff5f201373b465b1;amendoim feio;07:22:50;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;0c0abfe709fb7ee43b02;[emote:4578562:ErenLoreW];07:19:22;1;KickBot;9b205588c14228c99dcc;🚀 Quem chegou agora já chega deixando o follow 👀;07:21:37;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;0c0abfe709fb7ee43b02;[emote:4578562:ErenLoreW];07:19:22;2;imkingoo;b40dff5f201373b465b1;amendoim feio;07:22:50;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;0c0abfe709fb7ee43b02;[emote:4578562:ErenLoreW];07:19:22;3;imkingoo;10a26e2535ae8df49d54;[emote:5635495:bebell4red];07:22:54;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;9b205588c14228c99dcc;🚀 Quem chegou agora já chega deixando o follow 👀;07:21:37;1;imkingoo;b40dff5f201373b465b1;amendoim feio;07:22:50;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;9b205588c14228c99dcc;🚀 Quem chegou agora já chega deixando o follow 👀;07:21:37;2;imkingoo;10a26e2535ae8df49d54;[emote:5635495:bebell4red];07:22:54;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;9b205588c14228c99dcc;🚀 Quem chegou agora já chega deixando o follow 👀;07:21:37;3;maikmahatuz;a758858d8287295f0c8d;[emote:5887886:maik_mahatuztmj];07:23:37;NAO;partial_or_unverified
+kick;skygamessg;122178553;maikmahatuz;a758858d8287295f0c8d;[emote:5887886:maik_mahatuztmj];07:23:37;1;maikmahatuz;a3f8eb727d0bfc867c40;[emote:5887886:maik_mahatuztmj];07:23:38;SIM;partial_or_unverified
+kick;skygamessg;122178553;maikmahatuz;a758858d8287295f0c8d;[emote:5887886:maik_mahatuztmj];07:23:37;2;maikmahatuz;32d54b30a275ca2a203c;[emote:5887886:maik_mahatuztmj];07:23:38;SIM;partial_or_unverified
+kick;skygamessg;122178553;maikmahatuz;a758858d8287295f0c8d;[emote:5887886:maik_mahatuztmj];07:23:37;3;imkingoo;324ec815cb468c341aca;[emote:37227:LULW];07:23:48;NAO;partial_or_unverified
+kick;skygamessg;122178553;maikmahatuz;a3f8eb727d0bfc867c40;[emote:5887886:maik_mahatuztmj];07:23:38;1;maikmahatuz;32d54b30a275ca2a203c;[emote:5887886:maik_mahatuztmj];07:23:38;SIM;partial_or_unverified
+kick;skygamessg;122178553;maikmahatuz;a3f8eb727d0bfc867c40;[emote:5887886:maik_mahatuztmj];07:23:38;2;imkingoo;324ec815cb468c341aca;[emote:37227:LULW];07:23:48;NAO;partial_or_unverified
+kick;skygamessg;122178553;maikmahatuz;a3f8eb727d0bfc867c40;[emote:5887886:maik_mahatuztmj];07:23:38;3;maikmahatuz;c5ad61b612c15fe482b9;[emote:5887886:maik_mahatuztmj];07:25:57;SIM;partial_or_unverified
+kick;skygamessg;122178553;maikmahatuz;32d54b30a275ca2a203c;[emote:5887886:maik_mahatuztmj];07:23:38;1;imkingoo;324ec815cb468c341aca;[emote:37227:LULW];07:23:48;NAO;partial_or_unverified
+kick;skygamessg;122178553;maikmahatuz;32d54b30a275ca2a203c;[emote:5887886:maik_mahatuztmj];07:23:38;2;maikmahatuz;c5ad61b612c15fe482b9;[emote:5887886:maik_mahatuztmj];07:25:57;SIM;partial_or_unverified
+kick;skygamessg;122178553;maikmahatuz;32d54b30a275ca2a203c;[emote:5887886:maik_mahatuztmj];07:23:38;3;maikmahatuz;44af3c80a59a364df16b;[emote:5887886:maik_mahatuztmj];07:25:57;SIM;partial_or_unverified
+kick;skygamessg;122178553;maikmahatuz;c5ad61b612c15fe482b9;[emote:5887886:maik_mahatuztmj];07:25:57;1;maikmahatuz;44af3c80a59a364df16b;[emote:5887886:maik_mahatuztmj];07:25:57;SIM;partial_or_unverified
+kick;skygamessg;122178553;maikmahatuz;c5ad61b612c15fe482b9;[emote:5887886:maik_mahatuztmj];07:25:57;2;maikmahatuz;501171870a390fdc44cb;[emote:5887886:maik_mahatuztmj];07:25:57;SIM;partial_or_unverified
+kick;skygamessg;122178553;maikmahatuz;c5ad61b612c15fe482b9;[emote:5887886:maik_mahatuztmj];07:25:57;3;FANTASMA_GIRL;ca5715d2ae7495bab651;[emote:5748122:collectiblespepeD];07:30:04;NAO;partial_or_unverified
+kick;skygamessg;122178553;maikmahatuz;44af3c80a59a364df16b;[emote:5887886:maik_mahatuztmj];07:25:57;1;maikmahatuz;501171870a390fdc44cb;[emote:5887886:maik_mahatuztmj];07:25:57;SIM;partial_or_unverified
+kick;skygamessg;122178553;maikmahatuz;44af3c80a59a364df16b;[emote:5887886:maik_mahatuztmj];07:25:57;2;FANTASMA_GIRL;ca5715d2ae7495bab651;[emote:5748122:collectiblespepeD];07:30:04;NAO;partial_or_unverified
+kick;skygamessg;122178553;maikmahatuz;44af3c80a59a364df16b;[emote:5887886:maik_mahatuztmj];07:25:57;3;FANTASMA_GIRL;4ab46e2053ca28b1afc0;so vim manda boa jogatina ai;07:30:17;NAO;partial_or_unverified
+kick;skygamessg;122178553;maikmahatuz;501171870a390fdc44cb;[emote:5887886:maik_mahatuztmj];07:25:57;1;FANTASMA_GIRL;ca5715d2ae7495bab651;[emote:5748122:collectiblespepeD];07:30:04;NAO;partial_or_unverified
+kick;skygamessg;122178553;maikmahatuz;501171870a390fdc44cb;[emote:5887886:maik_mahatuztmj];07:25:57;2;FANTASMA_GIRL;4ab46e2053ca28b1afc0;so vim manda boa jogatina ai;07:30:17;NAO;partial_or_unverified
+kick;skygamessg;122178553;maikmahatuz;501171870a390fdc44cb;[emote:5887886:maik_mahatuztmj];07:25:57;3;FANTASMA_GIRL;820d872656e48020c250;[emote:5748122:collectiblespepeD];07:30:20;NAO;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;ca5715d2ae7495bab651;[emote:5748122:collectiblespepeD];07:30:04;1;FANTASMA_GIRL;4ab46e2053ca28b1afc0;so vim manda boa jogatina ai;07:30:17;SIM;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;ca5715d2ae7495bab651;[emote:5748122:collectiblespepeD];07:30:04;2;FANTASMA_GIRL;820d872656e48020c250;[emote:5748122:collectiblespepeD];07:30:20;SIM;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;ca5715d2ae7495bab651;[emote:5748122:collectiblespepeD];07:30:04;3;suspenseee;bb2494e7d57c2cf2da67;Vai fazer live ate q horas hoje meu amigo?;07:34:00;NAO;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;820d872656e48020c250;[emote:5748122:collectiblespepeD];07:30:20;1;suspenseee;bb2494e7d57c2cf2da67;Vai fazer live ate q horas hoje meu amigo?;07:34:00;NAO;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;820d872656e48020c250;[emote:5748122:collectiblespepeD];07:30:20;2;Dr4GON_NOIA;04b15de4dd1a623f9a40;[emote:5747977:collectibleso7];07:41:21;NAO;partial_or_unverified
+kick;skygamessg;122178553;FANTASMA_GIRL;820d872656e48020c250;[emote:5748122:collectiblespepeD];07:30:20;3;Dr4GON_NOIA;7c872737694941457c8d;[emote:5747977:collectibleso7];07:41:21;NAO;partial_or_unverified
+kick;skygamessg;122178553;Dr4GON_NOIA;04b15de4dd1a623f9a40;[emote:5747977:collectibleso7];07:41:21;1;Dr4GON_NOIA;7c872737694941457c8d;[emote:5747977:collectibleso7];07:41:21;SIM;partial_or_unverified
+kick;skygamessg;122178553;Dr4GON_NOIA;04b15de4dd1a623f9a40;[emote:5747977:collectibleso7];07:41:21;2;Dr4GON_NOIA;185c23c84f330026c2f7;!spin;07:41:23;SIM;partial_or_unverified
+kick;skygamessg;122178553;Dr4GON_NOIA;04b15de4dd1a623f9a40;[emote:5747977:collectibleso7];07:41:21;3;Dr4GON_NOIA;d10fa6b2e283aa29f508;pagaaa sky;07:41:46;SIM;partial_or_unverified
+kick;skygamessg;122178553;Dr4GON_NOIA;7c872737694941457c8d;[emote:5747977:collectibleso7];07:41:21;1;Dr4GON_NOIA;185c23c84f330026c2f7;!spin;07:41:23;SIM;partial_or_unverified
+kick;skygamessg;122178553;Dr4GON_NOIA;7c872737694941457c8d;[emote:5747977:collectibleso7];07:41:21;2;Dr4GON_NOIA;d10fa6b2e283aa29f508;pagaaa sky;07:41:46;SIM;partial_or_unverified
+kick;skygamessg;122178553;Dr4GON_NOIA;7c872737694941457c8d;[emote:5747977:collectibleso7];07:41:21;3;Dr4GON_NOIA;5ef4554c23544870637d;[emote:5748064:collectiblesCOGGERS];07:41:48;SIM;partial_or_unverified
+kick;skygamessg;122178553;Dr4GON_NOIA;5ef4554c23544870637d;[emote:5748064:collectiblesCOGGERS];07:41:48;1;KickBot;0e5ccf8d12913680efba;🔥 Chat tá tímido hoje ou é impressão minha?;07:43:21;NAO;partial_or_unverified
+kick;skygamessg;122178553;Dr4GON_NOIA;5ef4554c23544870637d;[emote:5748064:collectiblesCOGGERS];07:41:48;2;EchoSpike;c65019a005d449a98b1c;loving the goodvibes here WWWs 💚;07:46:45;NAO;partial_or_unverified
+kick;skygamessg;122178553;Dr4GON_NOIA;5ef4554c23544870637d;[emote:5748064:collectiblesCOGGERS];07:41:48;3;EchoSpike;b33b56911a67d22c0112;💚 💚 💚;07:46:50;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;0e5ccf8d12913680efba;🔥 Chat tá tímido hoje ou é impressão minha?;07:43:21;1;EchoSpike;c65019a005d449a98b1c;loving the goodvibes here WWWs 💚;07:46:45;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;0e5ccf8d12913680efba;🔥 Chat tá tímido hoje ou é impressão minha?;07:43:21;2;EchoSpike;b33b56911a67d22c0112;💚 💚 💚;07:46:50;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;0e5ccf8d12913680efba;🔥 Chat tá tímido hoje ou é impressão minha?;07:43:21;3;KickBot;e4f49b86764440b8a5b5;'@Jotalgamess acabou de presentear com 1 tênis!;07:48:02;SIM;partial_or_unverified
+kick;skygamessg;122178553;EchoSpike;fc9dd66ebadedf4263b6;[emote:5747997:collectiblesGoldenCLAP];07:58:00;1;EchoSpike;c9441282168c8198ea98;[emote:5747997:collectiblesGoldenCLAP];07:58:00;SIM;partial_or_unverified
+kick;skygamessg;122178553;EchoSpike;fc9dd66ebadedf4263b6;[emote:5747997:collectiblesGoldenCLAP];07:58:00;2;imkingoo;d412704061ed18203c05;[emote:5748042:collectiblesAAAA];07:59:30;NAO;partial_or_unverified
+kick;skygamessg;122178553;EchoSpike;fc9dd66ebadedf4263b6;[emote:5747997:collectiblesGoldenCLAP];07:58:00;3;imkingoo;9ab33ac71db1ee384304;pegou um dos mais raros;08:00:38;NAO;partial_or_unverified
+kick;skygamessg;122178553;EchoSpike;c9441282168c8198ea98;[emote:5747997:collectiblesGoldenCLAP];07:58:00;1;imkingoo;d412704061ed18203c05;[emote:5748042:collectiblesAAAA];07:59:30;NAO;partial_or_unverified
+kick;skygamessg;122178553;EchoSpike;c9441282168c8198ea98;[emote:5747997:collectiblesGoldenCLAP];07:58:00;2;imkingoo;9ab33ac71db1ee384304;pegou um dos mais raros;08:00:38;NAO;partial_or_unverified
+kick;skygamessg;122178553;EchoSpike;c9441282168c8198ea98;[emote:5747997:collectiblesGoldenCLAP];07:58:00;3;imkingoo;187cf7636a3c6c6f88bc;ta muito facil...;08:10:50;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;d412704061ed18203c05;[emote:5748042:collectiblesAAAA];07:59:30;1;imkingoo;9ab33ac71db1ee384304;pegou um dos mais raros;08:00:38;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;d412704061ed18203c05;[emote:5748042:collectiblesAAAA];07:59:30;2;imkingoo;187cf7636a3c6c6f88bc;ta muito facil...;08:10:50;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;d412704061ed18203c05;[emote:5748042:collectiblesAAAA];07:59:30;3;imkingoo;ae2dccc3ceddb2edc2b4;cade o reload;08:10:55;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;8a05989d70aa7061b906;[emote:5635447:bebell4ga];08:13:52;1;Jonnyquestsupreme;b053b8c2be4542cd1c69;[emote:5747955:collectiblesfrfr];08:14:07;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;8a05989d70aa7061b906;[emote:5635447:bebell4ga];08:13:52;2;KickBot;7e308b08f4d61301ec71;🚀 Quem chegou agora já chega deixando o follow 👀;08:14:08;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;8a05989d70aa7061b906;[emote:5635447:bebell4ga];08:13:52;3;imkingoo;a5c63c558c5f8c86a113;hm;08:14:08;SIM;partial_or_unverified
+kick;skygamessg;122178553;Jonnyquestsupreme;b053b8c2be4542cd1c69;[emote:5747955:collectiblesfrfr];08:14:07;1;KickBot;7e308b08f4d61301ec71;🚀 Quem chegou agora já chega deixando o follow 👀;08:14:08;NAO;partial_or_unverified
+kick;skygamessg;122178553;Jonnyquestsupreme;b053b8c2be4542cd1c69;[emote:5747955:collectiblesfrfr];08:14:07;2;imkingoo;a5c63c558c5f8c86a113;hm;08:14:08;NAO;partial_or_unverified
+kick;skygamessg;122178553;Jonnyquestsupreme;b053b8c2be4542cd1c69;[emote:5747955:collectiblesfrfr];08:14:07;3;imkingoo;8ae2109b25a4fb5498cb;só o tamanho é?;08:14:14;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;7e308b08f4d61301ec71;🚀 Quem chegou agora já chega deixando o follow 👀;08:14:08;1;imkingoo;a5c63c558c5f8c86a113;hm;08:14:08;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;7e308b08f4d61301ec71;🚀 Quem chegou agora já chega deixando o follow 👀;08:14:08;2;imkingoo;8ae2109b25a4fb5498cb;só o tamanho é?;08:14:14;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;7e308b08f4d61301ec71;🚀 Quem chegou agora já chega deixando o follow 👀;08:14:08;3;imkingoo;d9c23c3f6a87f5f54ea0;[emote:5756632:SUSSY];08:14:28;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;d9c23c3f6a87f5f54ea0;[emote:5756632:SUSSY];08:14:28;1;imkingoo;321e361d1469aaccc939;pode botar tudo;08:15:44;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;d9c23c3f6a87f5f54ea0;[emote:5756632:SUSSY];08:14:28;2;Dollface_Amordepessoa;0c180fac58b2c4c84c0d;oi;08:16:17;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;d9c23c3f6a87f5f54ea0;[emote:5756632:SUSSY];08:14:28;3;Dollface_Amordepessoa;ab4386f6342733e65328;tava ligada na tela;08:16:35;NAO;partial_or_unverified
+kick;skygamessg;122178553;Dollface_Amordepessoa;1d7150b4e07aeb428329;kkkkkkkkkkk;08:16:36;1;EchoSpike;b14e2145e6f18fcaafa2;[emote:5747997:collectiblesGoldenCLAP] [emote:5747997:collectiblesGoldenCLAP] [emote:5747997:collectiblesGoldenCLAP];08:18:40;NAO;partial_or_unverified
+kick;skygamessg;122178553;Dollface_Amordepessoa;1d7150b4e07aeb428329;kkkkkkkkkkk;08:16:36;2;imkingoo;1611a8ee0d7e8faa7fd0;ladraozinho;08:21:46;NAO;partial_or_unverified
+kick;skygamessg;122178553;Dollface_Amordepessoa;1d7150b4e07aeb428329;kkkkkkkkkkk;08:16:36;3;ErenLore;2fba31a233d777f4aafa;[emote:4578562:ErenLoreW];08:26:37;NAO;partial_or_unverified
+kick;skygamessg;122178553;EchoSpike;b14e2145e6f18fcaafa2;[emote:5747997:collectiblesGoldenCLAP] [emote:5747997:collectiblesGoldenCLAP] [emote:5747997:collectiblesGoldenCLAP];08:18:40;1;imkingoo;1611a8ee0d7e8faa7fd0;ladraozinho;08:21:46;NAO;partial_or_unverified
+kick;skygamessg;122178553;EchoSpike;b14e2145e6f18fcaafa2;[emote:5747997:collectiblesGoldenCLAP] [emote:5747997:collectiblesGoldenCLAP] [emote:5747997:collectiblesGoldenCLAP];08:18:40;2;ErenLore;2fba31a233d777f4aafa;[emote:4578562:ErenLoreW];08:26:37;NAO;partial_or_unverified
+kick;skygamessg;122178553;EchoSpike;b14e2145e6f18fcaafa2;[emote:5747997:collectiblesGoldenCLAP] [emote:5747997:collectiblesGoldenCLAP] [emote:5747997:collectiblesGoldenCLAP];08:18:40;3;ErenLore;93011b6437dc33c90638;[emote:39402:Flowie];08:26:37;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;2fba31a233d777f4aafa;[emote:4578562:ErenLoreW];08:26:37;1;ErenLore;93011b6437dc33c90638;[emote:39402:Flowie];08:26:37;SIM;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;2fba31a233d777f4aafa;[emote:4578562:ErenLoreW];08:26:37;2;ErenLore;668c3a220c6c7703ee7c;[emote:4578562:ErenLoreW];08:26:38;SIM;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;2fba31a233d777f4aafa;[emote:4578562:ErenLoreW];08:26:37;3;EchoSpike;15c53c86ec86608ff3ce;[emote:5747997:collectiblesGoldenCLAP] [emote:5747997:collectiblesGoldenCLAP] [emote:5747997:collectiblesGoldenCLAP];08:27:24;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;93011b6437dc33c90638;[emote:39402:Flowie];08:26:37;1;ErenLore;668c3a220c6c7703ee7c;[emote:4578562:ErenLoreW];08:26:38;SIM;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;93011b6437dc33c90638;[emote:39402:Flowie];08:26:37;2;EchoSpike;15c53c86ec86608ff3ce;[emote:5747997:collectiblesGoldenCLAP] [emote:5747997:collectiblesGoldenCLAP] [emote:5747997:collectiblesGoldenCLAP];08:27:24;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;93011b6437dc33c90638;[emote:39402:Flowie];08:26:37;3;imkingoo;1b1cb51e08a0156c1846;pulou na arma dele foi?;08:29:02;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;668c3a220c6c7703ee7c;[emote:4578562:ErenLoreW];08:26:38;1;EchoSpike;15c53c86ec86608ff3ce;[emote:5747997:collectiblesGoldenCLAP] [emote:5747997:collectiblesGoldenCLAP] [emote:5747997:collectiblesGoldenCLAP];08:27:24;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;668c3a220c6c7703ee7c;[emote:4578562:ErenLoreW];08:26:38;2;imkingoo;1b1cb51e08a0156c1846;pulou na arma dele foi?;08:29:02;NAO;partial_or_unverified
+kick;skygamessg;122178553;ErenLore;668c3a220c6c7703ee7c;[emote:4578562:ErenLoreW];08:26:38;3;KickBot;d6f599fe3d45c9f7098e;🔥 Chat tá tímido hoje ou é impressão minha?;08:33:17;NAO;partial_or_unverified
+kick;skygamessg;122178553;EchoSpike;15c53c86ec86608ff3ce;[emote:5747997:collectiblesGoldenCLAP] [emote:5747997:collectiblesGoldenCLAP] [emote:5747997:collectiblesGoldenCLAP];08:27:24;1;imkingoo;1b1cb51e08a0156c1846;pulou na arma dele foi?;08:29:02;NAO;partial_or_unverified
+kick;skygamessg;122178553;EchoSpike;15c53c86ec86608ff3ce;[emote:5747997:collectiblesGoldenCLAP] [emote:5747997:collectiblesGoldenCLAP] [emote:5747997:collectiblesGoldenCLAP];08:27:24;2;KickBot;d6f599fe3d45c9f7098e;🔥 Chat tá tímido hoje ou é impressão minha?;08:33:17;NAO;partial_or_unverified
+kick;skygamessg;122178553;EchoSpike;15c53c86ec86608ff3ce;[emote:5747997:collectiblesGoldenCLAP] [emote:5747997:collectiblesGoldenCLAP] [emote:5747997:collectiblesGoldenCLAP];08:27:24;3;EchoSpike;696c7ae63302804dfbf5;[emote:5747997:collectiblesGoldenCLAP] all dayyy;08:34:34;SIM;partial_or_unverified
+kick;skygamessg;122178553;KickBot;d6f599fe3d45c9f7098e;🔥 Chat tá tímido hoje ou é impressão minha?;08:33:17;1;EchoSpike;696c7ae63302804dfbf5;[emote:5747997:collectiblesGoldenCLAP] all dayyy;08:34:34;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;d6f599fe3d45c9f7098e;🔥 Chat tá tímido hoje ou é impressão minha?;08:33:17;2;imkingoo;5eeb487ad8cc2ddc8863;dormindo?;08:35:45;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;d6f599fe3d45c9f7098e;🔥 Chat tá tímido hoje ou é impressão minha?;08:33:17;3;imkingoo;907bb7c9628109587cf9;[emote:5635447:bebell4ga];08:35:47;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;907bb7c9628109587cf9;[emote:5635447:bebell4ga];08:35:47;1;imkingoo;88d0151a27da96db3065;no trabalho?;08:35:53;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;907bb7c9628109587cf9;[emote:5635447:bebell4ga];08:35:47;2;Jonnyquestsupreme;5da19de8a90322d4f627;[emote:5747955:collectiblesfrfr];08:37:06;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;907bb7c9628109587cf9;[emote:5635447:bebell4ga];08:35:47;3;imkingoo;977b9de5676b383423b5;[emote:5748074:collectiblesModTime];08:41:52;SIM;partial_or_unverified
+kick;skygamessg;122178553;Jonnyquestsupreme;5da19de8a90322d4f627;[emote:5747955:collectiblesfrfr];08:37:06;1;imkingoo;977b9de5676b383423b5;[emote:5748074:collectiblesModTime];08:41:52;NAO;partial_or_unverified
+kick;skygamessg;122178553;Jonnyquestsupreme;5da19de8a90322d4f627;[emote:5747955:collectiblesfrfr];08:37:06;2;imkingoo;f441002f7f7bad88096c;vc pare com essas olhadas gostosas pra camera;08:43:04;NAO;partial_or_unverified
+kick;skygamessg;122178553;Jonnyquestsupreme;5da19de8a90322d4f627;[emote:5747955:collectiblesfrfr];08:37:06;3;EchoSpike;f3e1124e4bcc29f233fc;vibinnn [emote:5748033:collectibleswideVIBE];08:45:08;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;2125cc32b3012d42879d;[emote:5635447:bebell4ga];08:46:23;1;falisco10;d87785cf544ace7c090a;[emote:5748109:collectiblescatJAM];08:48:01;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;2125cc32b3012d42879d;[emote:5635447:bebell4ga];08:46:23;2;falisco10;d7cadfaf5e29dfa985e9;[emote:5748109:collectiblescatJAM];08:48:02;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;2125cc32b3012d42879d;[emote:5635447:bebell4ga];08:46:23;3;maikmahatuz;34d3f07b3e32a00c371c;[emote:5887886:maik_mahatuztmj];08:48:26;NAO;partial_or_unverified
+kick;skygamessg;122178553;falisco10;d87785cf544ace7c090a;[emote:5748109:collectiblescatJAM];08:48:01;1;falisco10;d7cadfaf5e29dfa985e9;[emote:5748109:collectiblescatJAM];08:48:02;SIM;partial_or_unverified
+kick;skygamessg;122178553;falisco10;d87785cf544ace7c090a;[emote:5748109:collectiblescatJAM];08:48:01;2;maikmahatuz;34d3f07b3e32a00c371c;[emote:5887886:maik_mahatuztmj];08:48:26;NAO;partial_or_unverified
+kick;skygamessg;122178553;falisco10;d87785cf544ace7c090a;[emote:5748109:collectiblescatJAM];08:48:01;3;maikmahatuz;bc635064532a9d429c41;[emote:5887886:maik_mahatuztmj];08:48:27;NAO;partial_or_unverified
+kick;skygamessg;122178553;falisco10;d7cadfaf5e29dfa985e9;[emote:5748109:collectiblescatJAM];08:48:02;1;maikmahatuz;34d3f07b3e32a00c371c;[emote:5887886:maik_mahatuztmj];08:48:26;NAO;partial_or_unverified
+kick;skygamessg;122178553;falisco10;d7cadfaf5e29dfa985e9;[emote:5748109:collectiblescatJAM];08:48:02;2;maikmahatuz;bc635064532a9d429c41;[emote:5887886:maik_mahatuztmj];08:48:27;NAO;partial_or_unverified
+kick;skygamessg;122178553;falisco10;d7cadfaf5e29dfa985e9;[emote:5748109:collectiblescatJAM];08:48:02;3;maikmahatuz;dd36e3557ede9e44299f;[emote:5887886:maik_mahatuztmj];08:48:27;NAO;partial_or_unverified
+kick;skygamessg;122178553;maikmahatuz;34d3f07b3e32a00c371c;[emote:5887886:maik_mahatuztmj];08:48:26;1;maikmahatuz;bc635064532a9d429c41;[emote:5887886:maik_mahatuztmj];08:48:27;SIM;partial_or_unverified
+kick;skygamessg;122178553;maikmahatuz;34d3f07b3e32a00c371c;[emote:5887886:maik_mahatuztmj];08:48:26;2;maikmahatuz;dd36e3557ede9e44299f;[emote:5887886:maik_mahatuztmj];08:48:27;SIM;partial_or_unverified
+kick;skygamessg;122178553;maikmahatuz;34d3f07b3e32a00c371c;[emote:5887886:maik_mahatuztmj];08:48:26;3;KickBot;64d3f193af4738ff99e1;🚀 Quem chegou agora já chega deixando o follow 👀;08:50:44;NAO;partial_or_unverified
+kick;skygamessg;122178553;maikmahatuz;bc635064532a9d429c41;[emote:5887886:maik_mahatuztmj];08:48:27;1;maikmahatuz;dd36e3557ede9e44299f;[emote:5887886:maik_mahatuztmj];08:48:27;SIM;partial_or_unverified
+kick;skygamessg;122178553;maikmahatuz;bc635064532a9d429c41;[emote:5887886:maik_mahatuztmj];08:48:27;2;KickBot;64d3f193af4738ff99e1;🚀 Quem chegou agora já chega deixando o follow 👀;08:50:44;NAO;partial_or_unverified
+kick;skygamessg;122178553;maikmahatuz;bc635064532a9d429c41;[emote:5887886:maik_mahatuztmj];08:48:27;3;imkingoo;9ea4a5b382b6b42ff3ff;[emote:5635447:bebell4ga];08:53:01;NAO;partial_or_unverified
+kick;skygamessg;122178553;maikmahatuz;dd36e3557ede9e44299f;[emote:5887886:maik_mahatuztmj];08:48:27;1;KickBot;64d3f193af4738ff99e1;🚀 Quem chegou agora já chega deixando o follow 👀;08:50:44;NAO;partial_or_unverified
+kick;skygamessg;122178553;maikmahatuz;dd36e3557ede9e44299f;[emote:5887886:maik_mahatuztmj];08:48:27;2;imkingoo;9ea4a5b382b6b42ff3ff;[emote:5635447:bebell4ga];08:53:01;NAO;partial_or_unverified
+kick;skygamessg;122178553;maikmahatuz;dd36e3557ede9e44299f;[emote:5887886:maik_mahatuztmj];08:48:27;3;Piriboladoo;fa046a3e1846b46e49a8;pra ser ruim tem que melhorar muito [emote:37225:KEKLEO][emote:5747900:collectiblesOkayge];08:55:23;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;64d3f193af4738ff99e1;🚀 Quem chegou agora já chega deixando o follow 👀;08:50:44;1;imkingoo;9ea4a5b382b6b42ff3ff;[emote:5635447:bebell4ga];08:53:01;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;64d3f193af4738ff99e1;🚀 Quem chegou agora já chega deixando o follow 👀;08:50:44;2;Piriboladoo;fa046a3e1846b46e49a8;pra ser ruim tem que melhorar muito [emote:37225:KEKLEO][emote:5747900:collectiblesOkayge];08:55:23;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;64d3f193af4738ff99e1;🚀 Quem chegou agora já chega deixando o follow 👀;08:50:44;3;EchoSpike;9a1d3cc839eb69f56485;dont forget to hydrate [emote:5748033:collectibleswideVIBE];08:58:00;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;9ea4a5b382b6b42ff3ff;[emote:5635447:bebell4ga];08:53:01;1;Piriboladoo;fa046a3e1846b46e49a8;pra ser ruim tem que melhorar muito [emote:37225:KEKLEO][emote:5747900:collectiblesOkayge];08:55:23;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;9ea4a5b382b6b42ff3ff;[emote:5635447:bebell4ga];08:53:01;2;EchoSpike;9a1d3cc839eb69f56485;dont forget to hydrate [emote:5748033:collectibleswideVIBE];08:58:00;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;9ea4a5b382b6b42ff3ff;[emote:5635447:bebell4ga];08:53:01;3;imkingoo;0efdffc553a4bae37525;passa em mim tbm;09:02:14;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;9358dc9c3dadf0efab37;[emote:5918819:cpt_ferreiraGatoRindo];09:02:34;1;imkingoo;e478f1ee6850a200a6d7;to trabaiando;09:02:47;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;9358dc9c3dadf0efab37;[emote:5918819:cpt_ferreiraGatoRindo];09:02:34;2;imkingoo;e41da50a4212840bd5f4;[emote:5748072:collectiblesMODS];09:02:50;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;9358dc9c3dadf0efab37;[emote:5918819:cpt_ferreiraGatoRindo];09:02:34;3;imkingoo;81db3877722987a258e8;me torturando;09:02:55;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;e41da50a4212840bd5f4;[emote:5748072:collectiblesMODS];09:02:50;1;imkingoo;81db3877722987a258e8;me torturando;09:02:55;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;e41da50a4212840bd5f4;[emote:5748072:collectiblesMODS];09:02:50;2;imkingoo;e514005264d15cca5eb0;basicamente, teve consulta de oculos aqui e alguns alunos nunca vieram pegar esse oculos e eles foram transferidos p outra escola;09:03:34;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;e41da50a4212840bd5f4;[emote:5748072:collectiblesMODS];09:02:50;3;imkingoo;9989bab7e7c4583a5c90;nisso eu tenho q fazer lista com todos esses alunos;09:03:44;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;7bdaf640df3f9917a3d8;[emote:5748072:collectiblesMODS];09:03:46;1;imkingoo;cc15c6a951227608f3ae;ja tem 52 nessa lista e nem to na metade;09:04:03;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;7bdaf640df3f9917a3d8;[emote:5748072:collectiblesMODS];09:03:46;2;imkingoo;a8c137b7a766b451e96e;[emote:5748042:collectiblesAAAA];09:04:05;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;7bdaf640df3f9917a3d8;[emote:5748072:collectiblesMODS];09:03:46;3;KickBot;c5d369dbf1b487f50cd5;🔥 Chat tá tímido hoje ou é impressão minha?;09:06:43;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;a8c137b7a766b451e96e;[emote:5748042:collectiblesAAAA];09:04:05;1;KickBot;c5d369dbf1b487f50cd5;🔥 Chat tá tímido hoje ou é impressão minha?;09:06:43;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;a8c137b7a766b451e96e;[emote:5748042:collectiblesAAAA];09:04:05;2;JfCrystall;3f272ae4b8535a9464a2;oieeee bom diaaaaa proceeeeeee;09:07:19;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;a8c137b7a766b451e96e;[emote:5748042:collectiblesAAAA];09:04:05;3;JfCrystall;3a3ce2904ff6548de0fc;[emote:5778626:jfcrystallb];09:07:22;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;c5d369dbf1b487f50cd5;🔥 Chat tá tímido hoje ou é impressão minha?;09:06:43;1;JfCrystall;3f272ae4b8535a9464a2;oieeee bom diaaaaa proceeeeeee;09:07:19;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;c5d369dbf1b487f50cd5;🔥 Chat tá tímido hoje ou é impressão minha?;09:06:43;2;JfCrystall;3a3ce2904ff6548de0fc;[emote:5778626:jfcrystallb];09:07:22;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;c5d369dbf1b487f50cd5;🔥 Chat tá tímido hoje ou é impressão minha?;09:06:43;3;JfCrystall;912aaed6d4d68e36a93a;[emote:5883184:jfcrystallap];09:07:23;NAO;partial_or_unverified
+kick;skygamessg;122178553;JfCrystall;9866dfaa1b50ab91f6da;[emote:37226:KEKW];09:07:40;1;JfCrystall;edf5614b2f97dcda7e1f;esse que to jogando ficou de graça nao.. kkkkk;09:08:04;SIM;partial_or_unverified
+kick;skygamessg;122178553;JfCrystall;9866dfaa1b50ab91f6da;[emote:37226:KEKW];09:07:40;2;JfCrystall;f9714ab697bd5c05f684;[emote:37226:KEKW];09:08:11;SIM;partial_or_unverified
+kick;skygamessg;122178553;JfCrystall;9866dfaa1b50ab91f6da;[emote:37226:KEKW];09:07:40;3;imkingoo;9e498861a89500b942c1;[emote:5748049:collectiblesAwkward];09:08:15;NAO;partial_or_unverified
+kick;skygamessg;122178553;JfCrystall;f9714ab697bd5c05f684;[emote:37226:KEKW];09:08:11;1;imkingoo;9e498861a89500b942c1;[emote:5748049:collectiblesAwkward];09:08:15;NAO;partial_or_unverified
+kick;skygamessg;122178553;JfCrystall;f9714ab697bd5c05f684;[emote:37226:KEKW];09:08:11;2;vovo_smith;f708f270eb1f304deb0b;Bom dia, Sextou bb;09:10:10;NAO;partial_or_unverified
+kick;skygamessg;122178553;JfCrystall;f9714ab697bd5c05f684;[emote:37226:KEKW];09:08:11;3;imkingoo;5d6d31f06953181a7a27;[emote:5748049:collectiblesAwkward];09:13:04;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;9e498861a89500b942c1;[emote:5748049:collectiblesAwkward];09:08:15;1;vovo_smith;f708f270eb1f304deb0b;Bom dia, Sextou bb;09:10:10;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;9e498861a89500b942c1;[emote:5748049:collectiblesAwkward];09:08:15;2;imkingoo;5d6d31f06953181a7a27;[emote:5748049:collectiblesAwkward];09:13:04;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;9e498861a89500b942c1;[emote:5748049:collectiblesAwkward];09:08:15;3;imkingoo;1e778437f0b1acd35a49;quero o seu;09:13:26;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;5d6d31f06953181a7a27;[emote:5748049:collectiblesAwkward];09:13:04;1;imkingoo;1e778437f0b1acd35a49;quero o seu;09:13:26;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;5d6d31f06953181a7a27;[emote:5748049:collectiblesAwkward];09:13:04;2;imkingoo;8967a9d96ffa556a57d3;[emote:5918819:cpt_ferreiraGatoRindo];09:13:28;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;5d6d31f06953181a7a27;[emote:5748049:collectiblesAwkward];09:13:04;3;suspenseee;4e6bcd6df6da2a34a44d;livezinha ate que horas meu querido?;09:17:46;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;8967a9d96ffa556a57d3;[emote:5918819:cpt_ferreiraGatoRindo];09:13:28;1;suspenseee;4e6bcd6df6da2a34a44d;livezinha ate que horas meu querido?;09:17:46;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;8967a9d96ffa556a57d3;[emote:5918819:cpt_ferreiraGatoRindo];09:13:28;2;suspenseee;e6d95ff13f5db68477ff;boa live para nos kkkk;09:17:53;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;8967a9d96ffa556a57d3;[emote:5918819:cpt_ferreiraGatoRindo];09:13:28;3;KickBot;38f139c3706e6c6b46e5;🔥 Chat tá tímido hoje ou é impressão minha?;09:22:48;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;38f139c3706e6c6b46e5;🔥 Chat tá tímido hoje ou é impressão minha?;09:22:48;1;Block37;f5835a4682584daa86e5;Hello brother got u always 💚;09:25:57;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;38f139c3706e6c6b46e5;🔥 Chat tá tímido hoje ou é impressão minha?;09:22:48;2;Jujuogago;d5d0dc58b745d4ceabc6;[emote:5748059:collectiblesCopege];09:27:34;NAO;partial_or_unverified
+kick;skygamessg;122178553;KickBot;38f139c3706e6c6b46e5;🔥 Chat tá tímido hoje ou é impressão minha?;09:22:48;3;Jujuogago;f500eadbd31312142b92;[emote:5748059:collectiblesCopege];09:27:34;NAO;partial_or_unverified
+kick;skygamessg;122178553;Jujuogago;d5d0dc58b745d4ceabc6;[emote:5748059:collectiblesCopege];09:27:34;1;Jujuogago;f500eadbd31312142b92;[emote:5748059:collectiblesCopege];09:27:34;SIM;partial_or_unverified
+kick;skygamessg;122178553;Jujuogago;d5d0dc58b745d4ceabc6;[emote:5748059:collectiblesCopege];09:27:34;2;Jujuogago;70e9fbb41be8c612873d;[emote:5748059:collectiblesCopege];09:27:34;SIM;partial_or_unverified
+kick;skygamessg;122178553;Jujuogago;d5d0dc58b745d4ceabc6;[emote:5748059:collectiblesCopege];09:27:34;3;Jujuogago;368adfca66fed56cbfb3;[emote:5748059:collectiblesCopege];09:27:34;SIM;partial_or_unverified
+kick;skygamessg;122178553;Jujuogago;f500eadbd31312142b92;[emote:5748059:collectiblesCopege];09:27:34;1;Jujuogago;70e9fbb41be8c612873d;[emote:5748059:collectiblesCopege];09:27:34;SIM;partial_or_unverified
+kick;skygamessg;122178553;Jujuogago;f500eadbd31312142b92;[emote:5748059:collectiblesCopege];09:27:34;2;Jujuogago;368adfca66fed56cbfb3;[emote:5748059:collectiblesCopege];09:27:34;SIM;partial_or_unverified
+kick;skygamessg;122178553;Jujuogago;f500eadbd31312142b92;[emote:5748059:collectiblesCopege];09:27:34;3;Jujuogago;636a50c2b0f65d911474;[emote:5748059:collectiblesCopege];09:27:34;SIM;partial_or_unverified
+kick;skygamessg;122178553;Jujuogago;70e9fbb41be8c612873d;[emote:5748059:collectiblesCopege];09:27:34;1;Jujuogago;368adfca66fed56cbfb3;[emote:5748059:collectiblesCopege];09:27:34;SIM;partial_or_unverified
+kick;skygamessg;122178553;Jujuogago;70e9fbb41be8c612873d;[emote:5748059:collectiblesCopege];09:27:34;2;Jujuogago;636a50c2b0f65d911474;[emote:5748059:collectiblesCopege];09:27:34;SIM;partial_or_unverified
+kick;skygamessg;122178553;Jujuogago;70e9fbb41be8c612873d;[emote:5748059:collectiblesCopege];09:27:34;3;imkingoo;2fdaaff1e999da51e2b2;[emote:5635447:bebell4ga];09:28:52;NAO;partial_or_unverified
+kick;skygamessg;122178553;Jujuogago;368adfca66fed56cbfb3;[emote:5748059:collectiblesCopege];09:27:34;1;Jujuogago;636a50c2b0f65d911474;[emote:5748059:collectiblesCopege];09:27:34;SIM;partial_or_unverified
+kick;skygamessg;122178553;Jujuogago;368adfca66fed56cbfb3;[emote:5748059:collectiblesCopege];09:27:34;2;imkingoo;2fdaaff1e999da51e2b2;[emote:5635447:bebell4ga];09:28:52;NAO;partial_or_unverified
+kick;skygamessg;122178553;Jujuogago;368adfca66fed56cbfb3;[emote:5748059:collectiblesCopege];09:27:34;3;imkingoo;052558f46e5cda019616;q playlist é essa?;09:33:07;NAO;partial_or_unverified
+kick;skygamessg;122178553;Jujuogago;636a50c2b0f65d911474;[emote:5748059:collectiblesCopege];09:27:34;1;imkingoo;2fdaaff1e999da51e2b2;[emote:5635447:bebell4ga];09:28:52;NAO;partial_or_unverified
+kick;skygamessg;122178553;Jujuogago;636a50c2b0f65d911474;[emote:5748059:collectiblesCopege];09:27:34;2;imkingoo;052558f46e5cda019616;q playlist é essa?;09:33:07;NAO;partial_or_unverified
+kick;skygamessg;122178553;Jujuogago;636a50c2b0f65d911474;[emote:5748059:collectiblesCopege];09:27:34;3;imkingoo;3683914c98ad20d40eee;[emote:5748049:collectiblesAwkward];09:33:08;NAO;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;2fdaaff1e999da51e2b2;[emote:5635447:bebell4ga];09:28:52;1;imkingoo;052558f46e5cda019616;q playlist é essa?;09:33:07;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;2fdaaff1e999da51e2b2;[emote:5635447:bebell4ga];09:28:52;2;imkingoo;3683914c98ad20d40eee;[emote:5748049:collectiblesAwkward];09:33:08;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;2fdaaff1e999da51e2b2;[emote:5635447:bebell4ga];09:28:52;3;imkingoo;bb963339571f0ab09d58;sei nao hein;09:36:52;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;3683914c98ad20d40eee;[emote:5748049:collectiblesAwkward];09:33:08;1;imkingoo;bb963339571f0ab09d58;sei nao hein;09:36:52;SIM;partial_or_unverified
+kick;skygamessg;122178553;imkingoo;3683914c98ad20d40eee;[emote:5748049:collectiblesAwkward];09:33:08;2;imkingoo;870f1adb4dd29bd04e2c;[emote:5635447:bebell4ga];09:36:53;SIM;partial_or_unverified

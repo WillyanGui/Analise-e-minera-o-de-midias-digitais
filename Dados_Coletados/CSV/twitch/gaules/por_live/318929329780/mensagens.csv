@@ -1,0 +1,21 @@
+﻿plataforma;usuario;canal;id_live;id_mensagem;ordem_cronologica;horario_exibido;janela_5min;conteudo;tipo_mensagem;repetiu_na_mesma_live;ocorrencias_usuario_na_live;texto_repetido_no_chat_da_live;usuarios_com_mesmo_texto_na_live;repetiu_em_outras_lives;ocorrencias_usuario_total;id_frase;inicio_live_utc;data_completa_mensagem_utc;timestamp_status;cobertura_chat;badges;emotes;ordem_fonte;periodo_7d;periodo_30d;periodo_90d
+twitch;arianegbar;gaules;318929329780;c0c1608a5f6b17114d4a;1;06:57:38;06:55;"esse
+";texto;NAO;1;NAO;1;;;8ebb5323abd1f1b2a1e6;2026-09-01T16:50:21+00:00;;display_only;partial_or_unverified;;;9;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;fherdinando;gaules;318929329780;548f6fe4f7896e8550aa;2;06:57:40;06:55;"'@arianegbar Project Zomboid
+";texto;NAO;1;NAO;1;;;3721583d0fcccec53d2f;2026-09-01T16:50:21+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;8;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318929329780;5d127165baa2945af115;3;06:57:41;06:55;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;;;f839425730e6c5585e8b;2026-09-01T16:50:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318929329780;40735893933777813245;4;06:57:56;06:55;"Confira os periféricos da Corsair https://corsairbr.short.gy/GaulesK70pro
+";texto;NAO;1;NAO;1;;;ff380a82858e1c3fc7e1;2026-09-01T16:50:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318929329780;10b579f683fbae23a9b5;5;06:57:56;06:55;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;;;557401aef1b42bdfa8f0;2026-09-01T16:50:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;tomzinho_ets2;gaules;318929329780;3f82cd493325fd42a9f0;6;07:23:17;07:20;"bom dia
+";texto;NAO;1;NAO;1;;;ed504904c05603881269;2026-09-01T16:50:21+00:00;;display_only;partial_or_unverified;;;4;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;fherdinando;gaules;318929329780;0fcefd31eff886093630;7;07:25:01;07:25;"'@tomzinho_ets2 Aoba, bom dia
+";texto;NAO;1;NAO;1;;;5cbd045ea9f854919b3c;2026-09-01T16:50:21+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;3;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318929329780;b13d46f4b69491a45637;8;07:25:25;07:25;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;NAO;1;NAO;1;;;c2c284de4ffdf7bd8e70;2026-09-01T16:50:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318929329780;339b920a95d9d7aeaba8;9;07:25:25;07:25;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;NAO;1;NAO;1;;;7be08941a3d02b4b6363;2026-09-01T16:50:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;fherdinando;gaules;318929329780;75f7ea21b93d82f27407;10;07:30:10;07:30;"https://sociosofredor.com/ Conheça a nossa Rede Social e torça junto com a Tribo!
+";texto;NAO;1;NAO;1;;;611b90053c95c7ec1113;2026-09-01T16:50:21+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;0;INDEFINIDO;INDEFINIDO;INDEFINIDO

@@ -1,0 +1,21 @@
+﻿plataforma;usuario;canal;id_live;id_mensagem;ordem_cronologica;horario_exibido;janela_5min;conteudo;tipo_mensagem;repetiu_na_mesma_live;ocorrencias_usuario_na_live;texto_repetido_no_chat_da_live;usuarios_com_mesmo_texto_na_live;repetiu_em_outras_lives;ocorrencias_usuario_total;id_frase;inicio_live_utc;data_completa_mensagem_utc;timestamp_status;cobertura_chat;badges;emotes;ordem_fonte;periodo_7d;periodo_30d;periodo_90d
+twitch;Gaules;gaules;318627060726;29b5ea6c7656783cced3;1;23:11:28;23:10;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;;;f839425730e6c5585e8b;2026-08-13T04:18:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;9;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318627060726;a851cf19736450c47aa7;2;23:11:39;23:10;"Confira os periféricos da Corsair https://corsairbr.short.gy/GaulesK70pro
+";texto;NAO;1;NAO;1;;;ff380a82858e1c3fc7e1;2026-08-13T04:18:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318627060726;b4034f730125be885e74;3;23:11:39;23:10;"Todos subs ganham um capacete da Tribo ao lado do nick, 2x mais Gaupoints, não pega ads e não é afetado pelo modo lento do chat! Vire um sub em: https://www.twitch.tv/products/gaules
+";texto;NAO;1;NAO;1;;;5f0f27b39016cd213735;2026-08-13T04:18:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318627060726;b95ca6f4ad1ebaa9b830;4;23:22:31;23:20;"Agora você é um guerreiro gaules e está livre dos ads e ainda ganhou 1000 gaupoints! Use os emotes sem moderação, @LUHFIG! 👊🏻
+";texto;NAO;1;NAO;1;;;6dda1243a0a7dac36e7b;2026-08-13T04:18:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318627060726;aa5b3956af30785d08a3;5;23:22:32;23:20;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;;;557401aef1b42bdfa8f0;2026-08-13T04:18:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;gajotw;gaules;318627060726;b99e63c49379c79349ae;6;23:28:21;23:25;"!loja
+";comando;NAO;1;NAO;1;;;d6878c8e3471c0365edd;2026-08-13T04:18:22+00:00;;display_only;partial_or_unverified;Prime;;4;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;StreamElements;gaules;318627060726;52c2a77cddae6a58baa6;7;23:28:22;23:25;"'@gajotw gajotw https://streamelements.com/gaules/store Redes Sociais da Loja, fique por dentro de tudo!
+";texto;NAO;1;NAO;1;;;23e2642991051ca25254;2026-08-13T04:18:22+00:00;;display_only;partial_or_unverified;Moderator;;3;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318627060726;259f5207e01430c3034d;8;23:28:39;23:25;"COMUNIDADE OFICIAL AGON BY AOC! Entre no Discord: https://discord.gg/agon
+";texto;NAO;1;NAO;1;;;37edcc9ee01d79af0c85;2026-08-13T04:18:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318627060726;acf328ed72ca8deb8036;9;23:42:16;23:40;"Agora você é um guerreiro gaules e está livre dos ads e ainda ganhou 1000 gaupoints! Use os emotes sem moderação, @VINIICIUS98! 👊🏻
+";texto;NAO;1;NAO;1;;;e38f2e7e5fef9fb20b89;2026-08-13T04:18:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318627060726;8e94973f4309c7640dd7;10;23:42:17;23:40;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;NAO;1;NAO;1;;;7be08941a3d02b4b6363;2026-08-13T04:18:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;INDEFINIDO;INDEFINIDO;INDEFINIDO

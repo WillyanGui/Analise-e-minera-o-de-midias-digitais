@@ -1,0 +1,6 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+twitch;wallacebkenpachi;gaules;318998785397;2026-09-18T05:15:21+00:00;2026-09-20T05:20:04+00:00;1;00:12:19;00:12:19;1;1;1;NAO;partial_or_unverified
+twitch;Gaules;gaules;318998785397;2026-09-18T05:15:21+00:00;2026-09-20T05:20:04+00:00;5;00:12:19;00:44:09;2;10;4;SIM;partial_or_unverified
+twitch;jesusdebikee;gaules;318998785397;2026-09-18T05:15:21+00:00;2026-09-20T05:20:04+00:00;2;00:26:05;00:31:24;3;6;2;NAO;partial_or_unverified
+twitch;Rowzigrus;gaules;318998785397;2026-09-18T05:15:21+00:00;2026-09-20T05:20:04+00:00;1;00:30:13;00:30:13;5;5;1;NAO;partial_or_unverified
+twitch;kininho;gaules;318998785397;2026-09-18T05:15:21+00:00;2026-09-20T05:20:04+00:00;1;00:44:08;00:44:08;9;9;1;NAO;partial_or_unverified

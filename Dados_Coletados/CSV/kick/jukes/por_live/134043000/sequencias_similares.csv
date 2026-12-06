@@ -1,0 +1,8 @@
+﻿plataforma;usuario;canal;id_live;id_ancora;id_seguinte;tipo_comparacao;similaridade;distancia_mensagens_usuario;mensagens_intercaladas_chat;horario_ancora;horario_seguinte;frase_ancora;frase_seguinte;cobertura_chat
+kick;vizao1506;jukes;134043000;a197e5ef187bc1863d1b;209ce0dee6516fdeed5c;igual;1.0;1;0;21:26:57;21:26:57;[emote:5756644:ratJAM];[emote:5756644:ratJAM];partial_or_unverified
+kick;vizao1506;jukes;134043000;a197e5ef187bc1863d1b;b67cd0a65c7f7bcd0d70;igual;1.0;2;3;21:26:57;21:26:58;[emote:5756644:ratJAM];[emote:5756644:ratJAM];partial_or_unverified
+kick;vizao1506;jukes;134043000;a197e5ef187bc1863d1b;bccb7789a5f93a2cb0e7;igual;1.0;3;4;21:26:57;21:26:59;[emote:5756644:ratJAM];[emote:5756644:ratJAM];partial_or_unverified
+kick;vizao1506;jukes;134043000;209ce0dee6516fdeed5c;b67cd0a65c7f7bcd0d70;igual;1.0;1;2;21:26:57;21:26:58;[emote:5756644:ratJAM];[emote:5756644:ratJAM];partial_or_unverified
+kick;vizao1506;jukes;134043000;209ce0dee6516fdeed5c;bccb7789a5f93a2cb0e7;igual;1.0;2;3;21:26:57;21:26:59;[emote:5756644:ratJAM];[emote:5756644:ratJAM];partial_or_unverified
+kick;vizao1506;jukes;134043000;b67cd0a65c7f7bcd0d70;bccb7789a5f93a2cb0e7;igual;1.0;1;0;21:26:58;21:26:59;[emote:5756644:ratJAM];[emote:5756644:ratJAM];partial_or_unverified
+kick;TegoGpy;jukes;134043000;d8827189f59179e7a0bd;b022948b024d904bb9a9;igual;1.0;1;0;21:26:58;21:26:58;VLW BOB [emote:5747897:collectiblesNiceMeme];VLW BOB [emote:5747897:collectiblesNiceMeme];partial_or_unverified

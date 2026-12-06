@@ -1,0 +1,12 @@
+﻿plataforma;usuario;canal;id_live;id_ancora;id_seguinte;tipo_comparacao;similaridade;distancia_mensagens_usuario;mensagens_intercaladas_chat;horario_ancora;horario_seguinte;frase_ancora;frase_seguinte;cobertura_chat
+kick;Burningameplay;vovo_smith;129702205;837b461573fbf6ad123b;053d6eb104ec9bee7f59;igual;1.0;4;22;08:11:57;08:22:30;[emote:37245:peepoDJ];[emote:37245:peepoDJ];partial_or_unverified
+kick;MuseologoDiretoria;vovo_smith;129702205;fe51d568a173625c3733;7ba20d051703d11afcdf;igual;1.0;1;0;08:20:37;08:20:37;[emote:1730752:emojiAngel];[emote:1730752:emojiAngel];partial_or_unverified
+kick;MuseologoDiretoria;vovo_smith;129702205;fe51d568a173625c3733;a3bc5586dbbc2e7493da;igual;1.0;2;1;08:20:37;08:20:37;[emote:1730752:emojiAngel];[emote:1730752:emojiAngel];partial_or_unverified
+kick;MuseologoDiretoria;vovo_smith;129702205;fe51d568a173625c3733;74721b222f3ccc3bc382;igual;1.0;3;2;08:20:37;08:20:38;[emote:1730752:emojiAngel];[emote:1730752:emojiAngel];partial_or_unverified
+kick;MuseologoDiretoria;vovo_smith;129702205;fe51d568a173625c3733;6e82184a01b432726702;igual;1.0;4;3;08:20:37;08:20:38;[emote:1730752:emojiAngel];[emote:1730752:emojiAngel];partial_or_unverified
+kick;MuseologoDiretoria;vovo_smith;129702205;7ba20d051703d11afcdf;a3bc5586dbbc2e7493da;igual;1.0;1;0;08:20:37;08:20:37;[emote:1730752:emojiAngel];[emote:1730752:emojiAngel];partial_or_unverified
+kick;MuseologoDiretoria;vovo_smith;129702205;7ba20d051703d11afcdf;74721b222f3ccc3bc382;igual;1.0;2;1;08:20:37;08:20:38;[emote:1730752:emojiAngel];[emote:1730752:emojiAngel];partial_or_unverified
+kick;MuseologoDiretoria;vovo_smith;129702205;7ba20d051703d11afcdf;6e82184a01b432726702;igual;1.0;3;2;08:20:37;08:20:38;[emote:1730752:emojiAngel];[emote:1730752:emojiAngel];partial_or_unverified
+kick;MuseologoDiretoria;vovo_smith;129702205;a3bc5586dbbc2e7493da;74721b222f3ccc3bc382;igual;1.0;1;0;08:20:37;08:20:38;[emote:1730752:emojiAngel];[emote:1730752:emojiAngel];partial_or_unverified
+kick;MuseologoDiretoria;vovo_smith;129702205;a3bc5586dbbc2e7493da;6e82184a01b432726702;igual;1.0;2;1;08:20:37;08:20:38;[emote:1730752:emojiAngel];[emote:1730752:emojiAngel];partial_or_unverified
+kick;MuseologoDiretoria;vovo_smith;129702205;74721b222f3ccc3bc382;6e82184a01b432726702;igual;1.0;1;0;08:20:38;08:20:38;[emote:1730752:emojiAngel];[emote:1730752:emojiAngel];partial_or_unverified

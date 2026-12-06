@@ -1,0 +1,16 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;Kel_Cyber;vovo_smith;117917851;2026-07-17T23:19:30+00:00;2026-07-18T01:29:00+00:00;4;19:20:04;19:20:06;1;4;1;SIM;complete_reported_total
+kick;ArthuurXP;vovo_smith;117917851;2026-07-17T23:19:30+00:00;2026-07-18T01:29:00+00:00;2;19:20:53;19:20:55;5;6;1;NAO;complete_reported_total
+kick;DragonsGames;vovo_smith;117917851;2026-07-17T23:19:30+00:00;2026-07-18T01:29:00+00:00;5;19:27:01;19:27:02;7;11;1;SIM;complete_reported_total
+kick;vovo_smith;vovo_smith;117917851;2026-07-17T23:19:30+00:00;2026-07-18T01:29:00+00:00;3;19:27:09;20:58:50;12;44;3;NAO;complete_reported_total
+kick;Maagrao007;vovo_smith;117917851;2026-07-17T23:19:30+00:00;2026-07-18T01:29:00+00:00;1;19:33:41;19:33:41;13;13;1;NAO;complete_reported_total
+kick;O_PARANA;vovo_smith;117917851;2026-07-17T23:19:30+00:00;2026-07-18T01:29:00+00:00;9;19:45:33;19:59:32;14;31;3;NAO;complete_reported_total
+kick;XankuGaming;vovo_smith;117917851;2026-07-17T23:19:30+00:00;2026-07-18T01:29:00+00:00;4;19:46:05;20:49:20;15;41;2;NAO;complete_reported_total
+kick;Magnata144hz;vovo_smith;117917851;2026-07-17T23:19:30+00:00;2026-07-18T01:29:00+00:00;1;19:46:17;19:46:17;17;17;1;NAO;complete_reported_total
+kick;Camillov;vovo_smith;117917851;2026-07-17T23:19:30+00:00;2026-07-18T01:29:00+00:00;1;19:47:57;19:47:57;18;18;1;NAO;complete_reported_total
+kick;CrisGodOfWar;vovo_smith;117917851;2026-07-17T23:19:30+00:00;2026-07-18T01:29:00+00:00;3;19:49:42;20:53:30;19;42;3;NAO;complete_reported_total
+kick;Veteraan;vovo_smith;117917851;2026-07-17T23:19:30+00:00;2026-07-18T01:29:00+00:00;1;19:55:50;19:55:50;25;25;1;NAO;complete_reported_total
+kick;juliotome10;vovo_smith;117917851;2026-07-17T23:19:30+00:00;2026-07-18T01:29:00+00:00;3;19:57:21;19:57:40;28;30;1;NAO;complete_reported_total
+kick;Hairzinho;vovo_smith;117917851;2026-07-17T23:19:30+00:00;2026-07-18T01:29:00+00:00;4;20:01:20;21:16:24;33;45;4;SIM;complete_reported_total
+kick;el_gordinhooo;vovo_smith;117917851;2026-07-17T23:19:30+00:00;2026-07-18T01:29:00+00:00;3;20:30:36;20:30:36;36;38;1;SIM;complete_reported_total
+kick;vBruuno;vovo_smith;117917851;2026-07-17T23:19:30+00:00;2026-07-18T01:29:00+00:00;1;20:36:43;20:36:43;39;39;1;NAO;complete_reported_total

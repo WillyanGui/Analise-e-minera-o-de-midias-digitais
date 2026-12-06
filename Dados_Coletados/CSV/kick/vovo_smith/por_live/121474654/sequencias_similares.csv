@@ -1,0 +1,115 @@
+﻿plataforma;usuario;canal;id_live;id_ancora;id_seguinte;tipo_comparacao;similaridade;distancia_mensagens_usuario;mensagens_intercaladas_chat;horario_ancora;horario_seguinte;frase_ancora;frase_seguinte;cobertura_chat
+kick;LoveLoveS2;vovo_smith;121474654;529cb97dd43c707549f0;5eda2ce7990b6e7e9135;igual;1.0;1;0;15:38:26;15:38:26;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;529cb97dd43c707549f0;79232631af907aed39ea;igual;1.0;2;1;15:38:26;15:38:27;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;529cb97dd43c707549f0;5ae963ebe87a84a095dd;igual;1.0;3;35;15:38:26;16:16:03;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;529cb97dd43c707549f0;f9be4db227c26f1d5ff0;igual;1.0;4;36;15:38:26;16:16:03;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;529cb97dd43c707549f0;1c97448d4855a5b3a87e;igual;1.0;5;37;15:38:26;16:16:03;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;5eda2ce7990b6e7e9135;79232631af907aed39ea;igual;1.0;1;0;15:38:26;15:38:27;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;5eda2ce7990b6e7e9135;5ae963ebe87a84a095dd;igual;1.0;2;34;15:38:26;16:16:03;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;5eda2ce7990b6e7e9135;f9be4db227c26f1d5ff0;igual;1.0;3;35;15:38:26;16:16:03;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;5eda2ce7990b6e7e9135;1c97448d4855a5b3a87e;igual;1.0;4;36;15:38:26;16:16:03;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;5eda2ce7990b6e7e9135;466e10033741a4a4d9b3;igual;1.0;5;37;15:38:26;16:16:03;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;79232631af907aed39ea;5ae963ebe87a84a095dd;igual;1.0;1;33;15:38:27;16:16:03;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;79232631af907aed39ea;f9be4db227c26f1d5ff0;igual;1.0;2;34;15:38:27;16:16:03;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;79232631af907aed39ea;1c97448d4855a5b3a87e;igual;1.0;3;35;15:38:27;16:16:03;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;79232631af907aed39ea;466e10033741a4a4d9b3;igual;1.0;4;36;15:38:27;16:16:03;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;79232631af907aed39ea;4c9637e5595f87c2ae2b;igual;1.0;5;52;15:38:27;16:34:27;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;5ae963ebe87a84a095dd;f9be4db227c26f1d5ff0;igual;1.0;1;0;16:16:03;16:16:03;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;5ae963ebe87a84a095dd;1c97448d4855a5b3a87e;igual;1.0;2;1;16:16:03;16:16:03;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;5ae963ebe87a84a095dd;466e10033741a4a4d9b3;igual;1.0;3;2;16:16:03;16:16:03;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;5ae963ebe87a84a095dd;4c9637e5595f87c2ae2b;igual;1.0;4;18;16:16:03;16:34:27;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;5ae963ebe87a84a095dd;4c4b254717dbe6aa5e7f;igual;1.0;5;19;16:16:03;16:34:27;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;f9be4db227c26f1d5ff0;1c97448d4855a5b3a87e;igual;1.0;1;0;16:16:03;16:16:03;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;f9be4db227c26f1d5ff0;466e10033741a4a4d9b3;igual;1.0;2;1;16:16:03;16:16:03;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;f9be4db227c26f1d5ff0;4c9637e5595f87c2ae2b;igual;1.0;3;17;16:16:03;16:34:27;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;f9be4db227c26f1d5ff0;4c4b254717dbe6aa5e7f;igual;1.0;4;18;16:16:03;16:34:27;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;f9be4db227c26f1d5ff0;dba0eef3d3aa2e1f6330;igual;1.0;5;19;16:16:03;16:34:27;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;1c97448d4855a5b3a87e;466e10033741a4a4d9b3;igual;1.0;1;0;16:16:03;16:16:03;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;1c97448d4855a5b3a87e;4c9637e5595f87c2ae2b;igual;1.0;2;16;16:16:03;16:34:27;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;1c97448d4855a5b3a87e;4c4b254717dbe6aa5e7f;igual;1.0;3;17;16:16:03;16:34:27;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;1c97448d4855a5b3a87e;dba0eef3d3aa2e1f6330;igual;1.0;4;18;16:16:03;16:34:27;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;1c97448d4855a5b3a87e;99d545357bec4c564aee;igual;1.0;5;57;16:16:03;17:26:38;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;466e10033741a4a4d9b3;4c9637e5595f87c2ae2b;igual;1.0;1;15;16:16:03;16:34:27;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;466e10033741a4a4d9b3;4c4b254717dbe6aa5e7f;igual;1.0;2;16;16:16:03;16:34:27;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;466e10033741a4a4d9b3;dba0eef3d3aa2e1f6330;igual;1.0;3;17;16:16:03;16:34:27;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;466e10033741a4a4d9b3;99d545357bec4c564aee;igual;1.0;4;56;16:16:03;17:26:38;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;466e10033741a4a4d9b3;30cf0e467a3aac1fa1ae;igual;1.0;5;57;16:16:03;17:26:39;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;4c9637e5595f87c2ae2b;4c4b254717dbe6aa5e7f;igual;1.0;1;0;16:34:27;16:34:27;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;4c9637e5595f87c2ae2b;dba0eef3d3aa2e1f6330;igual;1.0;2;1;16:34:27;16:34:27;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;4c9637e5595f87c2ae2b;99d545357bec4c564aee;igual;1.0;3;40;16:34:27;17:26:38;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;4c9637e5595f87c2ae2b;30cf0e467a3aac1fa1ae;igual;1.0;4;41;16:34:27;17:26:39;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;4c9637e5595f87c2ae2b;1bca4a9041dbc56a4586;igual;1.0;5;42;16:34:27;17:26:39;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;4c4b254717dbe6aa5e7f;dba0eef3d3aa2e1f6330;igual;1.0;1;0;16:34:27;16:34:27;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;4c4b254717dbe6aa5e7f;99d545357bec4c564aee;igual;1.0;2;39;16:34:27;17:26:38;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;4c4b254717dbe6aa5e7f;30cf0e467a3aac1fa1ae;igual;1.0;3;40;16:34:27;17:26:39;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;4c4b254717dbe6aa5e7f;1bca4a9041dbc56a4586;igual;1.0;4;41;16:34:27;17:26:39;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;4c4b254717dbe6aa5e7f;f6db2f9dd517e4021ec3;igual;1.0;5;44;16:34:27;17:29:54;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;dba0eef3d3aa2e1f6330;99d545357bec4c564aee;igual;1.0;1;38;16:34:27;17:26:38;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;dba0eef3d3aa2e1f6330;30cf0e467a3aac1fa1ae;igual;1.0;2;39;16:34:27;17:26:39;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;dba0eef3d3aa2e1f6330;1bca4a9041dbc56a4586;igual;1.0;3;40;16:34:27;17:26:39;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;dba0eef3d3aa2e1f6330;f6db2f9dd517e4021ec3;igual;1.0;4;43;16:34:27;17:29:54;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;dba0eef3d3aa2e1f6330;11ea31cc999840cdc465;igual;1.0;5;44;16:34:27;17:29:54;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;99d545357bec4c564aee;30cf0e467a3aac1fa1ae;igual;1.0;1;0;17:26:38;17:26:39;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;99d545357bec4c564aee;1bca4a9041dbc56a4586;igual;1.0;2;1;17:26:38;17:26:39;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;99d545357bec4c564aee;f6db2f9dd517e4021ec3;igual;1.0;3;4;17:26:38;17:29:54;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;99d545357bec4c564aee;11ea31cc999840cdc465;igual;1.0;4;5;17:26:38;17:29:54;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;30cf0e467a3aac1fa1ae;1bca4a9041dbc56a4586;igual;1.0;1;0;17:26:39;17:26:39;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;30cf0e467a3aac1fa1ae;f6db2f9dd517e4021ec3;igual;1.0;2;3;17:26:39;17:29:54;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;30cf0e467a3aac1fa1ae;11ea31cc999840cdc465;igual;1.0;3;4;17:26:39;17:29:54;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;1bca4a9041dbc56a4586;f6db2f9dd517e4021ec3;igual;1.0;1;2;17:26:39;17:29:54;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;1bca4a9041dbc56a4586;11ea31cc999840cdc465;igual;1.0;2;3;17:26:39;17:29:54;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;LoveLoveS2;vovo_smith;121474654;f6db2f9dd517e4021ec3;11ea31cc999840cdc465;igual;1.0;1;0;17:29:54;17:29:54;[emote:5756676:SenpaiWhoo];[emote:5756676:SenpaiWhoo];complete_reported_total
+kick;vovo_smith;vovo_smith;121474654;fdcff65423e697b4529e;31f56d67692f586b010f;igual;1.0;5;41;16:06:52;16:44:51;"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";complete_reported_total
+kick;vovo_smith;vovo_smith;121474654;2304b0b600cb3dd3e9ea;0d452c9c5fc0398c4b93;igual;1.0;5;59;16:18:26;17:34:59;"🔥 Seja SUB e concorra de 425 até 1250 títulos do setup 
+SUKUNA! 🐝🎮
+💛 Quanto mais títulos, maiores suas chances de ganhar esse setup insano!
+⚡ Sorteios AO VIVO durante a live — vem participar!
+
+https://setupdasorte.com/campanha/sukuna?&afiliado=SIEDOQ5ARS";"🔥 Seja SUB e concorra de 425 até 1250 títulos do setup 
+SUKUNA! 🐝🎮
+💛 Quanto mais títulos, maiores suas chances de ganhar esse setup insano!
+⚡ Sorteios AO VIVO durante a live — vem participar!
+
+https://setupdasorte.com/campanha/sukuna?&afiliado=SIEDOQ5ARS";complete_reported_total
+kick;vovo_smith;vovo_smith;121474654;31f56d67692f586b010f;fc93e6cef3b09f9ab521;igual;1.0;1;19;16:44:51;17:15:52;"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";complete_reported_total
+kick;ErenLore;vovo_smith;121474654;e76b2180c15c0c4d9ed2;66ee67d8e078ecb61924;igual;1.0;2;1;15:54:04;15:54:04;[emote:4578562:ErenLoreW];[emote:4578562:ErenLoreW];complete_reported_total
+kick;ErenLore;vovo_smith;121474654;e76b2180c15c0c4d9ed2;1a224997630a5bd48e0f;igual;1.0;3;54;15:54:04;16:57:44;[emote:4578562:ErenLoreW];[emote:4578562:ErenLoreW];complete_reported_total
+kick;ErenLore;vovo_smith;121474654;e76b2180c15c0c4d9ed2;479ccffcac9fda14b8dc;igual;1.0;4;55;15:54:04;16:57:44;[emote:4578562:ErenLoreW];[emote:4578562:ErenLoreW];complete_reported_total
+kick;ErenLore;vovo_smith;121474654;5ef579e488641c2e5df3;d0dd5e38839f0a864398;igual;1.0;4;55;15:54:04;16:57:44;[emote:39402:Flowie];[emote:39402:Flowie];complete_reported_total
+kick;ErenLore;vovo_smith;121474654;66ee67d8e078ecb61924;1a224997630a5bd48e0f;igual;1.0;1;52;15:54:04;16:57:44;[emote:4578562:ErenLoreW];[emote:4578562:ErenLoreW];complete_reported_total
+kick;ErenLore;vovo_smith;121474654;66ee67d8e078ecb61924;479ccffcac9fda14b8dc;igual;1.0;2;53;15:54:04;16:57:44;[emote:4578562:ErenLoreW];[emote:4578562:ErenLoreW];complete_reported_total
+kick;ErenLore;vovo_smith;121474654;1a224997630a5bd48e0f;479ccffcac9fda14b8dc;igual;1.0;1;0;16:57:44;16:57:44;[emote:4578562:ErenLoreW];[emote:4578562:ErenLoreW];complete_reported_total
+kick;WyzeLives;vovo_smith;121474654;c2151d073be9fbf4ade8;956901467f7f4928b9d8;igual;1.0;1;0;16:23:16;16:23:17;[emote:37229:OOOO];[emote:37229:OOOO];complete_reported_total
+kick;Erenon;vovo_smith;121474654;35e8b83783db13d9dcaa;2e475142cd3e29b26e2d;igual;1.0;1;0;16:18:06;16:18:06;[emote:5415031:erenonmhm];[emote:5415031:erenonmhm];complete_reported_total
+kick;Erenon;vovo_smith;121474654;35e8b83783db13d9dcaa;a4aea3f38b92d64e52c6;igual;1.0;2;1;16:18:06;16:18:06;[emote:5415031:erenonmhm];[emote:5415031:erenonmhm];complete_reported_total
+kick;Erenon;vovo_smith;121474654;35e8b83783db13d9dcaa;41a98c0418165ee0b446;igual;1.0;3;2;16:18:06;16:18:06;[emote:5415031:erenonmhm];[emote:5415031:erenonmhm];complete_reported_total
+kick;Erenon;vovo_smith;121474654;35e8b83783db13d9dcaa;9b548333c397f9dc04ef;igual;1.0;4;3;16:18:06;16:18:06;[emote:5415031:erenonmhm];[emote:5415031:erenonmhm];complete_reported_total
+kick;Erenon;vovo_smith;121474654;2e475142cd3e29b26e2d;a4aea3f38b92d64e52c6;igual;1.0;1;0;16:18:06;16:18:06;[emote:5415031:erenonmhm];[emote:5415031:erenonmhm];complete_reported_total
+kick;Erenon;vovo_smith;121474654;2e475142cd3e29b26e2d;41a98c0418165ee0b446;igual;1.0;2;1;16:18:06;16:18:06;[emote:5415031:erenonmhm];[emote:5415031:erenonmhm];complete_reported_total
+kick;Erenon;vovo_smith;121474654;2e475142cd3e29b26e2d;9b548333c397f9dc04ef;igual;1.0;3;2;16:18:06;16:18:06;[emote:5415031:erenonmhm];[emote:5415031:erenonmhm];complete_reported_total
+kick;Erenon;vovo_smith;121474654;a4aea3f38b92d64e52c6;41a98c0418165ee0b446;igual;1.0;1;0;16:18:06;16:18:06;[emote:5415031:erenonmhm];[emote:5415031:erenonmhm];complete_reported_total
+kick;Erenon;vovo_smith;121474654;a4aea3f38b92d64e52c6;9b548333c397f9dc04ef;igual;1.0;2;1;16:18:06;16:18:06;[emote:5415031:erenonmhm];[emote:5415031:erenonmhm];complete_reported_total
+kick;Erenon;vovo_smith;121474654;41a98c0418165ee0b446;9b548333c397f9dc04ef;igual;1.0;1;0;16:18:06;16:18:06;[emote:5415031:erenonmhm];[emote:5415031:erenonmhm];complete_reported_total
+kick;BRUNAO1;vovo_smith;121474654;dde36d2b7fea93f157ee;12c2de1bc9b630aa08a1;igual;1.0;2;1;16:40:21;16:40:22;[emote:5827201:pixzinhawaggle];[emote:5827201:pixzinhawaggle];complete_reported_total
+kick;OsGarbelotto;vovo_smith;121474654;10958eca97e06500b793;611e5745f20c83a74dbd;igual;1.0;1;0;16:44:29;16:44:29;[emote:4148144:catblobDance];[emote:4148144:catblobDance];complete_reported_total
+kick;Mellloo;vovo_smith;121474654;65c8b1c5dbf65b2cabbd;4b06672d6bba73bb7c45;igual;1.0;1;0;16:59:53;16:59:53;fé;fé;complete_reported_total
+kick;Mellloo;vovo_smith;121474654;65c8b1c5dbf65b2cabbd;8217c0054d98eaed0219;igual;1.0;2;1;16:59:53;16:59:54;fé;fé;complete_reported_total
+kick;Mellloo;vovo_smith;121474654;65c8b1c5dbf65b2cabbd;8c12b1224a22032c9723;igual;1.0;3;2;16:59:53;16:59:54;fé;fé;complete_reported_total
+kick;Mellloo;vovo_smith;121474654;4b06672d6bba73bb7c45;8217c0054d98eaed0219;igual;1.0;1;0;16:59:53;16:59:54;fé;fé;complete_reported_total
+kick;Mellloo;vovo_smith;121474654;4b06672d6bba73bb7c45;8c12b1224a22032c9723;igual;1.0;2;1;16:59:53;16:59:54;fé;fé;complete_reported_total
+kick;Mellloo;vovo_smith;121474654;8217c0054d98eaed0219;8c12b1224a22032c9723;igual;1.0;1;0;16:59:54;16:59:54;fé;fé;complete_reported_total
+kick;luffyredd;vovo_smith;121474654;b4617ca5f17908969cc8;3ee7a402e83d75b93efc;igual;1.0;1;0;17:15:38;17:15:38;[emote:5748040:collectibleswidepeepoSmile];[emote:5748040:collectibleswidepeepoSmile];complete_reported_total
+kick;Olavosako;vovo_smith;121474654;a7d0dea8d0ca6400a2a8;6d0904fb100168b650e5;igual;1.0;1;0;17:20:04;17:20:07;Bora;Bora;complete_reported_total
+kick;Olavosako;vovo_smith;121474654;a7d0dea8d0ca6400a2a8;0469e8a8b1fdfe141c4b;igual;1.0;2;5;17:20:04;17:28:40;Bora;Bora;complete_reported_total
+kick;Olavosako;vovo_smith;121474654;a7d0dea8d0ca6400a2a8;6ec92ce6ced3f365cd8b;igual;1.0;3;6;17:20:04;17:28:42;Bora;Bora;complete_reported_total
+kick;Olavosako;vovo_smith;121474654;6d0904fb100168b650e5;0469e8a8b1fdfe141c4b;igual;1.0;1;4;17:20:07;17:28:40;Bora;Bora;complete_reported_total
+kick;Olavosako;vovo_smith;121474654;6d0904fb100168b650e5;6ec92ce6ced3f365cd8b;igual;1.0;2;5;17:20:07;17:28:42;Bora;Bora;complete_reported_total
+kick;Olavosako;vovo_smith;121474654;0469e8a8b1fdfe141c4b;6ec92ce6ced3f365cd8b;igual;1.0;1;0;17:28:40;17:28:42;Bora;Bora;complete_reported_total

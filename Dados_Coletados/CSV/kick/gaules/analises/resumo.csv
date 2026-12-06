@@ -1,0 +1,11 @@
+﻿metrica;valor;observacao
+Lives;3;Uma linha por transmissão, sem duplicação entre filtros.
+Mensagens;16746;Mensagens realmente extraídas.
+Participantes;1777;Usuários identificados por plataforma e nome.
+Frases repetidas por usuário;1184;Texto normalizado igual, enviado duas vezes ou mais.
+Pares iguais ou parecidos em sequência;10382;Até cinco mensagens seguintes da mesma pessoa, dentro da mesma live.
+Presenças de usuários por live;2154;Participação comprova envio de mensagem, não tempo assistido.
+Chats com total coincidente;0;Extração coincide com o total informado pelo site.
+Chats parciais ou não confirmados;3;Análises destes chats também têm cobertura limitada.
+Exportado em UTC;2026-10-30T13:24:27.793244+00:00;Os resultados são atualizados a cada filtro concluído e ao parar.
+Mensagens visíveis após filtro no Excel;16746;Este valor acompanha o filtro da aba Mensagens no Excel.

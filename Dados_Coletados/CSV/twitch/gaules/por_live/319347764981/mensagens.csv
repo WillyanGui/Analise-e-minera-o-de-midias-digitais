@@ -1,0 +1,21 @@
+﻿plataforma;usuario;canal;id_live;id_mensagem;ordem_cronologica;horario_exibido;janela_5min;conteudo;tipo_mensagem;repetiu_na_mesma_live;ocorrencias_usuario_na_live;texto_repetido_no_chat_da_live;usuarios_com_mesmo_texto_na_live;repetiu_em_outras_lives;ocorrencias_usuario_total;id_frase;inicio_live_utc;data_completa_mensagem_utc;timestamp_status;cobertura_chat;badges;emotes;ordem_fonte;periodo_7d;periodo_30d;periodo_90d
+twitch;Gaules;gaules;319347764981;2ef23d57f50ffe603266;1;12:00:46;12:00;"Vem pro alambrado com a torcida organizada! https://www.instagram.com/topahg3x
+";texto;NAO;1;NAO;1;;;edb05785b513bccb71fd;2026-10-27T17:48:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;9;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319347764981;d095bb8bd7e36ecc8139;2;12:00:46;12:00;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;NAO;1;NAO;1;;;9dbeef4c89a1dfad0478;2026-10-27T17:48:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;henrique231022;gaules;319347764981;c2ca30a47f545a88d700;3;12:04:32;12:00;"Furia nao passa mais aqui? 🔞😭
+";texto;NAO;1;NAO;1;;;6611cfd22501260394b1;2026-10-27T17:48:23+00:00;;display_only;partial_or_unverified;;;7;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Lanxaa;gaules;319347764981;1e9694b4c5dad73abb06;4;12:04:52;12:00;"'@henrique231022 estamos on na kick ja rei
+";texto;NAO;1;NAO;1;;;444041bb2ad552e5f134;2026-10-27T17:48:23+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;6;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Lanxaa;gaules;319347764981;04f5618fc4d02301a8ad;5;12:04:54;12:00;"só por la e ytb
+";texto;NAO;1;NAO;1;;;2b07c44aeb42bacb1626;2026-10-27T17:48:23+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;5;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319347764981;ead6ed01bdf0046f6682;6;12:04:55;12:00;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;;;557401aef1b42bdfa8f0;2026-10-27T17:48:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;4;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;henrique231022;gaules;319347764981;2318a4c03dc5794dc457;7;12:04:56;12:00;"O emoji 18 foi s querer
+";texto;NAO;1;NAO;1;;;2b3556f9651012b5cbff;2026-10-27T17:48:23+00:00;;display_only;partial_or_unverified;;;3;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319347764981;b9408b3759820e3c890a;8;12:05:16;12:05;"Confira os periféricos da Corsair https://corsairbr.short.gy/k70protklGaules
+";texto;NAO;1;NAO;1;;;2a3c89948301ebee803c;2026-10-27T17:48:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319347764981;4465fe8d950525f4d7b4;9;12:05:16;12:05;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;NAO;1;NAO;1;;;7be08941a3d02b4b6363;2026-10-27T17:48:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;henrique231022;gaules;319347764981;e20cf91ec7636a6acef3;10;12:05:17;12:05;"'@Lanxaa ah vlw, vou acompanhar no yt, tmj
+";texto;NAO;1;NAO;1;;;504d14924785392cc298;2026-10-27T17:48:23+00:00;;display_only;partial_or_unverified;;;0;INDEFINIDO;INDEFINIDO;INDEFINIDO

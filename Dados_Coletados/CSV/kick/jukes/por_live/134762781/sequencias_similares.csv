@@ -1,0 +1,4 @@
+﻿plataforma;usuario;canal;id_live;id_ancora;id_seguinte;tipo_comparacao;similaridade;distancia_mensagens_usuario;mensagens_intercaladas_chat;horario_ancora;horario_seguinte;frase_ancora;frase_seguinte;cobertura_chat
+kick;minuncioso;jukes;134762781;10eda912b401cff0aff2;41a37d28cc94b441d5b2;igual;1.0;1;1;20:32:26;20:32:27;[emote:4147888:ppJedi];[emote:4147888:ppJedi];partial_or_unverified
+kick;minuncioso;jukes;134762781;10eda912b401cff0aff2;65135ffcda95d593cdf9;igual;1.0;2;3;20:32:26;20:32:31;[emote:4147888:ppJedi];[emote:4147888:ppJedi];partial_or_unverified
+kick;minuncioso;jukes;134762781;41a37d28cc94b441d5b2;65135ffcda95d593cdf9;igual;1.0;1;1;20:32:27;20:32:31;[emote:4147888:ppJedi];[emote:4147888:ppJedi];partial_or_unverified

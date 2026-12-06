@@ -1,0 +1,2 @@
+﻿plataforma;usuario;canal;id_live;id_ancora;id_seguinte;tipo_comparacao;similaridade;distancia_mensagens_usuario;mensagens_intercaladas_chat;horario_ancora;horario_seguinte;frase_ancora;frase_seguinte;cobertura_chat
+kick;velabranca;yoda;130054920;7d85b9de1fc73d3a4f77;09cc9241541508f72f7c;igual;1.0;2;6;21:52:46;21:56:02;Y;Y;partial_or_unverified

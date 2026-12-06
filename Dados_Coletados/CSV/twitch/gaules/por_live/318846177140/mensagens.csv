@@ -1,0 +1,21 @@
+﻿plataforma;usuario;canal;id_live;id_mensagem;ordem_cronologica;horario_exibido;janela_5min;conteudo;tipo_mensagem;repetiu_na_mesma_live;ocorrencias_usuario_na_live;texto_repetido_no_chat_da_live;usuarios_com_mesmo_texto_na_live;repetiu_em_outras_lives;ocorrencias_usuario_total;id_frase;inicio_live_utc;data_completa_mensagem_utc;timestamp_status;cobertura_chat;badges;emotes;ordem_fonte;periodo_7d;periodo_30d;periodo_90d
+twitch;annefaely;gaules;318846177140;eee005b995efdff96950;1;17:30:08;17:30;"Novo Uniforme Oficial G3X --> https://storebrasil.kingsleague.pro/p/camisa-g3x-kings-league-adidas-masculina-FBA-833C-030
+";texto;NAO;1;NAO;1;;;71d0a055a1cc12dc554d;2026-08-22T22:15:23+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;9;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318846177140;524fa495c6b2c465ce6a;2;17:30:09;17:30;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;;;f839425730e6c5585e8b;2026-08-22T22:15:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;iuribitencourt;gaules;318846177140;2ee0d45cfe98ab8cde70;3;17:32:31;17:30;"mprto
+";texto;NAO;1;NAO;1;;;0ca4a614f2a4a851e4f4;2026-08-22T22:15:23+00:00;;display_only;partial_or_unverified;;;7;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318846177140;7022a30469fa70f10e79;4;17:32:53;17:30;"Participe dos Sorteios do Freezetime! https://hellcase.com/giveaways/user/blastfreezetime
+";texto;NAO;1;NAO;1;;;9d8c856c3c1c430a111b;2026-08-22T22:15:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318846177140;ae90f0963b3154039027;5;17:32:54;17:30;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;;;557401aef1b42bdfa8f0;2026-08-22T22:15:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Dall4sFPS;gaules;318846177140;4acd5f119f2f85166023;6;17:54:02;17:50;"!points
+";comando;NAO;1;NAO;1;;;e35a967094e06b36ce0f;2026-08-22T22:15:23+00:00;;display_only;partial_or_unverified;;;4;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;annefaely;gaules;318846177140;fae99bcf34337e7079a1;7;18:00:22;18:00;"Conheça os novos planos do Sócio Fundador do G3X e ajude a construir nosso CT: https://bit.ly/3P3YMpC
+";texto;NAO;1;NAO;1;;;4d43b2d180b362091c85;2026-08-22T22:15:23+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;3;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318846177140;c18cf3b8100ef93bfc7a;8;18:00:23;18:00;"COMUNIDADE OFICIAL AGON BY AOC! Entre no Discord: https://discord.gg/agon
+";texto;NAO;1;NAO;1;;;37edcc9ee01d79af0c85;2026-08-22T22:15:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Petherrr_14;gaules;318846177140;75e831546896c3a09825;9;18:11:53;18:10;"gg
+";texto;NAO;1;NAO;1;;;9b0c605643a5fad64ed0;2026-08-22T22:15:23+00:00;;display_only;partial_or_unverified;;;1;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318846177140;0be0e054fbd472008beb;10;18:11:53;18:10;"https://www.g3x.gg -> Se torne Sócio Fundador do G3X, participe da criação do Centro de Treinamento do nosso time e garanta seu kit exclusivo! [emote:gaulesG3XFC]
+";texto;NAO;1;NAO;1;;;fbf91fb0531825a2153b;2026-08-22T22:15:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;gaulesG3XFC;0;INDEFINIDO;INDEFINIDO;INDEFINIDO

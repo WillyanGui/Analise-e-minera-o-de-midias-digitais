@@ -1,0 +1,6 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;sarahvick;vovo_smith;121023797;2026-08-07T00:33:00+00:00;2026-08-07T00:55:00+00:00;1;20:33:59;20:33:59;1;1;1;NAO;complete_reported_total
+kick;XankuGaming;vovo_smith;121023797;2026-08-07T00:33:00+00:00;2026-08-07T00:55:00+00:00;2;20:34:07;20:34:13;2;3;1;NAO;complete_reported_total
+kick;BRUNAO1;vovo_smith;121023797;2026-08-07T00:33:00+00:00;2026-08-07T00:55:00+00:00;2;20:38:47;20:38:48;4;5;1;NAO;complete_reported_total
+kick;Banzouru;vovo_smith;121023797;2026-08-07T00:33:00+00:00;2026-08-07T00:55:00+00:00;1;20:49:56;20:49:56;6;6;1;NAO;complete_reported_total
+kick;Alekkjkk;vovo_smith;121023797;2026-08-07T00:33:00+00:00;2026-08-07T00:55:00+00:00;2;20:51:20;20:51:20;7;8;1;SIM;complete_reported_total

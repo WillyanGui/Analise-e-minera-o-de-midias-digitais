@@ -1,0 +1,16 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;BotRix;skygamessg;127823316;2026-09-18T00:04:00+00:00;2026-09-18T03:14:00+00:00;7;20:16:24;23:11:22;1;71;5;SIM;complete_reported_total
+kick;KickBot;skygamessg;127823316;2026-09-18T00:04:00+00:00;2026-09-18T03:14:00+00:00;6;20:20:14;22:57:40;2;62;6;SIM;complete_reported_total
+kick;yosakyxBR;skygamessg;127823316;2026-09-18T00:04:00+00:00;2026-09-18T03:14:00+00:00;20;20:21:28;22:26:33;3;53;4;SIM;complete_reported_total
+kick;'@MissXss;skygamessg;127823316;2026-09-18T00:04:00+00:00;2026-09-18T03:14:00+00:00;2;20:32:47;20:53:03;11;26;2;NAO;complete_reported_total
+kick;LouiseVillany;skygamessg;127823316;2026-09-18T00:04:00+00:00;2026-09-18T03:14:00+00:00;6;20:33:13;23:01:05;12;64;3;SIM;complete_reported_total
+kick;kyanvillany;skygamessg;127823316;2026-09-18T00:04:00+00:00;2026-09-18T03:14:00+00:00;2;20:40:10;20:40:17;13;14;1;NAO;complete_reported_total
+kick;skygamessg;skygamessg;127823316;2026-09-18T00:04:00+00:00;2026-09-18T03:14:00+00:00;1;20:53:02;20:53:02;24;24;1;NAO;complete_reported_total
+kick;'@Midfielder;skygamessg;127823316;2026-09-18T00:04:00+00:00;2026-09-18T03:14:00+00:00;1;20:53:03;20:53:03;27;27;1;NAO;complete_reported_total
+kick;'@Kicklet;skygamessg;127823316;2026-09-18T00:04:00+00:00;2026-09-18T03:14:00+00:00;3;20:53:03;22:42:52;28;55;3;NAO;complete_reported_total
+kick;Jonnyquestsupreme;skygamessg;127823316;2026-09-18T00:04:00+00:00;2026-09-18T03:14:00+00:00;14;21:06:25;22:46:29;32;58;6;SIM;complete_reported_total
+kick;BarrelFern;skygamessg;127823316;2026-09-18T00:04:00+00:00;2026-09-18T03:14:00+00:00;1;21:40:31;21:40:31;46;46;1;NAO;complete_reported_total
+kick;EchoSpike;skygamessg;127823316;2026-09-18T00:04:00+00:00;2026-09-18T03:14:00+00:00;1;22:01:59;22:01:59;49;49;1;NAO;complete_reported_total
+kick;Ainando1;skygamessg;127823316;2026-09-18T00:04:00+00:00;2026-09-18T03:14:00+00:00;2;22:42:56;23:12:36;56;72;2;SIM;complete_reported_total
+kick;BigodaTv;skygamessg;127823316;2026-09-18T00:04:00+00:00;2026-09-18T03:14:00+00:00;5;23:07:50;23:08:11;65;69;1;NAO;complete_reported_total
+kick;ChriisTB;skygamessg;127823316;2026-09-18T00:04:00+00:00;2026-09-18T03:14:00+00:00;1;23:11:22;23:11:22;70;70;1;NAO;complete_reported_total

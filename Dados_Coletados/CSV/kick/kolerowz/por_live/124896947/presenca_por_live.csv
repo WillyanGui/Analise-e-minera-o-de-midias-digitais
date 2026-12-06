@@ -1,0 +1,4 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;blaze_northnova;kolerowz;124896947;2026-08-30T23:43:00+00:00;2026-08-31T03:45:00+00:00;1;20:58:30;20:58:30;1;1;1;NAO;complete_reported_total
+kick;fluxstormfox14365;kolerowz;124896947;2026-08-30T23:43:00+00:00;2026-08-31T03:45:00+00:00;1;20:58:33;20:58:33;2;2;1;NAO;complete_reported_total
+kick;ShadowHvcubl50026;kolerowz;124896947;2026-08-30T23:43:00+00:00;2026-08-31T03:45:00+00:00;1;20:58:36;20:58:36;3;3;1;NAO;complete_reported_total

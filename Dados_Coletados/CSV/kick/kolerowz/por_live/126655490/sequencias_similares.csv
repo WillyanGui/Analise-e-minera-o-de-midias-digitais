@@ -1,0 +1,46 @@
+﻿plataforma;usuario;canal;id_live;id_ancora;id_seguinte;tipo_comparacao;similaridade;distancia_mensagens_usuario;mensagens_intercaladas_chat;horario_ancora;horario_seguinte;frase_ancora;frase_seguinte;cobertura_chat
+kick;bhaqaeawnh;kolerowz;126655490;eb7e4b116892dab82177;28da4ee42e6936087575;igual;1.0;1;0;04:29:39;04:29:39;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;eb7e4b116892dab82177;58cacebba9e20a42d891;igual;1.0;2;1;04:29:39;04:29:40;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;eb7e4b116892dab82177;5b3a8f290eafa6fc3a8a;igual;1.0;3;2;04:29:39;04:29:40;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;eb7e4b116892dab82177;d6bf97014ea161b52f47;igual;1.0;4;3;04:29:39;04:29:40;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;28da4ee42e6936087575;58cacebba9e20a42d891;igual;1.0;1;0;04:29:39;04:29:40;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;28da4ee42e6936087575;5b3a8f290eafa6fc3a8a;igual;1.0;2;1;04:29:39;04:29:40;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;28da4ee42e6936087575;d6bf97014ea161b52f47;igual;1.0;3;2;04:29:39;04:29:40;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;58cacebba9e20a42d891;5b3a8f290eafa6fc3a8a;igual;1.0;1;0;04:29:40;04:29:40;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;58cacebba9e20a42d891;d6bf97014ea161b52f47;igual;1.0;2;1;04:29:40;04:29:40;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;5b3a8f290eafa6fc3a8a;d6bf97014ea161b52f47;igual;1.0;1;0;04:29:40;04:29:40;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;89bcc0fc43f29584ff3b;855837436dbc031bc17a;igual;1.0;1;0;04:30:14;04:30:16;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;89bcc0fc43f29584ff3b;c12aaf9a46d9dfc14343;igual;1.0;2;1;04:30:14;04:30:16;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;89bcc0fc43f29584ff3b;5df2f1f349b0964c420f;igual;1.0;3;2;04:30:14;04:30:17;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;89bcc0fc43f29584ff3b;6b8b21cdc5edf213329f;igual;1.0;4;3;04:30:14;04:30:17;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;89bcc0fc43f29584ff3b;2bc3ebe9702b78d666c3;igual;1.0;5;4;04:30:14;04:30:29;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;855837436dbc031bc17a;c12aaf9a46d9dfc14343;igual;1.0;1;0;04:30:16;04:30:16;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;855837436dbc031bc17a;5df2f1f349b0964c420f;igual;1.0;2;1;04:30:16;04:30:17;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;855837436dbc031bc17a;6b8b21cdc5edf213329f;igual;1.0;3;2;04:30:16;04:30:17;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;855837436dbc031bc17a;2bc3ebe9702b78d666c3;igual;1.0;4;3;04:30:16;04:30:29;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;855837436dbc031bc17a;a701eaf01bd79cc407fc;igual;1.0;5;4;04:30:16;04:30:29;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;c12aaf9a46d9dfc14343;5df2f1f349b0964c420f;igual;1.0;1;0;04:30:16;04:30:17;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;c12aaf9a46d9dfc14343;6b8b21cdc5edf213329f;igual;1.0;2;1;04:30:16;04:30:17;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;c12aaf9a46d9dfc14343;2bc3ebe9702b78d666c3;igual;1.0;3;2;04:30:16;04:30:29;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;c12aaf9a46d9dfc14343;a701eaf01bd79cc407fc;igual;1.0;4;3;04:30:16;04:30:29;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;c12aaf9a46d9dfc14343;9160168f68ed62b26557;igual;1.0;5;4;04:30:16;04:30:30;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;5df2f1f349b0964c420f;6b8b21cdc5edf213329f;igual;1.0;1;0;04:30:17;04:30:17;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;5df2f1f349b0964c420f;2bc3ebe9702b78d666c3;igual;1.0;2;1;04:30:17;04:30:29;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;5df2f1f349b0964c420f;a701eaf01bd79cc407fc;igual;1.0;3;2;04:30:17;04:30:29;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;5df2f1f349b0964c420f;9160168f68ed62b26557;igual;1.0;4;3;04:30:17;04:30:30;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;5df2f1f349b0964c420f;223c0ec91faf8d6151d0;igual;1.0;5;4;04:30:17;04:30:30;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;6b8b21cdc5edf213329f;2bc3ebe9702b78d666c3;igual;1.0;1;0;04:30:17;04:30:29;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;6b8b21cdc5edf213329f;a701eaf01bd79cc407fc;igual;1.0;2;1;04:30:17;04:30:29;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;6b8b21cdc5edf213329f;9160168f68ed62b26557;igual;1.0;3;2;04:30:17;04:30:30;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;6b8b21cdc5edf213329f;223c0ec91faf8d6151d0;igual;1.0;4;3;04:30:17;04:30:30;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;6b8b21cdc5edf213329f;a06fc7aae23545650e77;igual;1.0;5;4;04:30:17;04:30:31;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;2bc3ebe9702b78d666c3;a701eaf01bd79cc407fc;igual;1.0;1;0;04:30:29;04:30:29;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;2bc3ebe9702b78d666c3;9160168f68ed62b26557;igual;1.0;2;1;04:30:29;04:30:30;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;2bc3ebe9702b78d666c3;223c0ec91faf8d6151d0;igual;1.0;3;2;04:30:29;04:30:30;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;2bc3ebe9702b78d666c3;a06fc7aae23545650e77;igual;1.0;4;3;04:30:29;04:30:31;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;a701eaf01bd79cc407fc;9160168f68ed62b26557;igual;1.0;1;0;04:30:29;04:30:30;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;a701eaf01bd79cc407fc;223c0ec91faf8d6151d0;igual;1.0;2;1;04:30:29;04:30:30;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;a701eaf01bd79cc407fc;a06fc7aae23545650e77;igual;1.0;3;2;04:30:29;04:30:31;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;9160168f68ed62b26557;223c0ec91faf8d6151d0;igual;1.0;1;0;04:30:30;04:30:30;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;9160168f68ed62b26557;a06fc7aae23545650e77;igual;1.0;2;1;04:30:30;04:30:31;تلحس طيزي;تلحس طيزي;complete_reported_total
+kick;bhaqaeawnh;kolerowz;126655490;223c0ec91faf8d6151d0;a06fc7aae23545650e77;igual;1.0;1;0;04:30:30;04:30:31;تلحس طيزي;تلحس طيزي;complete_reported_total

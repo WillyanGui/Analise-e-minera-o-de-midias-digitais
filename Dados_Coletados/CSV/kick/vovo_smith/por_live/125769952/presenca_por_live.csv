@@ -1,0 +1,5 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;brunoogracia;vovo_smith;125769952;2026-09-05T12:56:00+00:00;2026-09-05T13:06:00+00:00;2;08:56:59;08:57:35;1;2;1;NAO;complete_reported_total
+kick;Bhzin031;vovo_smith;125769952;2026-09-05T12:56:00+00:00;2026-09-05T13:06:00+00:00;2;08:57:54;08:57:55;3;4;1;NAO;complete_reported_total
+kick;MrQuantumGames;vovo_smith;125769952;2026-09-05T12:56:00+00:00;2026-09-05T13:06:00+00:00;2;09:04:38;09:04:40;5;7;1;NAO;complete_reported_total
+kick;BotRix;vovo_smith;125769952;2026-09-05T12:56:00+00:00;2026-09-05T13:06:00+00:00;1;09:04:38;09:04:38;6;6;1;NAO;complete_reported_total

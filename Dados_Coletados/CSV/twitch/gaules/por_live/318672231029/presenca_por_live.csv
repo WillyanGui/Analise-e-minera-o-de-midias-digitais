@@ -1,0 +1,4 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+twitch;Rowzigrus;gaules;318672231029;2026-08-10T18:08:22+00:00;2026-08-11T04:16:52+00:00;6;00:16:18;00:17:36;1;10;1;NAO;partial_or_unverified
+twitch;euSophii_;gaules;318672231029;2026-08-10T18:08:22+00:00;2026-08-11T04:16:52+00:00;3;00:16:40;00:17:34;2;8;1;NAO;partial_or_unverified
+twitch;Gaules;gaules;318672231029;2026-08-10T18:08:22+00:00;2026-08-11T04:16:52+00:00;1;00:17:29;00:17:29;7;7;1;NAO;partial_or_unverified

@@ -1,0 +1,10 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;Jonnyquestsupreme;skygamessg;131155700;2026-10-08T00:54:30+00:00;2026-10-08T02:31:30+00:00;10;20:55:51;21:41:14;1;54;5;NAO;complete_reported_total
+kick;AlexisVT;skygamessg;131155700;2026-10-08T00:54:30+00:00;2026-10-08T02:31:30+00:00;1;20:55:57;20:55:57;2;2;1;NAO;complete_reported_total
+kick;BianoMedeiros;skygamessg;131155700;2026-10-08T00:54:30+00:00;2026-10-08T02:31:30+00:00;1;21:08:51;21:08:51;6;6;1;NAO;complete_reported_total
+kick;Dollface_Amordepessoa;skygamessg;131155700;2026-10-08T00:54:30+00:00;2026-10-08T02:31:30+00:00;37;21:16:36;22:09:51;7;66;4;SIM;complete_reported_total
+kick;BotRix;skygamessg;131155700;2026-10-08T00:54:30+00:00;2026-10-08T02:31:30+00:00;3;21:20:20;22:10:21;19;67;3;SIM;complete_reported_total
+kick;call_tortatv;skygamessg;131155700;2026-10-08T00:54:30+00:00;2026-10-08T02:31:30+00:00;11;21:22:02;22:17:04;30;68;4;NAO;complete_reported_total
+kick;jessypaula;skygamessg;131155700;2026-10-08T00:54:30+00:00;2026-10-08T02:31:30+00:00;2;21:25:11;21:25:12;39;40;1;NAO;complete_reported_total
+kick;skygamessg;skygamessg;131155700;2026-10-08T00:54:30+00:00;2026-10-08T02:31:30+00:00;1;21:27:57;21:27:57;47;47;1;NAO;complete_reported_total
+kick;BarrelFern;skygamessg;131155700;2026-10-08T00:54:30+00:00;2026-10-08T02:31:30+00:00;2;22:02:45;22:02:46;61;62;1;SIM;complete_reported_total

@@ -1,0 +1,21 @@
+﻿plataforma;usuario;canal;id_live;id_mensagem;ordem_cronologica;horario_exibido;janela_5min;conteudo;tipo_mensagem;repetiu_na_mesma_live;ocorrencias_usuario_na_live;texto_repetido_no_chat_da_live;usuarios_com_mesmo_texto_na_live;repetiu_em_outras_lives;ocorrencias_usuario_total;id_frase;inicio_live_utc;data_completa_mensagem_utc;timestamp_status;cobertura_chat;badges;emotes;ordem_fonte;periodo_7d;periodo_30d;periodo_90d
+twitch;Gaules;gaules;318707165174;b92c5c666012aab499e2;1;12:27:08;12:25;"Confira os periféricos da Corsair https://corsairbr.short.gy/GaulesK70pro
+";texto;NAO;1;NAO;1;;;ff380a82858e1c3fc7e1;2026-08-22T11:00:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;9;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Therm1te_;gaules;318707165174;c778a0d8f63cf51e52e6;2;12:31:35;12:30;"Novo Uniforme Oficial G3X --> https://storebrasil.kingsleague.pro/p/camisa-g3x-kings-league-adidas-masculina-FBA-833C-030
+";texto;NAO;1;NAO;1;;;54070e7e7c7ac5abe507;2026-08-22T11:00:51+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;8;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318707165174;d0c10c2b39361f7608b1;3;12:31:35;12:30;"https://www.g3x.gg -> Se torne Sócio Fundador do G3X, participe da criação do Centro de Treinamento do nosso time e garanta seu kit exclusivo! [emote:gaulesG3XFC]
+";texto;NAO;1;NAO;1;;;fbf91fb0531825a2153b;2026-08-22T11:00:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;gaulesG3XFC;7;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;kiritoffof;gaules;318707165174;9a71c574ba5bc640f0b9;4;12:32:21;12:30;"[emote:gaulesMara]
+";emotes;NAO;1;NAO;1;;;57aaa98e042df7ce813b;2026-08-22T11:00:51+00:00;;display_only;partial_or_unverified;;gaulesMara;6;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318707165174;0f3a1cac371b6271a5e6;5;12:32:38;12:30;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;;;f839425730e6c5585e8b;2026-08-22T11:00:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Therm1te_;gaules;318707165174;363cb6ccfdaddb911616;6;12:34:02;12:30;"E a Furia ein rapaziada
+";texto;NAO;1;NAO;1;;;6684fd9f3b0ee080728d;2026-08-22T11:00:51+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;4;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;The2k2;gaules;318707165174;5ef05741b610cb24d905;7;12:38:07;12:35;"Fut come back pog
+";texto;NAO;1;NAO;1;;;986512f50c771e6a11bf;2026-08-22T11:00:51+00:00;;display_only;partial_or_unverified;;;3;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318707165174;eb4d83b75560d6e08e88;8;12:38:08;12:35;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;NAO;1;NAO;1;;;c2c284de4ffdf7bd8e70;2026-08-22T11:00:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Therm1te_;gaules;318707165174;f5b9ec3be16054270688;9;12:38:28;12:35;"Fut e muito forte
+";texto;NAO;1;NAO;1;;;836f6edfac0f7f66651a;2026-08-22T11:00:51+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;1;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318707165174;04e35c444e322d598fc2;10;12:38:28;12:35;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;NAO;1;NAO;1;;;9dbeef4c89a1dfad0478;2026-08-22T11:00:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;INDEFINIDO;INDEFINIDO;INDEFINIDO

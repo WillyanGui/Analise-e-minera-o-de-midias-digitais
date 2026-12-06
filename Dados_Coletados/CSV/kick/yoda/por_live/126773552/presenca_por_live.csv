@@ -1,0 +1,10 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;SirGooD1;yoda;126773552;2026-09-11T15:51:30+00:00;2026-09-11T21:50:00+00:00;1;17:49:53;17:49:53;1;1;1;NAO;partial_or_unverified
+kick;Runscaregames;yoda;126773552;2026-09-11T15:51:30+00:00;2026-09-11T21:50:00+00:00;2;17:49:54;17:49:55;2;4;1;NAO;partial_or_unverified
+kick;vini2301win;yoda;126773552;2026-09-11T15:51:30+00:00;2026-09-11T21:50:00+00:00;1;17:49:54;17:49:54;3;3;1;NAO;partial_or_unverified
+kick;imnotluan;yoda;126773552;2026-09-11T15:51:30+00:00;2026-09-11T21:50:00+00:00;1;17:49:55;17:49:55;5;5;1;NAO;partial_or_unverified
+kick;lKinectl;yoda;126773552;2026-09-11T15:51:30+00:00;2026-09-11T21:50:00+00:00;1;17:49:55;17:49:55;6;6;1;NAO;partial_or_unverified
+kick;LuizMC;yoda;126773552;2026-09-11T15:51:30+00:00;2026-09-11T21:50:00+00:00;1;17:49:56;17:49:56;7;7;1;NAO;partial_or_unverified
+kick;deprechaun;yoda;126773552;2026-09-11T15:51:30+00:00;2026-09-11T21:50:00+00:00;1;17:49:58;17:49:58;8;8;1;NAO;partial_or_unverified
+kick;jock147;yoda;126773552;2026-09-11T15:51:30+00:00;2026-09-11T21:50:00+00:00;1;17:49:58;17:49:58;9;9;1;NAO;partial_or_unverified
+kick;PunnKz;yoda;126773552;2026-09-11T15:51:30+00:00;2026-09-11T21:50:00+00:00;1;17:50:00;17:50:00;10;10;1;NAO;partial_or_unverified

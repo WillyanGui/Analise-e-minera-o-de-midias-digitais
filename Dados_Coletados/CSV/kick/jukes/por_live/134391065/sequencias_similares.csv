@@ -1,0 +1,4 @@
+﻿plataforma;usuario;canal;id_live;id_ancora;id_seguinte;tipo_comparacao;similaridade;distancia_mensagens_usuario;mensagens_intercaladas_chat;horario_ancora;horario_seguinte;frase_ancora;frase_seguinte;cobertura_chat
+kick;033KAYKY;jukes;134391065;1fda385d390cb339335e;9bc31203a95654afb55d;igual;1.0;1;0;19:05:28;19:05:30;[emote:5747904:collectiblesPain];[emote:5747904:collectiblesPain];partial_or_unverified
+kick;033KAYKY;jukes;134391065;1fda385d390cb339335e;88245968b55836697167;igual;1.0;2;1;19:05:28;19:05:30;[emote:5747904:collectiblesPain];[emote:5747904:collectiblesPain];partial_or_unverified
+kick;033KAYKY;jukes;134391065;9bc31203a95654afb55d;88245968b55836697167;igual;1.0;1;0;19:05:30;19:05:30;[emote:5747904:collectiblesPain];[emote:5747904:collectiblesPain];partial_or_unverified

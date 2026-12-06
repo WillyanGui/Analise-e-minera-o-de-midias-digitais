@@ -1,0 +1,5 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;InigoJ2;yoda;129728680;2026-09-29T16:01:30+00:00;2026-09-30T00:04:30+00:00;5;20:01:25;20:03:25;1;7;1;NAO;partial_or_unverified
+kick;Psibocotom;yoda;129728680;2026-09-29T16:01:30+00:00;2026-09-30T00:04:30+00:00;3;20:02:35;20:04:06;3;10;1;NAO;partial_or_unverified
+kick;Krespolino;yoda;129728680;2026-09-29T16:01:30+00:00;2026-09-30T00:04:30+00:00;1;20:03:02;20:03:02;4;4;1;NAO;partial_or_unverified
+kick;weaktonmo1;yoda;129728680;2026-09-29T16:01:30+00:00;2026-09-30T00:04:30+00:00;1;20:04:04;20:04:04;9;9;1;NAO;partial_or_unverified

@@ -1,0 +1,883 @@
+﻿plataforma;usuario;canal;id_live;id_mensagem;ordem_cronologica;horario_exibido;janela_5min;conteudo;tipo_mensagem;repetiu_na_mesma_live;ocorrencias_usuario_na_live;texto_repetido_no_chat_da_live;usuarios_com_mesmo_texto_na_live;repetiu_em_outras_lives;ocorrencias_usuario_total;id_frase;inicio_live_utc;data_completa_mensagem_utc;timestamp_status;cobertura_chat;badges;emotes;ordem_fonte;periodo_7d;periodo_30d;periodo_90d
+kick;itsluishenrique;vovo_smith;128707318;20625046d1a196f45f21;1;07:45:33;07:45;Tropa do vei broxa;texto;NAO;1;SIM;4;;;de96ad46a6bff6635c09;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;667;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;LipeMegaGames2;vovo_smith;128707318;c6ddcee4772d8ed4222e;2;07:45:38;07:45;chegando para fortalecer;texto;NAO;1;SIM;4;;;c4ba2473153e3cfd3d60;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;666;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;SonicVei;vovo_smith;128707318;7cfedc5908adf12b0c18;3;07:46:09;07:45;[emote:5748003:collectiblesGoldenLULW];emotes;NAO;1;NAO;1;;;c0fbca14469942c18c80;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;665;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;CaduGaming02;vovo_smith;128707318;db24634e23168a586579;4;07:48:50;07:45;bora q bora vei;texto;NAO;1;SIM;4;;;a07053482f8b3a19b154;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;664;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;CaduGaming02;vovo_smith;128707318;02104b79553c4f7b1732;5;07:48:59;07:45;[emote:37217:Bwop];emotes;NAO;1;SIM;2;;;0181da3ef172bfdb1104;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;663;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;marcoveio;vovo_smith;128707318;9afa289b0c8196a06938;6;07:52:12;07:50;fala a boa pra nos hj;texto;NAO;1;SIM;4;;;1c6b206c050cf5ed651c;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;662;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;marcoveio;vovo_smith;128707318;0da1a659903103d68822;7;07:52:20;07:50;[emote:39251:beeBobble];emotes;NAO;1;SIM;2;;;2421d4a3b70ffdb4ec81;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;661;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;SouzaCaf;vovo_smith;128707318;84d846f30da7c7b906a8;8;07:55:34;07:55;cole a boa hj;texto;NAO;1;SIM;4;;;8fb1dab07bb34ea4c78a;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;660;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;RODRIGOGREGO;vovo_smith;128707318;f48807d63260166dff51;9;07:58:32;07:55;bom dia;texto;NAO;1;SIM;3;;;f8bfc5f58f5ff82645da;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;659;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;RODRIGOGREGO;vovo_smith;128707318;0ef49580ce5c25b990fb;10;07:58:36;07:55;boa live;texto;NAO;1;NAO;1;;;0e47db19f535add53749;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;658;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;RODRIGOGREGO;vovo_smith;128707318;ed7f5da9cab203992b4a;11;07:58:39;07:55;pra cima;texto;NAO;1;NAO;1;;;18fdba25eb633820dc56;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;657;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Kuroketch;vovo_smith;128707318;dac3dc5eff5ec0b92c0f;12;07:58:50;07:55;cheguei em, fala a boa pra nos vovo;texto;NAO;1;SIM;4;;;9af14fbb6d2819d79c38;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;656;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;be572ed995f6cdacdbeb;13;07:59:51;07:55;'@LgGames  Chegou Kikando;texto;NAO;1;NAO;1;;;dfc3e4e8df5d0f2952c3;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;655;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;30efcd2803746e49e068;14;08:00:12;08:00;'@yenso7  Chegou Kikando;texto;NAO;1;NAO;1;;;e982ed954fd435cb97f9;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;654;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;yenso7;vovo_smith;128707318;c6096bb7757ec7f636c1;15;08:00:24;08:00;bom dia boa live;texto;NAO;1;NAO;1;;;709045eecde85568c7c6;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;653;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;8848e772bb1520237d32;16;08:00:48;08:00;"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";texto;SIM;13;SIM;1;;;bbe92d0a7ac2745ce1f9;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;652;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;47fa7818301c39aee6b5;17;08:00:52;08:00;Seja bem vindo(a) @xDexterz;texto;NAO;1;NAO;1;;;4d0d589e561225d168fd;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;651;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;xDexterz;vovo_smith;128707318;a2991f95de2968c11eb0;18;08:00:55;08:00;bom dia vovo;texto;NAO;1;NAO;1;;;a730f73d70232bf6415c;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;650;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;xDexterz;vovo_smith;128707318;73ed90d1b4f4931f771d;19;08:00:58;08:00;tudo bem?;texto;NAO;1;SIM;2;;;76d0e6ce563568522578;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;649;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;xDexterz;vovo_smith;128707318;21695851786b984d58b3;20;08:01:06;08:00;bom de mais;texto;NAO;1;NAO;1;;;1fdfbe8b10a8638651a5;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;648;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;xDexterz;vovo_smith;128707318;cf3e9301f841e0564d5e;21;08:01:15;08:00;tmj dando aquela força é nois;texto;NAO;1;NAO;1;;;6cb9f81790721198ed4d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;647;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;huldasanders;vovo_smith;128707318;7adf85ba8ac720f9e197;22;08:02:01;08:00;ta suave hj meu velho;texto;NAO;1;SIM;4;;;0586f02cd4c42e6fd937;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;646;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;ZER0K1LL;vovo_smith;128707318;4193705d74bbc08a8922;23;08:03:48;08:00;bomm diaaa vamos q vamos;texto;NAO;1;NAO;1;;;035166268721e8e331d1;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;645;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MarcosShelbyFPS;vovo_smith;128707318;b1e01685311e61d8b844;24;08:04:23;08:00;bom diaaa meu manoooo;texto;NAO;1;NAO;1;;;111246ffe9791901113b;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;644;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MarcosShelbyFPS;vovo_smith;128707318;1e273197f4bd4c43ea7f;25;08:04:29;08:00;otima live tmj;texto;NAO;1;NAO;1;;;3a5c49de33d4090f03f2;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;643;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MarcosShelbyFPS;vovo_smith;128707318;b397ada447d292dc94dc;26;08:04:31;08:00;[emote:5747871:collectiblesPondering];emotes;NAO;1;SIM;2;;;2667e7a1fb9a3df1f14e;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;642;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Norttz;vovo_smith;128707318;f1739168c2ca5125df5f;27;08:05:12;08:05;bora movimentar esse chat galera;texto;SIM;2;SIM;3;;;3cd0085a398533bb3ac2;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;641;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;mineirodoacoes;vovo_smith;128707318;758a630feae7b2dc908f;28;08:08:25;08:05;Vamos ajudar o vovo tropa, manda aquele sub;texto;NAO;1;SIM;4;;;57d7db0d25af3797806b;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;640;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;dbde4e414e2a8a3133c8;29;08:11:13;08:10;'@Dr4gonTgo  obrigado por manda sua tropa com 94 espectadores!;texto;NAO;1;NAO;1;;;196ec35cc7072d503e90;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;639;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Dr4gonTgo;vovo_smith;128707318;370b56973d5d1af33206;30;08:11:31;08:10;booooora vovoooo;texto;NAO;1;NAO;1;;;c74501d11a8038339726;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;638;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;bd650e32aac197bdac40;31;08:11:43;08:10;'@Dr4gonTgo  Chegou Kikando;texto;NAO;1;NAO;1;;;a30834592065be29474e;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;637;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;LipeMegaGames2;vovo_smith;128707318;88efcd76305fec5ed458;32;08:11:45;08:10;fala meu faixa;texto;NAO;1;SIM;4;;;49ca005e29ed9fdf16ca;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;636;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Dr4gonTgo;vovo_smith;128707318;ec80d46e1a33e29cfe20;33;08:12:19;08:10;o prazer é todo meu 💚;texto;NAO;1;NAO;1;;;c6043d0ae3d75f17d1aa;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;635;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Dr4gonTgo;vovo_smith;128707318;82614313daa35904aa3c;34;08:12:25;08:10;boa livezinha pra tuuu;texto;NAO;1;NAO;1;;;d6fc86ace326be0d69cc;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;634;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Dr4gonTgo;vovo_smith;128707318;8842526103022cd71db3;35;08:12:28;08:10;[emote:5645070:dr4gontgoelliepigheart1];emotes;NAO;1;NAO;1;;;4ae16820165b0aed4bfc;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;633;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Dr4gonTgo;vovo_smith;128707318;aef7db390afa04d51d3e;36;08:12:41;08:10;ce é incrivel demais;texto;NAO;1;NAO;1;;;527a0fd5c25c648bb135;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;632;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Dr4gonTgo;vovo_smith;128707318;5ab0f3648e63d9b15349;37;08:12:46;08:10;se cuidaaa;texto;NAO;1;NAO;1;;;e15c1354a118145519f1;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;631;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Dr4gonTgo;vovo_smith;128707318;050481a0666ff5241df4;38;08:12:47;08:10;[emote:5756616:DanceDance];emotes;NAO;1;NAO;1;;;85710919ba98dedaf2b6;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;630;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;39ca5cca50738a15692c;39;08:14:43;08:10;'@feragamer14  Chegou Kikando;texto;SIM;4;SIM;1;;;fc71c0fc2bec0283366d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;629;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;feragamer14;vovo_smith;128707318;bea1a587bb760a659a26;40;08:14:59;08:10;fala coisa linda;texto;NAO;1;NAO;1;;;ebfba7f21e0f2bed9994;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;628;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;itsluishenrique;vovo_smith;128707318;6f8e2d1e9e9d93ae1860;41;08:15:00;08:15;eai vovo;texto;NAO;1;SIM;4;;;4303248cace6c5a17b42;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;627;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;itsluishenrique;vovo_smith;128707318;49947acbd577e2a226ac;42;08:15:08;08:15;[emote:5470844:kickclassic];emotes;NAO;1;NAO;1;;;84fe88488882ffcb1448;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;626;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;26e4515a3f04a2915e71;43;08:15:18;08:15;"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";texto;SIM;8;SIM;1;;;3e5614b4e708f7446a60;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;625;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;7b4d3ff36699fcb34ac2;44;08:17:01;08:15;'@feragamer14  Chegou Kikando;texto;SIM;4;SIM;1;;;fc71c0fc2bec0283366d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;624;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;CaduGaming02;vovo_smith;128707318;7a4b5d752a0cd2cca63d;45;08:18:17;08:15;fala velho;texto;NAO;1;SIM;4;;;efb04faf77c9879ac4fe;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;623;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;AffsCaio;vovo_smith;128707318;fffbf048ce3dd4a7710d;46;08:20:08;08:20;bora vovo;texto;NAO;1;NAO;1;;;5197fe05ba29b7a22ff0;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;622;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;AffsCaio;vovo_smith;128707318;e1668e6e60444eeb26f0;47;08:20:17;08:20;tamo junto;texto;NAO;1;SIM;2;;;5e51adc827940757dca0;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;621;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;AffsCaio;vovo_smith;128707318;9ee8b770298657c96c9c;48;08:20:22;08:20;falo de mais;texto;NAO;1;NAO;1;;;5f5f6318468da8616cc9;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;620;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;AffsCaio;vovo_smith;128707318;db4c54e6a0bc429948dd;49;08:20:29;08:20;[emote:5800579:affscaioS2];emotes;NAO;1;NAO;1;;;db84547b71cd4cf71ace;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;619;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Kuroketch;vovo_smith;128707318;6bf237846b3eb241d46e;50;08:21:31;08:20;!sorteio;comando;NAO;1;SIM;4;;;6dc002313907620d6d4e;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;618;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;b8fdb13b9521655ec637;51;08:21:31;08:20;"✅ COMO PARTICIPAR
+
+Para participar do sorteio, é necessário cumprir todos os requisitos:
+
+🎮 Seguir o canal na Kick.
+📸 Seguir o Instagram oficial.
+🔴 Participar e interagir nas lives.
+🔑 Participar das chamadas de palavras-chave durante as lives.
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";texto;SIM;4;SIM;1;;;de58081e2776f22c26ae;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;617;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;6d617735e5be3431b5f1;52;08:23:44;08:20;Seja bem vindo(a) @mshbyshbdalmalk7;texto;NAO;1;NAO;1;;;3384d49b72e53274c5c3;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;616;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;ForasteirosBR;vovo_smith;128707318;8fd9b1b9d33ad65a621d;53;08:24:54;08:20;Tropa do vovo;texto;NAO;1;SIM;4;;;e9e2757db2ab6898e4ae;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;615;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;ForasteirosBR;vovo_smith;128707318;39e3735e81c3cc8bcf2a;54;08:25:02;08:25;[emote:5756680:WeSmart];emotes;NAO;1;NAO;1;;;f839f0c73a27f4973dd7;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;614;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;SouzaCaf;vovo_smith;128707318;31cd4f8d796b8233ca72;55;08:28:12;08:25;fala cmg vei safado kkkkkkkkkk;texto;NAO;1;SIM;4;;;dbc089baa3a27962ee97;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;613;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;mineirodoacoes;vovo_smith;128707318;9fc7c2135a24f3c2f1e7;56;08:31:11;08:30;bora meu povo compartihar a live do vovo;texto;NAO;1;SIM;4;;;3f3436559bfbed5c2160;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;612;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;906c6da228c1eeb67aa4;57;08:34:07;08:30;Me siga lá https://www.instagram.com/vovosmithrp;texto;SIM;5;SIM;1;;;0db29097e7a1ee1e37eb;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;611;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Paulada_rp;vovo_smith;128707318;db35a9cd9bce2b03a6fa;58;08:34:07;08:30;!instagram;comando;NAO;1;SIM;4;;;f68007ac77a68ff38edc;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;610;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Salomaaoo;vovo_smith;128707318;e004300a899d2e53ea2a;59;08:37:11;08:35;slv velho;texto;NAO;1;SIM;3;;;612dc1e11954c5bf887d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;609;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Salomaaoo;vovo_smith;128707318;109e279c0861e4e5c53b;60;08:37:22;08:35;[emote:4148081:Sadge];emotes;NAO;1;NAO;1;;;5a447ccc1f0619d59a02;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;608;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Dr4GON_NOIA;vovo_smith;128707318;c0f719919c145de30dd3;61;08:39:34;08:35;falaaa voovoo;texto;NAO;1;NAO;1;;;493ceca5cf8419ff1298;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;607;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Dr4GON_NOIA;vovo_smith;128707318;ed10bc32cfcb0f257c26;62;08:39:35;08:35;bom dia;texto;NAO;1;SIM;3;;;80fb32939c152d65c667;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;606;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Dr4GON_NOIA;vovo_smith;128707318;0523742d883949f7c722;63;08:39:41;08:35;olioco e esse frifa ai;texto;NAO;1;NAO;1;;;124d1f7a9821bbbb301b;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;605;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Dr4GON_NOIA;vovo_smith;128707318;d05ae532f1b39c57934c;64;08:39:43;08:35;[emote:5747872:collectiblesPepoThink];emotes;NAO;1;NAO;1;;;cf9b2937e32eadde94dc;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;604;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;JondosFps;vovo_smith;128707318;a699166cf112a9b284da;65;08:40:25;08:40;fala vei broxa;texto;NAO;1;SIM;3;;;3acc0e8bd9bb0c9b063e;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;603;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;AKERKAD;vovo_smith;128707318;18f2ae05f8c2daa12534;66;08:41:08;08:40;!points;comando;NAO;1;NAO;1;;;ec846d941aabaaea642d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;602;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;'@Kicklet;vovo_smith;128707318;9fb4dd8ef9835bfead55;67;08:41:09;08:40;Você tem 0 Cruzeiro!;texto;NAO;1;NAO;1;;;cb75c595543bfd729538;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;601;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;c0e77cdf04c5193e5f20;68;08:41:24;08:40;"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";texto;SIM;11;SIM;1;;;b5be042149c081e6320a;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;600;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;CaduGaming02;vovo_smith;128707318;2b35d20b8f49fdbb5acf;69;08:43:19;08:40;ei meu reliquia;texto;NAO;1;SIM;3;;;870904680ba23b44664b;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;599;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;itsluishenrique;vovo_smith;128707318;3fc0becb84c9eb8f1372;70;08:46:18;08:45;manda o sub tropa;texto;NAO;1;SIM;3;;;fd38e9e6e3f54a3a3de8;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;598;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;lunapulseshade56183;vovo_smith;128707318;26233d44cd15904b9c5c;71;08:46:59;08:45;Hey stranger, still running the show?;texto;NAO;1;SIM;6;;;be6dbb4dcae39a7f54c4;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;597;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;velhogamerfps;vovo_smith;128707318;7f1ab1b9586d677c271b;72;08:47:01;08:45;Bom dia;texto;NAO;1;SIM;3;;;06050ad92b3a8c7fd20c;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;596;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;lunapulseshade56183;vovo_smith;128707318;2a2c8db665fca816ee8a;73;08:47:03;08:45;Don't work too hard, leave some success for the rest of us.;texto;NAO;1;SIM;6;;;85fa8580a0b041baee3d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;595;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;lunapulseshade56183;vovo_smith;128707318;248714754dec633deb3e;74;08:47:06;08:45;hq ai stream upgrades botkiva com;texto;NAO;1;SIM;5;;;8e77ce26c90e19b9c160;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;594;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;velhogamerfps;vovo_smith;128707318;51748cf3407c61907cbb;75;08:48:23;08:45;bem de mais e tu?;texto;NAO;1;NAO;1;;;20f7d04b17f71b8e7269;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;593;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;157c552d6529097080fd;76;08:49:25;08:45;Seja bem vindo(a) @JC_Duran01;texto;NAO;1;NAO;1;;;f2b15c4bdf2cbedcb194;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;592;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;velhogamerfps;vovo_smith;128707318;9d07e91cca5431f25db7;77;08:49:37;08:45;suave;texto;NAO;1;NAO;1;;;44403a584361a5ecf405;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;591;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Kuroketch;vovo_smith;128707318;a655dd65343171cadaba;78;08:50:08;08:50;cole vei;texto;NAO;1;SIM;3;;;991608ab8870d7427282;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;590;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;camilamartins;vovo_smith;128707318;7db7e7d388dbdc031d0d;79;08:51:01;08:50;Ei vovo, boa quarta;texto;NAO;1;NAO;1;;;d60cfb9dbfa2f36bbe74;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;589;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;ThiagoLoopes;vovo_smith;128707318;c909df0b1096d997c141;80;08:51:10;08:50;jota fe quem e?;texto;NAO;1;NAO;1;;;85603079af3f5a0b9d1d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;588;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;JC_Duran01;vovo_smith;128707318;04e4cec1278e30fb1936;81;08:51:34;08:50;bendiciones;texto;NAO;1;NAO;1;;;69ac76d48400b8044762;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;587;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;ThiagoLoopes;vovo_smith;128707318;6b6ff06675354799d96e;82;08:52:16;08:50;ja nao consigo mais colocar o celular na mesa qnd tento guardar a novela que nao termina sem finjo isso q eu tem kkkkkkkk mas;texto;NAO;1;NAO;1;;;3d48ff7c24ae48f21c11;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;586;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;mineirodoacoes;vovo_smith;128707318;15da85a3c74f58e84e42;83;08:53:04;08:50;!pontos;comando;NAO;1;SIM;3;;;376cd2b33a7579c72540;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;585;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;1c3d3cbb430db42ad06e;84;08:53:05;08:50;"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";texto;SIM;8;SIM;1;;;3e5614b4e708f7446a60;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;584;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Lekoprosintimos;vovo_smith;128707318;5f02f827b621bf5949ad;85;08:53:12;08:50;vovo smith aqui q tiro de argol??;texto;NAO;1;NAO;1;;;b69cbc6a37e3904affe4;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;583;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;6e9a9cdec10f0fde3937;86;08:53:37;08:50;'@dicasdodico  Chegou Kikando;texto;NAO;1;NAO;1;;;e41b6edf9988ff6da523;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;582;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;dicasdodico;vovo_smith;128707318;25ce1e0e5d294cce8926;87;08:53:46;08:50;dale mestre;texto;NAO;1;NAO;1;;;0e90df722dd310faf31b;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;581;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;dicasdodico;vovo_smith;128707318;6287b73591b5f8efb38c;88;08:53:51;08:50;vamos que vamos;texto;NAO;1;NAO;1;;;7600edb72aa0d723a3b1;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;580;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;moraleszin;vovo_smith;128707318;0b89c0adc06edbcbc56a;89;08:54:09;08:50;vamo q vamo mas esses penalti ja arrumou;texto;NAO;1;NAO;1;;;a1c77c84b6fa85a82a3d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;579;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MexeocanoBot;vovo_smith;128707318;89ab219d66ce717a9e11;90;08:55:24;08:55;!pix;comando;NAO;1;SIM;4;;;ac6cffe9fc944a303c31;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;578;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;fe95c446a173c1721c1c;91;08:55:24;08:55;https://midpix.com.br/vovo_smith;texto;SIM;4;SIM;1;;;fb08961daaa7c6fdb84d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;577;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Sniper_Vesgo_k;vovo_smith;128707318;9957e7c44aedf7d8c394;92;08:55:29;08:55;crachaaaa;texto;NAO;1;NAO;1;;;6a76c6e66eef2461be04;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;576;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;dad28889aacc810ddd9c;93;08:55:59;08:55;"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";texto;SIM;11;SIM;1;;;b5be042149c081e6320a;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;575;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;4mozzy;vovo_smith;128707318;046ea687c708968231d4;94;08:56:35;08:55;k e ele so faz zero e me faz sofrer kkkkkkkk;texto;NAO;1;NAO;1;;;89aff41a331689985485;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;574;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Ghostword;vovo_smith;128707318;a0d6df30fdc6d20c8888;95;08:57:23;08:55;Salve vovo;texto;NAO;1;SIM;3;;;1d4ff51bc61721d98103;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;573;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;ThiagoLoopes;vovo_smith;128707318;81d6234e09e10636c1b6;96;08:57:37;08:55;vovo smith aqui o tempo vai ser quente hoje??;texto;NAO;1;NAO;1;;;08fb0aa23364388de576;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;572;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;f883bc6ce7687286a02b;97;08:58:51;08:55;pior bora fazer algo ja n enrola;texto;NAO;1;NAO;1;;;089fa35c0337c3cb4438;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;571;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;DoonkeyDK_Apoio;vovo_smith;128707318;a73025f029eab44a480e;98;08:59:22;08:55;bora ver velinho;texto;NAO;1;SIM;2;;;7e1835946a5e842e82ac;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;570;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;teuzeraaz;vovo_smith;128707318;cd6b845db1ba044234eb;99;08:59:57;08:55;papa seu timeiro e tipo ironia a nao ser q junte o club e a cartinha sai rapida kkkkkkkk vovo smith 100% nao vai eu chego no fim da jornada 0;texto;NAO;1;NAO;1;;;5eb11c3b13a7ce5cce9f;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;569;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;velhogamerfps;vovo_smith;128707318;a73a469c41e94ffc7fbe;100;09:00:07;09:00;[emote:5748096:collectiblesW];emotes;SIM;3;SIM;1;;;7d91404221cf7d1e3d7c;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;568;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Sniper_Vesgo_k;vovo_smith;128707318;e8c5057abc18cd0fb058;101;09:01:06;09:00;pior kkkkkkkk anado ja ta la nos coraçoes dos fas;texto;NAO;1;NAO;1;;;d179343f5127448d5d35;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;567;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Paulada_rp;vovo_smith;128707318;3596e3fcedbaf5311d9d;102;09:01:12;09:00;ja bebeu agua;texto;NAO;1;SIM;3;;;cd89ea7108f21eabca6d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;566;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Paulada_rp;vovo_smith;128707318;3d704f2033e974aeecad;103;09:01:20;09:00;[emote:37230:POLICE];emotes;NAO;1;SIM;2;;;09108a10336ac9086b09;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;565;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Lekoprosintimos;vovo_smith;128707318;decc41f680023fea0559;104;09:02:14;09:00;pietromod ta confuso ou e so vacilo??;texto;NAO;1;NAO;1;;;018cf4354bc0050aad54;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;564;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MIBRFOREVER;vovo_smith;128707318;47479f638fd707f7c4be;105;09:03:03;09:00;slv vei;texto;NAO;1;SIM;3;;;e7b8e51e395fd660345f;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;563;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;RockyMod;vovo_smith;128707318;dfabaf4d88e9732ebcd3;106;09:03:20;09:00;pior ta so jogando mano nao faz futuro kkkkkkkk;texto;NAO;1;NAO;1;;;4d1d9bdff70bd91dc18e;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;562;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;897fcc37b20dd988d49b;107;09:04:30;09:00;pior no mesmo vovo smith;texto;NAO;1;NAO;1;;;df6e94039f997b698fbb;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;561;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;RJ1REIS;vovo_smith;128707318;6bd755ae2465b4adf7d6;108;09:05:39;09:05;E aí, vovô, chegando pra ver a bagunça!;texto;NAO;1;NAO;1;;;9fbfcff502d6b5126362;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;560;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;JhonyGOD;vovo_smith;128707318;e2c4f7352857e7fd558b;109;09:05:58;09:05;vc ta de leste??;texto;NAO;1;NAO;1;;;1df2a848e40caed64724;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;559;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;velhogamerfps;vovo_smith;128707318;20786b482074fe3b7e3e;110;09:07:01;09:05;e ai como vc esta?;texto;NAO;1;NAO;1;;;2ab5995f02fa900024c6;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;558;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;fandojeffin;vovo_smith;128707318;0cda37d6c5b03f307379;111;09:07:23;09:05;Tropa do vovô reunida pra mais uma live!;texto;NAO;1;NAO;1;;;7d134610f0c06b73573b;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;557;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;5f20078ec72ae4b2fd5c;112;09:07:34;09:05;Seja bem vindo(a) @Reyzinho07;texto;NAO;1;NAO;1;;;6f45220cefe2e727e3ff;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;556;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;4mozzy;vovo_smith;128707318;4c65d2e5b4b0c136d0be;113;09:07:36;09:05;pietromod ta narrando como se fosse novela e nem sei se e gta ou fifa kkkkkkkk vou dar match e iracing depois ah ou nao vamo nessa;texto;NAO;1;NAO;1;;;45d706fe36e1f38baf24;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;555;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Reyzinho07;vovo_smith;128707318;6885b9b0c6a3775aa29b;114;09:07:41;09:05;bom dia mano;texto;NAO;1;NAO;1;;;a5b69da847e59a7fb12e;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;554;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;velhogamerfps;vovo_smith;128707318;9c1dd3be4a672c1a1a2b;115;09:07:46;09:05;hahashaahh;texto;NAO;1;NAO;1;;;894497503fb981e96d78;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;553;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;71a2e2dcbb2dcf5a7488;116;09:07:59;09:05;"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";texto;SIM;13;SIM;1;;;bbe92d0a7ac2745ce1f9;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;552;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Reyzinho07;vovo_smith;128707318;8315e93dac188891a9a2;117;09:08:05;09:05;boa live ai;texto;NAO;1;NAO;1;;;75c62e8a43f3fff9d3a3;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;551;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;RockyMod;vovo_smith;128707318;dd70527237fe331997c1;118;09:08:29;09:05;kkkkkkkk;texto;NAO;1;SIM;6;;;d96b9137bbfe3693d778;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;550;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Polegartx;vovo_smith;128707318;0eae8285879059e30e10;119;09:09:14;09:05;Essa live vai ter de tudo mesmo, que variedade!;texto;NAO;1;NAO;1;;;3a72c3efc4d592b8e94e;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;549;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Reyzinho07;vovo_smith;128707318;65c9e1d6e8de6cca8938;120;09:09:25;09:05;brabo de de  mais;texto;NAO;1;NAO;1;;;c97c7ad980f3e003255b;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;548;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;ThiagoLoopes;vovo_smith;128707318;6977672440a4af758ee0;121;09:10:02;09:10;pato n tem ideia do que ta rolando que a bola ta em cima do barulho;texto;NAO;1;NAO;1;;;936a60253160c2b45f8f;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;547;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;b2962c6625513895ad5b;122;09:10:02;09:10;'@ThiagoLoopes subiu pro nível 1!;texto;NAO;1;NAO;1;;;69e1dfa0392266bf5f1c;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;546;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Sniper_Vesgo_k;vovo_smith;128707318;73dc289bb78db59ca8b4;123;09:11:02;09:10;ah pq o piori ele nem entende de gol?;texto;NAO;1;NAO;1;;;1dc7613001d6959c7b12;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;545;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;CarolArtemis;vovo_smith;128707318;0379a7a85c9cce605226;124;09:11:03;09:10;Fala velho, o que tá rolando hoje?;texto;NAO;1;NAO;1;;;abeff72ab2660daf1d04;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;544;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BOIKAJOGA;vovo_smith;128707318;446b9615243e1a1b6206;125;09:12:33;09:10;povo bem de boa mas parece q o cara nem tem noçao do que ta acontecendo kkkkkkkk esse papo de golelimnote encosta sensa;texto;NAO;1;NAO;1;;;72d4da064aed724ed368;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;543;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Flupi420;vovo_smith;128707318;d3824a750e4ba2af4128;126;09:13:01;09:10;E aí, vovô, como tá indo a live?;texto;NAO;1;NAO;1;;;1018b8f10e9154d777c1;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;542;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;dinozzera;vovo_smith;128707318;0e7aa010e10f7a637221;127;09:14:00;09:10;povo kkkkkkkk o pit porem a hora e o jogador? kkkkkkkk;texto;NAO;1;NAO;1;;;f333aab68342b54d7de5;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;541;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;JhonyGOD;vovo_smith;128707318;d538dacf9652976a202a;128;09:15:00;09:15;ta quente pra sacola?;texto;NAO;1;NAO;1;;;2ce9c27305e90a2645bc;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;540;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;b4b3556c2c10b0982e1d;129;09:16:09;09:15;pula x entao;texto;NAO;1;NAO;1;;;ad71def741d04d77432b;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;539;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;CheiraDedo;vovo_smith;128707318;3a59785746dad36ec967;130;09:17:10;09:15;cheguei em;texto;NAO;1;SIM;3;;;32faa1c45f3adc11bd33;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;538;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Daniz1nvlr;vovo_smith;128707318;0230135abea8bdf49403;131;09:17:21;09:15;q q nao tem cafe hj?;texto;NAO;1;NAO;1;;;8cb8e3d9619fec38a458;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;537;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;velhogamerfps;vovo_smith;128707318;fa23b5a5043c5c097e79;132;09:17:36;09:15;[emote:5748096:collectiblesW];emotes;SIM;3;SIM;1;;;7d91404221cf7d1e3d7c;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;536;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Lekoprosintimos;vovo_smith;128707318;970accb663773277e892;133;09:18:42;09:15;e so pra hj;texto;NAO;1;NAO;1;;;bb8bcf8c271e90e56e79;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;535;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Paulo0294;vovo_smith;128707318;9b401fdd8d6f67c9c4a9;134;09:20:03;09:20;deixa o look ai sem espuminha;texto;NAO;1;NAO;1;;;059bfa23dde1ae2b573c;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;534;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;megajogosstream;vovo_smith;128707318;ed3f69d98178c6ec2088;135;09:21:01;09:20;kkkkkkkk vc e bicho;texto;NAO;1;NAO;1;;;bbfc9da4e4acb9cb65c3;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;533;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Kelyton;vovo_smith;128707318;bd67a2e78fb1e48a2684;136;09:22:30;09:20;Essa live vai ser longa com tantos jogos assim!;texto;NAO;1;NAO;1;;;900f304fc62477e72cc1;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;532;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Lekoprosintimos;vovo_smith;128707318;9532eff3d91dbcbb18b4;137;09:22:31;09:20;pior voz de bot ta sinistro;texto;NAO;1;NAO;1;;;4a4694c30a4cfb6aad24;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;531;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;957b414a74cbe4bed755;138;09:22:59;09:20;"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";texto;SIM;13;SIM;1;;;bbe92d0a7ac2745ce1f9;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;530;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;megajogosstream;vovo_smith;128707318;f494e6537cd371877887;139;09:24:05;09:20;kkkkkkkk fazi a torcida ja corre pra comer pizza enquanto o uva ta pedindo mais gasolina;texto;NAO;1;NAO;1;;;5a5ec46e46aca8ff4ae8;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;529;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Seu_amiguinho;vovo_smith;128707318;16ef6dc9d226d0beea4e;140;09:24:34;09:20;Curioso pra ver qual jogo você vai começar agora.;texto;NAO;1;NAO;1;;;b45e5139ee859b8d44d3;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;528;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Seu_amiguinho;vovo_smith;128707318;bed114c694d538afb348;141;09:24:42;09:20;[emote:5882722:BANG];emotes;NAO;1;NAO;1;;;6dcee0fc3f20e04a1629;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;527;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;AndreiWinchester;vovo_smith;128707318;26d8ee7a7cc4569c3c99;142;09:24:59;09:20;pior gol de tiro de fogo?;texto;NAO;1;NAO;1;;;5e37b46522f3cc6a2f22;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;526;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Paulo0294;vovo_smith;128707318;1f800b04f44b7df9f356;143;09:26:32;09:25;oregano todo dia? tu ta vendendo sal a quem?;texto;NAO;1;NAO;1;;;b1f4d4c36c090637b354;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;525;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Kleber_SF;vovo_smith;128707318;30b3065d53e06e42ec9a;144;09:26:47;09:25;Fala a boa pra nós hoje, vovô!;texto;NAO;1;NAO;1;;;caed4615e4abb047c560;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;524;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Lekoprosintimos;vovo_smith;128707318;19f0c036f9c3bc8dbd79;145;09:27:34;09:25;povo viu isso que vai usar oregano na hora do panico e fica no escuro kkkkkkkk;texto;NAO;1;NAO;1;;;bf84cc9da4c842a357ce;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;523;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Paulo0294;vovo_smith;128707318;44baaf1630724a458cf4;146;09:28:51;09:25;sem argumento viado?;texto;NAO;1;NAO;1;;;b53f44906771c8870a61;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;522;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;CLTDuRJJ;vovo_smith;128707318;41e133054c719f3851bc;147;09:29:00;09:25;E aí, vovô, pronto pra mais um dia?;texto;NAO;1;NAO;1;;;cfd4b910ddb81a13352f;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;521;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;AndreiWinchester;vovo_smith;128707318;0f6f3e99314af692a16c;148;09:29:50;09:25;pietromod vai de fato arrumar um tutorial pq nao e zen kkkkkkkk;texto;NAO;1;NAO;1;;;c22966dfc03067c940aa;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;520;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;dinozzera;vovo_smith;128707318;b53a4518b7a34cbde446;149;09:31:10;09:30;n da pra ver pq e so cachorro de bunda;texto;NAO;1;NAO;1;;;6dc7f1f323e041d2031f;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;519;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Alyhunter;vovo_smith;128707318;28101850255f6302287a;150;09:31:49;09:30;Cole, vovô, chegando pra acompanhar!;texto;NAO;1;NAO;1;;;49e007977d930eb3d8b4;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;518;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;viperironfox68043;vovo_smith;128707318;3d2efa9a6a341a10e4b1;151;09:32:06;09:30;Hey stranger, still running the show?;texto;NAO;1;SIM;6;;;5dc808a8dca83bf850c0;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;517;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;viperironfox68043;vovo_smith;128707318;0681ac060f14a8673864;152;09:32:09;09:30;Don't work too hard, leave some success for the rest of us.;texto;NAO;1;SIM;6;;;9a426b4189eb3be381f4;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;516;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Barrigaaa;vovo_smith;128707318;657b91f053215f4eeafb;153;09:32:20;09:30;PEDE O LULA PRA BANIR DA PROXIMA;texto;NAO;1;NAO;1;;;d78106124bb061c32488;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;515;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Barrigaaa;vovo_smith;128707318;5ce95d76a4f3442c9b81;154;09:32:22;09:30;vermeeeeeeeeeeeeeeeeeeeeeee;texto;NAO;1;NAO;1;;;6368e5e9bb9c0bc8fa94;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;514;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;5be3d50a0499ff1491a0;155;09:32:34;09:30;'@xSpinall subiu pro nível 1!;texto;NAO;1;NAO;1;;;fd3e878bbbac5e9c6945;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;513;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;xSpinall;vovo_smith;128707318;c99a4380f37227735c0a;156;09:32:34;09:30;pô já vovó smith nunca entende nada;texto;NAO;1;NAO;1;;;af1f1cb3f705df31112c;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;512;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;kazzteles;vovo_smith;128707318;03546134649c50cf0b2f;157;09:33:47;09:30;Essa live promete ser insana com essa lista de jogos!;texto;NAO;1;NAO;1;;;9b144e547717a3238605;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;511;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;kazzteles;vovo_smith;128707318;39bee7462d92094d09c6;158;09:33:55;09:30;[emote:5273243:lowCortisol];emotes;NAO;1;NAO;1;;;d58f8ae1da5b412d0b88;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;510;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;xSpinall;vovo_smith;128707318;53473feae96ca5885a28;159;09:34:04;09:30;eu to aq esperando comida na geladeira e parece q ela virou conta de luz;texto;NAO;1;NAO;1;;;e41ce865588715f60630;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;509;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Barrigaaa;vovo_smith;128707318;92b5f11eecf8ddab18fa;160;09:34:07;09:30;ja viu os hacker no fc27 ja?;texto;NAO;1;NAO;1;;;f7d754f0e97a46ebacd3;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;508;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Barrigaaa;vovo_smith;128707318;155d7ea77c34ae57d825;161;09:34:27;09:30;ta cheio de video de hacker ja;texto;NAO;1;NAO;1;;;d17040882a05996987af;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;507;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Barrigaaa;vovo_smith;128707318;178c5dedb229ae38132a;162;09:34:28;09:30;kkkkkkkkkkkk;texto;NAO;1;NAO;1;;;cf3bdec6e15133445973;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;506;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;ac2bf17502e0f32473df;163;09:34:29;09:30;"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";texto;SIM;11;SIM;1;;;b5be042149c081e6320a;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;505;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Barrigaaa;vovo_smith;128707318;6e1a3b5a4903b13b36b1;164;09:34:45;09:30;marcação, os cara só trava;texto;NAO;1;NAO;1;;;476f104c1b62c0f32c85;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;504;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Barrigaaa;vovo_smith;128707318;eac3d197166d66f1c015;165;09:34:48;09:30;nesse modo ai;texto;NAO;1;NAO;1;;;d55f1d2779adbb2ec906;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;503;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MiinaExplosiva;vovo_smith;128707318;c5feadf18acbbb5c2385;166;09:35:30;09:35;pior fruta do mês?;texto;NAO;1;NAO;1;;;52523eebc497ff7c5fb9;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;502;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Barrigaaa;vovo_smith;128707318;7cb68e0a7f34eec1a937;167;09:35:36;09:35;saiu;texto;NAO;1;NAO;1;;;d27a9857c734d04fb560;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;501;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Barrigaaa;vovo_smith;128707318;56faaf34da8a30fc8db3;168;09:35:43;09:35;o controle dos cara buga;texto;NAO;1;NAO;1;;;c15c733644c23fad3f41;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;500;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;TG_ads;vovo_smith;128707318;1cbf0d6b3d551574e15b;169;09:35:58;09:35;Fala meu faixa, como tá o clima aí?;texto;NAO;1;NAO;1;;;462cd5cec09f8a30b84c;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;499;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;maniadedbv;vovo_smith;128707318;f1886a50cae0f8345012;170;09:37:00;09:35;vem tmb de lembrar q minha geladeira tá vazia;texto;NAO;1;NAO;1;;;ad83046ccbc569ad4dac;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;498;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Barrigaaa;vovo_smith;128707318;e05ce2de7acc675dea2e;171;09:37:27;09:35;400km;texto;NAO;1;NAO;1;;;5890b02c6d611ad1184d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;497;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Barrigaaa;vovo_smith;128707318;118cc3e93768804b0dc8;172;09:37:46;09:35;vou nem falar pq;texto;NAO;1;NAO;1;;;c208fa77e061d3cf5568;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;496;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Barrigaaa;vovo_smith;128707318;f2def3f300df5775ba1c;173;09:38:04;09:35;kkkkkkkkkkkkkkkkkk;texto;NAO;1;NAO;1;;;41435fe529e9d5a4db96;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;495;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;gwenzinha123;vovo_smith;128707318;4111c50004917b6da9cd;174;09:38:05;09:35;Essa live vai ser uma loucura de jogos!;texto;NAO;1;NAO;1;;;e738f8c6c124f905d743;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;494;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;gwenzinha123;vovo_smith;128707318;f47b8d95d8599aab96ec;175;09:38:12;09:35;[emote:37234:Prayge];emotes;NAO;1;NAO;1;;;2498434debc445744068;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;493;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;xSpinall;vovo_smith;128707318;d2fc3bc45c096f1258a1;176;09:38:30;09:35;vrm tua escrita de trave vovo;texto;NAO;1;NAO;1;;;9a82a04f0487224ae63e;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;492;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Barrigaaa;vovo_smith;128707318;5f882d96aeaa23e76e1c;177;09:38:35;09:35;pra buscar um gabinete é loucura;texto;NAO;1;NAO;1;;;f6548345a42950165aec;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;491;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Barrigaaa;vovo_smith;128707318;bfd5a0a172d1bb4b1c91;178;09:39:03;09:35;sim sim;texto;NAO;1;NAO;1;;;78c32dff3e0de15ec6d9;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;490;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Barrigaaa;vovo_smith;128707318;74c96d64d086c2622bf5;179;09:39:06;09:35;metade do caminho;texto;NAO;1;NAO;1;;;a84cadb60c6baac1c1ea;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;489;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;4mozzy;vovo_smith;128707318;50697d9109a6ee8088f2;180;09:40:03;09:40;pior tentativa ate perdeu o foco da jogada;texto;NAO;1;NAO;1;;;2360a3ec78970d11193e;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;488;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Barrigaaa;vovo_smith;128707318;f61eba278ff327d5a956;181;09:40:17;09:40;mais tarde qnd for jogar ets da ideia;texto;NAO;1;NAO;1;;;ff1395545aed591e2805;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;487;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;dtr_kingdiiaz;vovo_smith;128707318;9e7b71ce19682087e553;182;09:40:17;09:40;E aí, vovô, o que você tá aprontando hoje?;texto;NAO;1;NAO;1;;;e7ffb7532f1d52eed414;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;486;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;recruttatv;vovo_smith;128707318;6f1125628d3f532f111a;183;09:41:32;09:40;custa pra geral faz logo e não zoe tem dificuldade???;texto;NAO;1;NAO;1;;;0118bf3a033d94a6287d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;485;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;27124de08efacca4e5c3;184;09:41:59;09:40;"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";texto;SIM;8;SIM;1;;;3e5614b4e708f7446a60;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;484;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;ronaldo_RP;vovo_smith;128707318;244c9eb0d49a457d8c04;185;09:42:56;09:40;[emote:5747936:collectiblesWICKED];emotes;SIM;2;SIM;1;;;21ace3ccef3ab4b86478;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;483;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;ronaldo_RP;vovo_smith;128707318;100de054ace4163b628f;186;09:42:59;09:40;[emote:5747871:collectiblesPondering];emotes;NAO;1;SIM;2;;;d4e5d33462b9bd42a1ad;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;482;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;JurandirDeCalcinha;vovo_smith;128707318;a72b540979545797acdb;187;09:42:59;09:40;zoeira do;texto;NAO;1;NAO;1;;;26de696df58888325a76;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;481;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;CarolArtemis;vovo_smith;128707318;5fbe9c1eef86ebac8846;188;09:43:11;09:40;E aí, vovô, como tá a jogatina hoje?;texto;NAO;1;NAO;1;;;5f91215329213e1349fd;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;480;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;avebranca;vovo_smith;128707318;b70bd656cc3bfa1b9bcf;189;09:45:11;09:45;vovo smith aqui kkkp tio a reuniao parece ate cafe da tarde mas com mais drama e menos resultado;texto;NAO;1;NAO;1;;;f87fa4fa1a0953852cab;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;479;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;tropadosmendigos;vovo_smith;128707318;b7c18a9cd29506bb1e78;190;09:45:16;09:45;Vamos ajudar o vovô compartilhando a live!;texto;NAO;1;NAO;1;;;5cec6d5c9024eac75549;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;478;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;avebranca;vovo_smith;128707318;b83e92f7a455196fff28;191;09:46:22;09:45;povo ai pq n vai fazer a entrega ai e vem ouvir o q a comunidade espera;texto;NAO;1;NAO;1;;;c6993fe98e3899e10678;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;477;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;futverso;vovo_smith;128707318;90a4aae2a23bd0b40762;192;09:47:31;09:45;Tropa do vei broxa;texto;NAO;1;SIM;4;;;95d5c85d2470a40abe2b;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;476;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;futverso;vovo_smith;128707318;3e04f8eed3f8646f3b91;193;09:47:38;09:45;[emote:5756623:OuttaPocket];emotes;NAO;1;SIM;2;;;bb2ffe6ac56b14430bee;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;475;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;ABrunxz;vovo_smith;128707318;cae981cd7bfc60ee4d55;194;09:47:41;09:45;vovo smith achou q ia ser spoiler mas aqui e so jogo pra zoar;texto;NAO;1;NAO;1;;;a6c08400cb51d787ec7d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;474;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Lekoprosintimos;vovo_smith;128707318;1f7041bb3922bed4f6b5;195;09:49:10;09:45;pa cima e solta o tiro;texto;NAO;1;NAO;1;;;46c1a269c95af4ac6a3a;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;473;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;TraunaOficial;vovo_smith;128707318;76b704256ad9c72910fc;196;09:50:00;09:50;chegando para fortalecer;texto;NAO;1;SIM;4;;;332ee38349b2b28b57fb;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;472;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;xSpinall;vovo_smith;128707318;ede2b8f881347d4b3968;197;09:50:41;09:50;pede pra sair do replay n tem tempo;texto;NAO;1;NAO;1;;;989a83afbcc649a04c83;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;471;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Ghostword;vovo_smith;128707318;df2e104a94e834056327;198;09:52:15;09:50;bora q bora vei;texto;NAO;1;SIM;4;;;63a62ad8b8282d470c3b;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;470;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BARAO_FPS;vovo_smith;128707318;2f9de60dcf7d23e1d7ce;199;09:52:38;09:50;bola cruzada kkkkkkkk;texto;NAO;1;NAO;1;;;ccdda7045d65e051fb24;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;469;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MaryDanttas;vovo_smith;128707318;8f8c09909688e8dae3f8;200;09:52:53;09:50;boom diaaa  moçooo;texto;NAO;1;NAO;1;;;d2cd7cd6ce9315a11859;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;468;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;0cd8a693fc248625e06e;201;09:54:10;09:50;se liga no goleiro q ta sendo puro grave;texto;NAO;1;NAO;1;;;5fe3408c70b14d529620;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;467;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Alyhunter;vovo_smith;128707318;6aad32e50a0848b9c51b;202;09:54:35;09:50;fala a boa pra nos hj;texto;NAO;1;SIM;4;;;8bc0ee16039c25b0151d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;466;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Alyhunter;vovo_smith;128707318;eb87005be5280538a37d;203;09:54:43;09:50;[emote:5756511:FLASHBANG];emotes;NAO;1;NAO;1;;;e00fb44e46d4fe5a1e8b;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;465;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Sniper_Vesgo_k;vovo_smith;128707318;6e9692754f308ea0aa5d;204;09:55:16;09:55;ate 45 min??;texto;NAO;1;NAO;1;;;68bd814285a63b22ddc3;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;464;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;cc22535ef1ab88551aa0;205;09:55:29;09:55;"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";texto;SIM;13;SIM;1;;;bbe92d0a7ac2745ce1f9;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;463;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;2da2a37cd94431251547;206;09:55:57;09:55;Seja bem vindo(a) @Imadedaha;texto;NAO;1;NAO;1;;;ebfab6a9a038c51095d7;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;462;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Lekoprosintimos;vovo_smith;128707318;6913faeeb21708925e36;207;09:56:40;09:55;seu ataque ta tao fraco q parece piada;texto;NAO;1;NAO;1;;;671317e571d21f356bc5;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;461;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;TG_ads;vovo_smith;128707318;1954272b31f0ad2b16e8;208;09:57:50;09:55;cole a boa hj;texto;NAO;1;SIM;4;;;b52eb4565f67189f6096;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;460;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Sniper_Vesgo_k;vovo_smith;128707318;793fa7590f38ed6b98d2;209;09:57:55;09:55;ai sim tu inventa falencia coxinha?;texto;NAO;1;NAO;1;;;2bb2d8cad70b47ecff74;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;459;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Lekoprosintimos;vovo_smith;128707318;26c8bcf231c0ee7b5e7b;210;09:58:51;09:55;passei a fome e nao tenho grana kkkkkkkk;texto;NAO;1;NAO;1;;;902c01ae35b5b9c30f46;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;458;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;GuiYukio;vovo_smith;128707318;a6dc1c2a5ac58b6c788d;211;09:59:56;09:55;vovo smith achou isso meio foda;texto;NAO;1;NAO;1;;;82444c973a1e599d101c;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;457;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;gwenzinha123;vovo_smith;128707318;3812bb43beae7fd55181;212;10:00:09;10:00;Cheguei pra ver a bagunça e os vários jogos!;texto;NAO;1;SIM;2;;;74fe183b110ad5a0e833;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;456;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;gwenzinha123;vovo_smith;128707318;796d860d7b1276cedb14;213;10:00:17;10:00;[emote:37245:peepoDJ];emotes;NAO;1;SIM;2;;;46f519afdd868649b50e;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;455;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Lekoprosintimos;vovo_smith;128707318;b0c4a7c18d8471e299b1;214;10:01:35;10:00;ja vi essa vll nao!;texto;NAO;1;NAO;1;;;ebdf2809030a984920d0;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;454;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Paulada_rp;vovo_smith;128707318;6de288b3506713b04276;215;10:02:41;10:00;cheguei em, fala a boa pra nos vovo;texto;NAO;1;SIM;4;;;88478e6f7360862dea8a;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;453;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Paulada_rp;vovo_smith;128707318;5cd833ddb3541abefc3b;216;10:02:48;10:00;[emote:4148144:catblobDance];emotes;NAO;1;SIM;2;;;6cb758dc484aa42b5e30;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;452;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;kazzteles;vovo_smith;128707318;934b06cf88bb5a8524c6;217;10:02:54;10:00;kkkkkkkk tudo tranquilo ai;texto;NAO;1;NAO;1;;;17488afea2580bbe90a7;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;451;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;tilapia14;vovo_smith;128707318;6a8ce79be82cee88c1bf;218;10:03:50;10:00;k...k;texto;NAO;1;NAO;1;;;8050fefc364685b40e8d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;450;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;ApooLoRequiem;vovo_smith;128707318;6b983138c7ecf67e9a89;219;10:05:01;10:05;ta suave hj meu velho;texto;NAO;1;SIM;4;;;6955a69201a36e7ff2a0;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;449;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;recruttatv;vovo_smith;128707318;ce9a71a082dba8f3b2bc;220;10:05:23;10:05;pachorra de comentariooo;texto;NAO;1;NAO;1;;;ae7290be30c9ba64a53a;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;448;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Lekoprosintimos;vovo_smith;128707318;1ef573cc50f163f59caf;221;10:06:55;10:05;bem que a cidade tambem fica barata ou??;texto;NAO;1;NAO;1;;;c069a52d7105428b565f;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;447;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;dtr_kingdiiaz;vovo_smith;128707318;34019c1d6e8f71341423;222;10:07:13;10:05;bora movimentar esse chat galera;texto;NAO;1;SIM;3;;;96233be760d1ab0311b5;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;446;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;2193806dc054edc60127;223;10:07:50;10:05;kkkkkkkk;texto;SIM;2;SIM;6;;;a6021a5e432720242ea2;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;445;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;megajogosstream;vovo_smith;128707318;2da968624a2a32ea8baf;224;10:09:16;10:05;po isso foi sem goleiro vovo smith;texto;NAO;1;NAO;1;;;360740ab3ddb3e97d55d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;444;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Polegartx;vovo_smith;128707318;36172ddb5cb83e2cbdf4;225;10:09:34;10:05;Vamos ajudar o vovo tropa, manda aquele sub;texto;NAO;1;SIM;4;;;95c94e66f54cd64eb4ce;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;443;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;RavenaPlus;vovo_smith;128707318;168ad2f4fa830536857e;226;10:09:56;10:05;bom dia Vovo Smith;texto;NAO;1;NAO;1;;;dfa03a9d15320c9c21cf;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;442;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;RavenaPlus;vovo_smith;128707318;544bc9c4dc442c108f64;227;10:09:59;10:05;tudo bem?;texto;NAO;1;SIM;2;;;1477b26ad2e3207db06d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;441;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;bbdbdc4569e35275698f;228;10:09:59;10:05;"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";texto;SIM;11;SIM;1;;;b5be042149c081e6320a;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;440;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;GuiYukio;vovo_smith;128707318;04fc84b3a85a0fc0d732;229;10:10:11;10:10;foda esse papo de advertencias kkkkkkkk;texto;NAO;1;NAO;1;;;2da02472cf97bd717de7;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;439;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;RavenaPlus;vovo_smith;128707318;8bf61abed1338c0fbc0c;230;10:10:16;10:10;ótima quarta feira e boa live;texto;NAO;1;NAO;1;;;20a660998df3aac7d08e;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;438;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;RavenaPlus;vovo_smith;128707318;4fe05752a702739e9fbe;231;10:10:19;10:10;tamo junto;texto;NAO;1;SIM;2;;;ef53f484f443cbb6404f;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;437;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;RavenaPlus;vovo_smith;128707318;8d75c4f63053eb43ede4;232;10:10:25;10:10;[emote:5747897:collectiblesNiceMeme];emotes;NAO;1;NAO;1;;;7d47ddcbc9e84d6d98cc;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;436;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;ABrunxz;vovo_smith;128707318;391fbcc469e097584d79;233;10:11:45;10:10;vovo smith curti um jogo de pacman hj kkkq;texto;NAO;1;NAO;1;;;3f14fe6b87b83e8ecd30;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;435;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Seu_amiguinho;vovo_smith;128707318;3fac33dc439b53e893a5;234;10:11:46;10:10;EA Sports FC 26 ainda ou já mudou de jogo?;texto;NAO;1;NAO;1;;;ce43307a839721dbd62d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;434;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;ABrunxz;vovo_smith;128707318;6a0c2f9e3e38fdc21cb1;235;10:12:58;10:10;to sem grana kkkq quanto vai ser o iracing??;texto;NAO;1;NAO;1;;;d9f35db4da15a45e17ec;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;433;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;orbit_halonova29680;vovo_smith;128707318;cf9d721abe281a0c2db5;236;10:14:04;10:10;Hey stranger, still running the show?;texto;NAO;1;SIM;6;;;249a36e6f897db679e89;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;432;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;orbit_halonova29680;vovo_smith;128707318;42b21c391f27ceb64520;237;10:14:07;10:10;Don't work too hard, leave some success for the rest of us.;texto;NAO;1;SIM;6;;;36ab6c8ed433c6d07265;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;431;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Paulo0294;vovo_smith;128707318;6b7bf0fce91d6e30e070;238;10:14:10;10:10;se nao ta sem radio?;texto;NAO;1;NAO;1;;;4ec3db6f66b54cc31250;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;430;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;orbit_halonova29680;vovo_smith;128707318;ee9ecf25de7ad2b24268;239;10:14:11;10:10;hq ai stream upgrades botkiva com;texto;NAO;1;SIM;5;;;9892763223a92fa9be4e;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;429;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BomFim_Br;vovo_smith;128707318;f86cd0c50e4e5b18f1f6;240;10:14:41;10:10;fala meu faixa;texto;NAO;1;SIM;4;;;dd9520e523a9591d1d90;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;428;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;1b48fbdd37a6a5c124a8;241;10:18:26;10:15;'@feragamer14  Chegou Kikando;texto;SIM;4;SIM;1;;;fc71c0fc2bec0283366d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;427;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Salomaaoo;vovo_smith;128707318;15228d42dc0763144b19;242;10:23:54;10:20;eai vovo;texto;NAO;1;SIM;4;;;3e3a3242722c6cb4a5b8;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;426;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Salomaaoo;vovo_smith;128707318;7f6d7f532fc5d3a72508;243;10:24:05;10:20;[emote:5756628:MuteD];emotes;NAO;1;SIM;2;;;ed39445bc154497e4f28;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;425;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;sarahfarron;vovo_smith;128707318;c495b32e82e10f325171;244;10:26:30;10:25;fala velho;texto;NAO;1;SIM;4;;;ae7208accc8509199c9f;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;424;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;sarahfarron;vovo_smith;128707318;8a952718e323121ecca3;245;10:26:38;10:25;[emote:5756662:AYAYA];emotes;NAO;1;NAO;1;;;2318bbec5e82e9edbd3d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;423;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;gwenzinha123;vovo_smith;128707318;77ca3ab652fc31344754;246;10:29:00;10:25;!sorteio;comando;NAO;1;SIM;4;;;3c67b18adc8be4069919;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;422;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;8165411708f47ee6ac65;247;10:29:00;10:25;"✅ COMO PARTICIPAR
+
+Para participar do sorteio, é necessário cumprir todos os requisitos:
+
+🎮 Seguir o canal na Kick.
+📸 Seguir o Instagram oficial.
+🔴 Participar e interagir nas lives.
+🔑 Participar das chamadas de palavras-chave durante as lives.
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";texto;SIM;4;SIM;1;;;de58081e2776f22c26ae;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;421;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;SonicVei;vovo_smith;128707318;c2cf4050be71eb5b3aed;248;10:31:17;10:30;Tropa do vovo;texto;NAO;1;SIM;4;;;f1dfcdc17238d0afd62a;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;420;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;ApooLoRequiem;vovo_smith;128707318;4f5ae215873c4a63e78d;249;10:33:31;10:30;fala cmg vei safado kkkkkkkkkk;texto;NAO;1;SIM;4;;;a6f8a6b35e493ef35eeb;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;419;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Flavio_Flap;vovo_smith;128707318;9cb4d3d8b814ac094d2e;250;10:33:46;10:30;Iae SMITH!!;texto;NAO;1;NAO;1;;;c549f57abc6128c7e694;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;418;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;6ab6df74db7dbc6853f0;251;10:33:59;10:30;"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";texto;SIM;13;SIM;1;;;bbe92d0a7ac2745ce1f9;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;417;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;CaduGaming02;vovo_smith;128707318;f747f4088b2e94b2d2d3;252;10:35:47;10:35;bora meu povo compartihar a live do vovo;texto;NAO;1;SIM;4;;;03f97c82954a6571e5bf;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;416;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;CaduGaming02;vovo_smith;128707318;15734d03bb810a8eaa66;253;10:35:55;10:35;[emote:37229:OOOO];emotes;NAO;1;NAO;1;;;7f604994acfff83dc2e6;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;415;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Polegartx;vovo_smith;128707318;092d1f7fb8d87f102749;254;10:38:04;10:35;!instagram;comando;NAO;1;SIM;4;;;ea5e0bc56b69ace02ba7;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;414;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;96b2e9e62807e918ef86;255;10:38:04;10:35;Me siga lá https://www.instagram.com/vovosmithrp;texto;SIM;5;SIM;1;;;0db29097e7a1ee1e37eb;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;413;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Pipocanamanteiga;vovo_smith;128707318;c6a7a3bbea339a628e93;256;10:40:31;10:40;slv velho;texto;NAO;1;SIM;3;;;12037249888c3e2007fa;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;412;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Toninho_cami;vovo_smith;128707318;fbe7a96a4b2842127997;257;10:42:56;10:40;fala vei broxa;texto;NAO;1;SIM;3;;;8e38796d89282dbd5985;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;411;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Flavio_Flap;vovo_smith;128707318;b7d0fb5a6456bdab8a9d;258;10:43:28;10:40;Alou, voltei pc reiniciou aqui;texto;NAO;1;NAO;1;;;2a3e5f5fd4818ee5bc24;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;410;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Norttz;vovo_smith;128707318;8619bf37cd56f797edd0;259;10:45:54;10:45;ei meu reliquia;texto;NAO;1;SIM;3;;;15f5354fc6f07a8b9e1e;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;409;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;junninhofuthyper;vovo_smith;128707318;5d910a27616d78253c10;260;10:47:57;10:45;manda o sub tropa;texto;NAO;1;SIM;3;;;3dc88b96115b5a4e476c;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;408;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;junninhofuthyper;vovo_smith;128707318;3a759c7e616f778c7706;261;10:48:05;10:45;[emote:5756621:kkHuh];emotes;NAO;1;NAO;1;;;ff7e7e03f586829acb12;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;407;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;IgorCaval;vovo_smith;128707318;9d861f192a2f7d6ed97b;262;10:48:32;10:45;vovo smith chegando;texto;NAO;1;NAO;1;;;5109f22f526d1db98e29;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;406;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Thybo07;vovo_smith;128707318;b02912cac9bacce03df7;263;10:50:20;10:50;Tanta coisa no título, o que vai rolar primeiro?;texto;NAO;1;NAO;1;;;17ed078b062a4435c97a;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;405;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;JVMJ1;vovo_smith;128707318;79eb8999ca4ef139d313;264;10:51:21;10:50;meu gato tá no teclado kkkk;texto;NAO;1;NAO;1;;;1f2259f98b1356dec3e4;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;404;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;ScottAlt;vovo_smith;128707318;25a92c27b1f97dd6c1ba;265;10:52:31;10:50;e ai a banda vai de chill?;texto;NAO;1;NAO;1;;;2fb59612b870900832d6;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;403;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Seu_amiguinho;vovo_smith;128707318;7e2d3bd7cad22b6a7791;266;10:52:41;10:50;cole vei;texto;NAO;1;SIM;3;;;40fa5d079ebf9a1c909e;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;402;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;LucasKotaro;vovo_smith;128707318;f3e7f83cbb0affb853c2;267;10:53:41;10:50;pa cima;texto;NAO;1;SIM;4;;;05912fc989b72c328ac4;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;401;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;b97b33c4bb41f6db61e8;268;10:53:42;10:50;'@LucasKotaro subiu pro nível 2!;texto;NAO;1;NAO;1;;;5c7f7a9fbb4e2c2d5734;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;400;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;tiozaooo0;vovo_smith;128707318;6ef16bc1d984a9f6be2f;269;10:54:53;10:50;tchau tchau quem??;texto;NAO;1;NAO;1;;;c0c2c401ab75b18b1117;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;399;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Salomaaoo;vovo_smith;128707318;f0f88fff5b1b24ba715c;270;10:55:04;10:55;!pontos;comando;NAO;1;SIM;3;;;35b19833813e75693af8;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;398;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;5a24bb644fcf8723e239;271;10:55:05;10:55;"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";texto;SIM;8;SIM;1;;;3e5614b4e708f7446a60;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;397;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;tiozaooo0;vovo_smith;128707318;1d05f5aa46f877dd2dcb;272;10:56:38;10:55;pelo vista ele ta confuso e perdido;texto;NAO;1;NAO;1;;;bfd877e9b2ed51f91643;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;396;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Mirage_Ngashwg;vovo_smith;128707318;db621418a00cf28083ca;273;10:57:23;10:55;Hey stranger, still running the show?;texto;NAO;1;SIM;6;;;c305ebe545ef8d3524e3;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;395;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Mirage_Ngashwg;vovo_smith;128707318;d07da1e7d752b329a088;274;10:57:26;10:55;Don't work too hard, leave some success for the rest of us.;texto;NAO;1;SIM;6;;;e49e5b95c0334d27f743;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;394;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;20fe33768146e7fa5836;275;10:57:29;10:55;"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";texto;SIM;13;SIM;1;;;bbe92d0a7ac2745ce1f9;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;393;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Mirage_Ngashwg;vovo_smith;128707318;5edfc5601e126c8ef09a;276;10:57:30;10:55;hq ai stream upgrades botkiva com;texto;NAO;1;SIM;5;;;1c11d6837c71c41376ce;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;392;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;tiozaooo0;vovo_smith;128707318;3259c198a6a8c0b4316c;277;10:58:12;10:55;ta burro bora;texto;NAO;1;NAO;1;;;09abb4578ace1f33e951;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;391;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;gwenzinha123;vovo_smith;128707318;a9c6bb8efb9ab40538c5;278;10:58:13;10:55;!pix;comando;NAO;1;SIM;4;;;c246e70823b9b06ccf9c;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;390;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;bc8e8864cddcc02ef848;279;10:58:13;10:55;https://midpix.com.br/vovo_smith;texto;SIM;4;SIM;1;;;fb08961daaa7c6fdb84d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;389;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;gwenzinha123;vovo_smith;128707318;b1c50c3ee321985a621d;280;10:58:21;10:55;[emote:4148144:catblobDance];emotes;NAO;1;SIM;2;;;74e29c5682d9b25bf26a;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;388;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;SuNcOasTi;vovo_smith;128707318;a0a8d1b625646322c670;281;10:59:34;10:55;to aqui esperando a chuva acabar pra dormir;texto;NAO;1;NAO;1;;;d0e74c97e6bbf0552652;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;387;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;ApooLoRequiem;vovo_smith;128707318;c15b79987115a7b98c50;282;11:00:44;11:00;Salve vovo;texto;NAO;1;SIM;3;;;1a6c6cf19b8ab93540ec;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;386;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;e7f48ca18d1f64a9124c;283;11:00:45;11:00;'@ApooLoRequiem subiu pro nível 1!;texto;NAO;1;NAO;1;;;a4f5836ddab0d6ce7f71;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;385;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;ApooLoRequiem;vovo_smith;128707318;d974c5dda29d4f3b8f07;284;11:00:52;11:00;[emote:3753119:asmonSmash];emotes;NAO;1;NAO;1;;;61886a990e46e640315f;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;384;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;jackzera;vovo_smith;128707318;c50051cbbcac2d6d5638;285;11:01:17;11:00;vovo smith to curioso qual e sua comida favorita??;texto;NAO;1;NAO;1;;;4bef4f9b5627ff9450b6;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;383;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;LucasKotaro;vovo_smith;128707318;cbac2b28cd1506d3205e;286;11:02:16;11:00;kkkkkkkk rio de água de? sem salve tio;texto;NAO;1;NAO;1;;;4dae1a32d51eba983758;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;382;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;velhogamerfps;vovo_smith;128707318;26320ad0e68b65cdd711;287;11:02:22;11:00;[emote:5748096:collectiblesW];emotes;SIM;3;SIM;1;;;7d91404221cf7d1e3d7c;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;381;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;huldasanders;vovo_smith;128707318;cefa99377b8482eb5248;288;11:03:15;11:00;bora ver velinho;texto;SIM;2;SIM;2;;;974c34c43d4649fb1486;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;380;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;jackzera;vovo_smith;128707318;e155d591ae2e238e2ef6;289;11:03:37;11:00;to preso no que ta vendo garoto?;texto;NAO;1;NAO;1;;;9ca4bebf89a2be263066;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;379;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Judice007;vovo_smith;128707318;ebc3e84e32556bdd20ed;290;11:04:11;11:00;ja bebeu agua;texto;NAO;1;SIM;3;;;8cbb34b82a761005b379;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;378;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;jackzera;vovo_smith;128707318;7f0ea04bcd6e5c9a45c1;291;11:04:30;11:00;piore sempre dizendo o ce num pulo de zero;texto;NAO;1;NAO;1;;;9cb4a39ef10c95f9fb54;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;377;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;SuNcOasTi;vovo_smith;128707318;cb6608763b9bf4340f76;292;11:05:36;11:05;puro desenho pra lembrar quem controla a tela;texto;NAO;1;NAO;1;;;7d494398837e9a29b926;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;376;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;ojotaspeak;vovo_smith;128707318;3093574a6a2549d3a734;293;11:05:56;11:05;slv vei;texto;NAO;1;SIM;3;;;9a05e4160b27984a0aba;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;375;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;8b5af5e14068d3bacab0;294;11:05:56;11:05;'@ojotaspeak subiu pro nível 1!;texto;NAO;1;NAO;1;;;de8aaf0e711279fa3648;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;374;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;ojotaspeak;vovo_smith;128707318;4ac1a9acb8c8d9b6a3db;295;11:06:04;11:05;[emote:5756644:ratJAM];emotes;NAO;1;NAO;1;;;957a38819c1be539eef3;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;373;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;dinozzera;vovo_smith;128707318;61da5c5ec0d388e741af;296;11:06:46;11:05;proto pq isso fica de boa então?;texto;NAO;1;NAO;1;;;1a43629ae016f20c47c4;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;372;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;22f5a2f0ee78528c3f8a;297;11:07:11;11:05;'@TalexCastea  Chegou Kikando;texto;NAO;1;NAO;1;;;a1e24467440447626ec7;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;371;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;TalexCastea;vovo_smith;128707318;84c29076e7a2c5f4c569;298;11:07:24;11:05;let's go [emote:1579042:emojiDisguise];texto;NAO;1;NAO;1;;;1ced0b4c8d7cae735c0f;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;370;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;dinozzera;vovo_smith;128707318;5039e859d1facddaddfa;299;11:07:51;11:05;amigos ricos tmb curto;texto;NAO;1;NAO;1;;;73792407d411ebe0cca2;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;369;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Toninho_cami;vovo_smith;128707318;d563a277239a5822c5d9;300;11:07:52;11:05;PUBG, GTA, ETS2... que mix é esse?;texto;NAO;1;NAO;1;;;4649399c809c854638d6;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;368;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;f17236901ea894386a2e;301;11:07:59;11:05;"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";texto;SIM;11;SIM;1;;;b5be042149c081e6320a;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;367;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;SuNcOasTi;vovo_smith;128707318;9c916008c5a6e150c870;302;11:08:54;11:05;fica pra caralho isso nao tem onda;texto;NAO;1;NAO;1;;;8ae6d498db3801ccd9ff;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;366;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;emibape;vovo_smith;128707318;7ec2391ab6b85c4e71c6;303;11:09:59;11:05;pode fazer algo nao fica ai quieto;texto;NAO;1;NAO;1;;;8df2ff60cac0c11cef4f;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;365;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Thybo07;vovo_smith;128707318;ea6622014a94d8497802;304;11:10:41;11:10;E aí, vovô, chegando pra ver a jogatina!;texto;NAO;1;NAO;1;;;2ee6775a7efac9eff084;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;364;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Thybo07;vovo_smith;128707318;1a10026e191c1807c7cc;305;11:10:49;11:10;[emote:39251:beeBobble];emotes;NAO;1;SIM;2;;;bf34ad369880260731b0;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;363;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;SuNcOasTi;vovo_smith;128707318;1aff307d15f542cb7f19;306;11:11:19;11:10;po esse e veloz;texto;NAO;1;NAO;1;;;408880dd2f031e5913e9;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;362;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;9738b87f5eab24d2a4e8;307;11:12:38;11:10;kkk so falas q n tem nada a aprender ou algo;texto;NAO;1;NAO;1;;;bd7323572a14cc266364;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;361;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Kingsilv4;vovo_smith;128707318;4ba93678ad17ca02e74a;308;11:12:48;11:10;O que você mais curte jogar, vovô?;texto;NAO;1;NAO;1;;;6eea9f8cfc6641179094;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;360;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Muka_Adm;vovo_smith;128707318;1dda5e5c207cc7d179a5;309;11:13:37;11:10;Salve, vovo_smith! Muka Romero passando por aqui para desejar uma otima live para vc ta bom 👊  [emote:5747880:collectiblesglorp] qual quer coisa, manda um salve;texto;NAO;1;NAO;1;;;729c8d63218c432ca8e3;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;359;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;191f27cfba55a3a9c5ff;310;11:13:45;11:10;vc lembra de onde eu deixei o meu caderno de calc?;texto;NAO;1;NAO;1;;;d9d9c381077ad392fc5b;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;358;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;d294916379e32e386a45;311;11:14:48;11:10;vovo smith tem fomeeee?;texto;NAO;1;NAO;1;;;77dd41cece371d403b7f;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;357;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Norttz;vovo_smith;128707318;c592f3d3751bf631b773;312;11:14:50;11:10;Cheguei agora, o que eu perdi?;texto;NAO;1;NAO;1;;;dbe02b2e55cfe33dae5e;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;356;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;SuNcOasTi;vovo_smith;128707318;32e647f49cf96b96b6f6;313;11:16:05;11:15;materraninho? ta chato vai p tirar selfie??;texto;NAO;1;NAO;1;;;0950311bfcac54096c25;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;355;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;ctt_team;vovo_smith;128707318;5418b9adee0c8ddce3fc;314;11:16:50;11:15;Fala meu faixa, tudo certo por aí?;texto;NAO;1;NAO;1;;;b89e7a89f1258b36388b;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;354;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;f104901cf165c0fdd16d;315;11:17:16;11:15;gigafilau da puta viu mas so pira kkkkkkkk;texto;NAO;1;NAO;1;;;6679dfafe07b9e543fa8;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;353;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;3616267ad674461b9cfb;316;11:17:16;11:15;'@Neto_Sniper subiu pro nível 4!;texto;NAO;1;NAO;1;;;01da1063e2aa09928380;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;352;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Kdeucher07;vovo_smith;128707318;a619bfc79f0827d561f5;317;11:18:33;11:15;pão só n vai enrolar essa furada;texto;NAO;1;NAO;1;;;eba77310ac5b77c6fd6f;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;351;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;yamingr;vovo_smith;128707318;ce1e70f4edb3b95b5336;318;11:18:48;11:15;cheguei em;texto;NAO;1;SIM;3;;;6aea91205dd788f2352d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;350;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;a659c1ef381995cdb690;319;11:19:24;11:15;pelo carona nao vai dar nada mt serio kkkkkkkk;texto;NAO;1;NAO;1;;;733582b1c12ccd70fa21;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;349;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;4592dadc29383e5d68b2;320;11:20:58;11:20;vovo smith kkkkkkkk to de boa e ai??;texto;NAO;1;NAO;1;;;d6cbda94da0810e50dbe;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;348;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;ForasteirosBR;vovo_smith;128707318;a6a266a5d7c3b0d90d5a;321;11:21:41;11:20;O que te inspirou a jogar tudo isso hoje?;texto;NAO;1;NAO;1;;;39f903b04e191e84f194;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;347;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Ghostword;vovo_smith;128707318;157e1187236f8ec83829;322;11:22:12;11:20;pior do q ontem o carambola mas ainda falta o drop de foguete pra dar mo gas;texto;NAO;1;NAO;1;;;c996f9211ac717710c11;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;346;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;ea38ba6a2ec0351dfc49;323;11:22:29;11:20;"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";texto;SIM;13;SIM;1;;;bbe92d0a7ac2745ce1f9;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;345;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;0YourName;vovo_smith;128707318;40d1c969838f5dd192f9;324;11:23:15;11:20;chega de ti**k;texto;NAO;1;NAO;1;;;2c29069fd557dca2d388;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;344;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;RJ1REIS;vovo_smith;128707318;778b5b4e566374488d62;325;11:23:39;11:20;Essa live vai ter de tudo mesmo, hein?;texto;NAO;1;NAO;1;;;c755f14fb8c93073d3ec;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;343;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MTCHEFF;vovo_smith;128707318;7f0f02cb67151b1b1989;326;11:24:21;11:20;nao vai dar pra ruxar mais e cansaço de tela;texto;NAO;1;NAO;1;;;f7370574804801a9f296;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;342;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MTCHEFF;vovo_smith;128707318;402b5824187d5d1138cd;327;11:25:22;11:25;pa cimaaaa;texto;NAO;1;NAO;1;;;e975e5ea60a5e63b2516;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;341;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;SoulMarcinho;vovo_smith;128707318;a45e1e8311228be02fb0;328;11:25:38;11:25;Tô curioso pra ver o que mais vai rolar hoje.;texto;NAO;1;NAO;1;;;fa4e03739e06684b94c9;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;340;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Ghostword;vovo_smith;128707318;5f8aa07faa3becd7fcc6;329;11:26:34;11:25;faz logo;texto;NAO;1;SIM;3;;;f012c18bd20fc05adc63;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;339;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;EaeDrizzy;vovo_smith;128707318;97ab4d69899ebfdd4b9b;330;11:27:26;11:25;E aí, Vovô, qual a meta pra hoje?;texto;NAO;1;NAO;1;;;9d4875af07811573681f;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;338;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;ultanm;vovo_smith;128707318;b47de6ca7a90c63be62c;331;11:27:35;11:25;não tô vendo;texto;NAO;1;NAO;1;;;766ce10bbcbb85428326;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;337;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;jackzera;vovo_smith;128707318;7e4000d23833c88cce95;332;11:28:58;11:25;deita a rodinha e deixa o troco correr;texto;NAO;1;NAO;1;;;dcde57c5ff80f77fc170;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;336;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;DarkziNGoD7;vovo_smith;128707318;6f2932c5670c5d7cf0c9;333;11:29:05;11:25;E aí, Vovô! Cheguei pra ver essa maratona de jogos!;texto;NAO;1;NAO;1;;;db68ae2a62604c52c5a8;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;335;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;SuNcOasTi;vovo_smith;128707318;217899971c3b2ef93c2a;334;11:29:56;11:25;k kk essa torrezinha ta mais pra pudim;texto;NAO;1;NAO;1;;;ca512b41afcb0ade1beb;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;334;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Paulada_rp;vovo_smith;128707318;60674c5d42b495cb53a3;335;11:30:52;11:30;Essa live é pra quem gosta de variedade, né Vovô?;texto;NAO;1;NAO;1;;;e6223ea582e09d289b58;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;333;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;tiozaooo0;vovo_smith;128707318;fde737110b2360bdc5d6;336;11:31:00;11:30;tem uma aqui marcando aqui viu pro o q vai ser isso que ta fazendo o cara aparecer;texto;NAO;1;NAO;1;;;b694b410702cc089a7dd;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;332;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;088e4c2e20d74b3e9a5b;337;11:32:15;11:30;pior que eu esperava que fosse riso viado;texto;NAO;1;NAO;1;;;4f22a88804bfa2de97f0;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;331;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;SemBalaa;vovo_smith;128707318;dabf80e892a008200d3b;338;11:33:13;11:30;Curti a energia dessa live, Vovô!;texto;NAO;1;NAO;1;;;9509e11ea81035f780b8;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;330;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;tiozaooo0;vovo_smith;128707318;59482ec4ff7808c488c5;339;11:33:17;11:30;pa cima o carro e tira essa bronca pietromod??;texto;NAO;1;NAO;1;;;1b201b23afdea5792bf0;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;329;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;0YourName;vovo_smith;128707318;5f895872a0097eff482d;340;11:34:17;11:30;pare pra caralho;texto;NAO;1;NAO;1;;;ec29457d1639b878d047;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;328;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;KanyCLT;vovo_smith;128707318;de29b04d09d47da1002f;341;11:35:11;11:35;Vovô, manda um salve pra quem tá chegando agora!;texto;NAO;1;NAO;1;;;e9d803ca78cb0d140302;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;327;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;0YourName;vovo_smith;128707318;66ac900511f466933db2;342;11:35:18;11:35;voea mais q so a idade;texto;NAO;1;NAO;1;;;54e45634461b558905a2;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;326;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MTCHEFF;vovo_smith;128707318;592b0b66f8073f0a277c;343;11:36:57;11:35;viu a nova fenix??;texto;NAO;1;NAO;1;;;829dec2133bcd14b037d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;325;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Maladorp1;vovo_smith;128707318;a7b76baf05e61eae29d3;344;11:36:58;11:35;Essa live vai ser épica com essa lista de jogos!;texto;NAO;1;NAO;1;;;374fb64b3055ad675718;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;324;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;1bec697c05a305ee79e4;345;11:36:59;11:35;"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";texto;SIM;11;SIM;1;;;b5be042149c081e6320a;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;323;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;kazzteles;vovo_smith;128707318;1d87272960a87e1a0c73;346;11:38:05;11:35;tropa ou nada;texto;NAO;1;NAO;1;;;bf149d323d21a1644c84;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;322;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;927fa4a31bd693ab848f;347;11:38:05;11:35;'@kazzteles subiu pro nível 1!;texto;NAO;1;NAO;1;;;7b88c22bc291d0eab05a;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;321;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Norttz;vovo_smith;128707318;2dc4a33da06b7aa3b2e1;348;11:38:44;11:35;Tô vendo que a live vai ser cheia de emoção!;texto;NAO;1;NAO;1;;;72944cace5d1087b0b17;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;320;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;maniadedbv;vovo_smith;128707318;8ac98724fb016b35619a;349;11:39:12;11:35;maior parte do resto estagiaria vovo smith kkkkk;texto;NAO;1;NAO;1;;;e2afdac5a31f8e4db037;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;319;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;90a4f6784a1e84d399b9;350;11:40:12;11:40;po vovo e eu na fila da agua;texto;NAO;1;NAO;1;;;9cc70c8748ddcc4cc8dd;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;318;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;fandojeffin;vovo_smith;128707318;a25eaa4a84eee740ae5b;351;11:40:28;11:40;Essa live vai ter de tudo mesmo, que doideira!;texto;NAO;1;NAO;1;;;6e9a5f1397f076fc3d85;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;317;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;fandojeffin;vovo_smith;128707318;016b95761122a4485fec;352;11:40:36;11:40;[emote:4055795:GnomeDisco];emotes;NAO;1;SIM;2;;;86067c89e1338362da6f;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;316;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MarmotaManca;vovo_smith;128707318;9ee8c422bc7feea01a88;353;11:41:20;11:40;papo rapido q mira longe e nao pega nd rala;texto;NAO;1;NAO;1;;;ca9746f804ec59ab59d8;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;315;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MarmotaManca;vovo_smith;128707318;aa94887e24fd8feafb2d;354;11:42:18;11:40;bancada caida ai pq?;texto;NAO;1;NAO;1;;;d4130a6f6cdb08033d7e;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;314;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Graiaaa;vovo_smith;128707318;689d844a474b92deb8f7;355;11:42:27;11:40;E aí, Vovô, qual o primeiro jogo da lista hoje?;texto;NAO;1;NAO;1;;;5972bfb6c7e62c68b26b;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;313;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;ronaldo_RP;vovo_smith;128707318;04ed892ca9d9f405d7f0;356;11:42:41;11:40;[emote:5747936:collectiblesWICKED];emotes;SIM;2;SIM;1;;;21ace3ccef3ab4b86478;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;312;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;ronaldo_RP;vovo_smith;128707318;1a6aae74eaf7a14fa8a4;357;11:42:42;11:40;[emote:5748000:collectiblesGoldenKEKLEO];emotes;NAO;1;NAO;1;;;c9761e764663799edc9d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;311;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BARAO_FPS;vovo_smith;128707318;1bc9aff13b48e1029ccc;358;11:43:21;11:40;kkkkkkkk;texto;NAO;1;SIM;6;;;d744c7cdd3f485e5c715;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;310;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;RockyMod;vovo_smith;128707318;e93183f992341e1f0cd0;359;11:44:30;11:40;cê tá doido se a gente não tá chegando no ar do clubeiro;texto;NAO;1;NAO;1;;;d9d7310d90b457f2dd2e;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;309;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;DarkZorba;vovo_smith;128707318;1c993f023e9781a497b9;360;11:45:06;11:45;Bora compartilhar a live do Vovô pra geral ver!;texto;NAO;1;NAO;1;;;4b23ac4450de91228957;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;308;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;tiozaooo0;vovo_smith;128707318;7896f25be73dedb815f6;361;11:45:38;11:45;pelo menos faz algo agora nao fica de bobo;texto;NAO;1;NAO;1;;;b26ec67b65ef6990a71b;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;307;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Henrique_011;vovo_smith;128707318;3fd9f477ada54ebd3ced;362;11:46:03;11:45;!falar Ai meu pau;comando;NAO;1;NAO;1;;;5768a68e5aa1fe562427;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;306;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;SuNcOasTi;vovo_smith;128707318;bbe9668dc1d76db4bfeb;363;11:46:39;11:45;pior mudo de entrada pode ser isso;texto;NAO;1;NAO;1;;;2eb8f2b4d22a3e0c277f;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;305;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Flupi420;vovo_smith;128707318;93d824e5fead6815a699;364;11:46:53;11:45;Fala comigo, Vovô! Cheguei pra acompanhar a bagunça!;texto;NAO;1;NAO;1;;;de11487c0b4cb64286bd;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;304;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;cafsouzxx;vovo_smith;128707318;ef807b396022c3ee3e35;365;11:48:00;11:45;faz logo;texto;NAO;1;SIM;3;;;ab14dfed0c39b8a9e729;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;303;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;sarahvick;vovo_smith;128707318;c06bf47238a4f345233f;366;11:48:17;11:45;!falar Boa tarde meu amor, já se alimentou? já tomou aquele leitinho quente, e aqueles ovos com linguiça;comando;NAO;1;NAO;1;;;14fca4e9149c18a20060;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;302;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;3879be68362efe69b3c2;367;11:48:29;11:45;"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";texto;SIM;13;SIM;1;;;bbe92d0a7ac2745ce1f9;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;301;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;sarahvick;vovo_smith;128707318;2c6b9666eb00e65aaf19;368;11:48:47;11:45;!falar joguinho bom;comando;NAO;1;NAO;1;;;54d9ec281faf71ab0761;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;300;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;kazzteles;vovo_smith;128707318;09024d53a3f70f781eed;369;11:48:48;11:45;Salve, Vovô! Curti o título cheio de jogo!;texto;NAO;1;NAO;1;;;cb9c6c7e4427d3116c05;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;299;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;tiozaooo0;vovo_smith;128707318;64ab847a2dc3eb40dc8c;370;11:49:05;11:45;kkkkkkkk;texto;NAO;1;SIM;6;;;0599a190ee49e196ef4c;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;298;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;sarahvick;vovo_smith;128707318;2dd69e756bdfaa9f3765;371;11:49:34;11:45;!falar a bala chega lá? muito longe não;comando;NAO;1;NAO;1;;;55458d6ee46b21514750;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;297;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MTCHEFF;vovo_smith;128707318;207c6aa994c4de718fab;372;11:50:19;11:50;ta sendo q o bot caramba vaza dos po;texto;NAO;1;NAO;1;;;ff889113508b4a77bab0;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;296;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Yorunee;vovo_smith;128707318;85e1c915bcc2c69060e1;373;11:50:45;11:50;Tropa do vei broxa;texto;NAO;1;SIM;4;;;46d71afcbf3e234e84bf;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;295;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;brad_gamer;vovo_smith;128707318;9f4a008f561891054cac;374;11:51:58;11:50;puxa a boca e poe o barulho pra som;texto;NAO;1;NAO;1;;;ef2ad039c9c02687ab9a;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;294;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;SoulMarcinho;vovo_smith;128707318;3d68da3c458c172e17f3;375;11:52:36;11:50;chegando para fortalecer;texto;NAO;1;SIM;4;;;72bb3020181bbf5a0c9f;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;293;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MTCHEFF;vovo_smith;128707318;8c7ecb21127edddca0b3;376;11:52:57;11:50;ja to cansado dessa vida;texto;NAO;1;NAO;1;;;54568cc4ecb1f38478ae;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;292;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Daniz1nvlr;vovo_smith;128707318;07999cddd18400023d34;377;11:54:02;11:50;so vai coletar;texto;NAO;1;NAO;1;;;6e1d629312821ed32fc9;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;291;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;raaxhidbolado;vovo_smith;128707318;f3dbff56b6b9bc9688ae;378;11:54:59;11:50;[emote:39402:Flowie];emotes;NAO;1;SIM;2;;;a7b86f2ba720aa33eacb;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;290;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;raaxhidbolado;vovo_smith;128707318;2bb83ae719a1b4b80b8d;379;11:55:02;11:55;dale vovo;texto;NAO;1;NAO;1;;;a17d5ca74ffdcabc4094;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;289;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;brad_gamer;vovo_smith;128707318;5387919538d40a44f56d;380;11:55:25;11:55;nao da contaaaa;texto;NAO;1;NAO;1;;;e7d0bc0f403f66ed429c;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;288;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;xicobento;vovo_smith;128707318;a6192946401916ffc12a;381;11:56:12;11:55;E ai;texto;NAO;1;NAO;1;;;fdf6e4c73aa4506ee0d6;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;287;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;sarahvick;vovo_smith;128707318;d3f563181bec50f469d0;382;11:56:33;11:55;!falar eita tiro da peste;comando;NAO;1;NAO;1;;;a3015dd293682a538bd1;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;286;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;xicobento;vovo_smith;128707318;3df07d9f1b6605323108;383;11:56:37;11:55;kkk;texto;NAO;1;SIM;2;;;fb7a990c98c33397eb8e;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;285;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MTCHEFF;vovo_smith;128707318;574a1c890991de185a9b;384;11:56:46;11:55;papo de açao e nao perde a chance kkkkkkkk;texto;NAO;1;NAO;1;;;66c173a09de8e929576c;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;284;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;tiozaooo0;vovo_smith;128707318;93b643c8cad5fa2e2a7d;385;11:57:57;11:55;vovo smith te perguntando pra vc quem foi o último detetive q vc nunca ouviu falar de forma macabra?;texto;NAO;1;NAO;1;;;5b882db10ca4e2a08649;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;283;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Daniz1nvlr;vovo_smith;128707318;2064bc62019febbf93f9;386;11:58:58;11:55;obrigado ne? vai ser so mais msm kkkkkkkk;texto;NAO;1;NAO;1;;;cfff4258d46beb6cd2d3;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;282;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;sarahvick;vovo_smith;128707318;1dbfdbdb633a91b85c68;387;11:59:14;11:55;!falar bomba da peste;comando;NAO;1;NAO;1;;;5e118df485ca3440a2c9;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;281;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;xicobento;vovo_smith;128707318;8e53e4672c97518daff5;388;11:59:28;11:55;que molotove foi essa kk;texto;NAO;1;NAO;1;;;2d24f7d28f96ef542e18;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;280;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;3dd9e1a72369ff056067;389;11:59:29;11:55;"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";texto;SIM;11;SIM;1;;;b5be042149c081e6320a;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;279;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;sarahvick;vovo_smith;128707318;7fe474bd9911ea6a9709;390;11:59:40;11:55;!falar salvaaaaa salvaaaaa a a a a a a;comando;NAO;1;NAO;1;;;aa03234a8fd2aa1d9d18;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;278;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MTCHEFF;vovo_smith;128707318;8023010276836f21e45c;391;11:59:54;11:55;faz logo pq tem tempo pra isso;texto;NAO;1;NAO;1;;;28c13dcac626932a87a6;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;277;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;xicobento;vovo_smith;128707318;29f2640649158b0e1d61;392;12:00:59;12:00;comprei ainda n;texto;NAO;1;NAO;1;;;5c172d348ca60309be93;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;276;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MTCHEFF;vovo_smith;128707318;a7edf2e13f6d49915e3b;393;12:01:13;12:00;peto gosta de tocar essa musica de transiçao ai o que ta rolando kkkkkkkk;texto;NAO;1;NAO;1;;;c9d84060aa8b05328124;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;275;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;xicobento;vovo_smith;128707318;32ebbd973e15c30cfc1d;394;12:01:16;12:00;to sem jogar;texto;NAO;1;NAO;1;;;b90f82457d73721d4f96;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;274;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;xicobento;vovo_smith;128707318;72c87d72466e56fd5b27;395;12:01:51;12:00;sim;texto;NAO;1;NAO;1;;;9d5ce1a80eac1c91e3ad;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;273;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;xicobento;vovo_smith;128707318;b7fb4bd33d2c6ee712b0;396;12:01:55;12:00;so lol e pubg;texto;NAO;1;NAO;1;;;2c311a0742f8f67a983d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;272;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Daniz1nvlr;vovo_smith;128707318;3a6847924720ee61e6a6;397;12:02:11;12:00;vovo smith qual serie ta top?;texto;NAO;1;NAO;1;;;af0deeada83a1cc68f54;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;271;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;KanyCLT;vovo_smith;128707318;07eab505647c1da608b0;398;12:03:04;12:00;fala a boa pra nos hj;texto;NAO;1;SIM;4;;;308fbaa0bfccf8b2e126;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;270;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;0YourName;vovo_smith;128707318;9222d7ebdf72925f7059;399;12:03:25;12:00;vc ta de boa ou so tirando foto mesmo sem nada pra mostrar kkkkkkkk;texto;NAO;1;NAO;1;;;a755f671cc526b853740;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;269;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Daniz1nvlr;vovo_smith;128707318;f45a5e80119a183be677;400;12:04:25;12:00;pa cima;texto;NAO;1;SIM;4;;;6a92e3c097ecd3c6de4b;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;268;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;hunterbrf;vovo_smith;128707318;55b98ffc25864412fa04;401;12:05:13;12:05;[emote:1730752:emojiAngel];emotes;NAO;1;NAO;1;;;0d1ddbf48186ddecb5a9;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;267;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;c3b03e80bcef5c6301ad;402;12:05:17;12:05;'@hunterbrf  Chegou Kikando;texto;NAO;1;NAO;1;;;7ba92603555ccf11d53a;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;266;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Maladorp1;vovo_smith;128707318;68d9d5ab89fa6926c827;403;12:05:17;12:05;cole a boa hj;texto;NAO;1;SIM;4;;;b7024475078e890f5435;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;265;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MTCHEFF;vovo_smith;128707318;c3b0bf2a5f4b09c9d4cc;404;12:05:25;12:05;kkkkkkkk;texto;NAO;1;SIM;6;;;dbf22f33838323d70502;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;264;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;hunterbrf;vovo_smith;128707318;110f114c3b09aa5a4f5f;405;12:05:28;12:05;Boa tarde;texto;NAO;1;NAO;1;;;86365ef6f628f0b41b05;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;263;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;hunterbrf;vovo_smith;128707318;929201d2939a32c8aaaf;406;12:05:29;12:05;tmj;texto;NAO;1;NAO;1;;;93a67154077983f99f53;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;262;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;sarahvick;vovo_smith;128707318;70c55b381fbe35ab480b;407;12:05:53;12:05;!falar o cabra e bom na bala, e na movimentação, liso feito bunda de neném;comando;NAO;1;NAO;1;;;194ce2f01f9db2d765e6;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;261;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;sarahvick;vovo_smith;128707318;c588098d053bb9307ac0;408;12:06:12;12:05;boa;texto;NAO;1;NAO;1;;;9cde608fa6c965871219;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;260;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;kazzteles;vovo_smith;128707318;670b4af73f6ef34f7ca9;409;12:06:30;12:05;tovem mal pira;texto;NAO;1;NAO;1;;;adb8b2f1831d22e98462;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;259;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;sarahvick;vovo_smith;128707318;38cafd38c7d0045017c4;410;12:06:31;12:05;pubg esse jogo ne;texto;NAO;1;NAO;1;;;af89c1791eae0a62c038;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;258;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;cf05132f1f8193824a72;411;12:06:31;12:05;'@sarahvick subiu pro nível 6!;texto;NAO;1;NAO;1;;;bfa10ab52b46a4ea7b26;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;257;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;df66e439051a5fafd2c8;412;12:06:31;12:05;"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";texto;SIM;8;SIM;1;;;3e5614b4e708f7446a60;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;256;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;sarahvick;vovo_smith;128707318;6c47afdc69f9d95e05bd;413;12:06:38;12:05;!pix;comando;NAO;1;SIM;4;;;bb2a4114027475d42159;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;255;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;73a9a83ac28c3517be34;414;12:06:39;12:05;https://midpix.com.br/vovo_smith;texto;SIM;4;SIM;1;;;fb08961daaa7c6fdb84d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;254;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;sarahvick;vovo_smith;128707318;49671f14fb749b76e504;415;12:06:45;12:05;!Instagram;comando;NAO;1;SIM;4;;;7cc0ce274d22e232a7e9;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;253;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;c26fe778ea6d9f7b86b9;416;12:06:45;12:05;Me siga lá https://www.instagram.com/vovosmithrp;texto;SIM;5;SIM;1;;;0db29097e7a1ee1e37eb;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;252;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;yamingr;vovo_smith;128707318;340cff885e4bc694af86;417;12:07:22;12:05;cheguei em, fala a boa pra nos vovo;texto;NAO;1;SIM;4;;;b378a9d491028af58b3c;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;251;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Daniz1nvlr;vovo_smith;128707318;91bfbb275ffe7ed2fac5;418;12:07:43;12:05;faz logo;texto;NAO;1;SIM;3;;;1de325d192065c73b3e4;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;250;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;dd7ee04f8aea4ec26aea;419;12:09:06;12:05;'@feragamer14  Chegou Kikando;texto;SIM;4;SIM;1;;;fc71c0fc2bec0283366d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;249;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;mineirodoacoes;vovo_smith;128707318;a39413451871653a707b;420;12:09:12;12:05;bora q bora vei;texto;NAO;1;SIM;4;;;3d3318c0fe9dd5233bf4;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;248;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Ghostword;vovo_smith;128707318;03b41f7334007faeace1;421;12:09:16;12:05;mouse vapoou em vez de jogar quem tem placa vde?;texto;NAO;1;NAO;1;;;b038f51bb21b722ac64a;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;247;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;megajogosstream;vovo_smith;128707318;95bad7314989e3eb958c;422;12:10:28;12:10;pietromod manda pra carreira mas o jogo tá mais lento que forno antigo;texto;NAO;1;NAO;1;;;7a066340dc18053fc572;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;246;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;TG_ads;vovo_smith;128707318;1e3aaf6a3e028e94d085;423;12:11:06;12:10;ta suave hj meu velho;texto;NAO;1;SIM;4;;;d831157fd9ba21311760;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;245;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;TG_ads;vovo_smith;128707318;9f95f3b1136e2c36a3ce;424;12:11:13;12:10;[emote:5756668:EZ];emotes;NAO;1;NAO;1;;;967bf3d650b3534f770d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;244;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;sarahvick;vovo_smith;128707318;8aa7b723ab046411900e;425;12:11:29;12:10;!falar Obrigado o o o o o, Genteeeeeeeeeeeeeeeeeeeeeeeeeee;comando;NAO;1;NAO;1;;;b0d149d6531da7a65567;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;243;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;tilapia14;vovo_smith;128707318;8c1901115726cd4ec457;426;12:11:36;12:10;k so tres ta ruim msm;texto;NAO;1;NAO;1;;;f6cd952b2620c77db71b;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;242;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;JhonyGOD;vovo_smith;128707318;12659fb3438c41922ecf;427;12:12:50;12:10;kkkkkkkk o piro tipo se vai ralar no marte vovo smith;texto;NAO;1;NAO;1;;;bfe6ac189768361449cb;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;241;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;SouzaCaf;vovo_smith;128707318;c652eb7e993e24178b0c;428;12:13:12;12:10;bora movimentar esse chat galera;texto;NAO;1;SIM;3;;;1c40d949795d73fd89bb;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;240;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;tilapia14;vovo_smith;128707318;6bc66b90a1889c068c7b;429;12:13:56;12:10;tô aqui tentando ligar a tv mas o cabo sumiu e a mãe não quer ouvir;texto;NAO;1;NAO;1;;;c73257ff359c3e05520d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;239;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Tiagoingamer;vovo_smith;128707318;ee307e52dd4d13fb3ecd;430;12:14:52;12:10;vovo smith q petisco??;texto;NAO;1;NAO;1;;;e520a21bff6f77edcdfd;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;238;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Pipocanamanteiga;vovo_smith;128707318;f10daa9ae77d1d26c31c;431;12:15:16;12:15;Vamos ajudar o vovo tropa, manda aquele sub;texto;NAO;1;SIM;4;;;593edc27fdb80b1875d4;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;237;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Tiagoingamer;vovo_smith;128707318;97c2362d88062e043b4c;432;12:15:54;12:15;nao fica pra mim nao;texto;NAO;1;NAO;1;;;66273261ca7eb92a26c4;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;236;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;b47c55298fd7427ef912;433;12:17:11;12:15;tá nem acertando? kkkkkkkk;texto;NAO;1;NAO;1;;;dc5d3e1d7a75c61fc0c4;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;235;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;junninhofuthyper;vovo_smith;128707318;202b6b8d7b67e3516ce7;434;12:17:51;12:15;fala meu faixa;texto;NAO;1;SIM;4;;;ea379079c1dc000fefb8;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;234;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;ultanm;vovo_smith;128707318;29deb02ced6224353873;435;12:18:15;12:15;vc ja viu o gato da vovo fazer skateboard?;texto;NAO;1;NAO;1;;;249e75832fc663eab1bf;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;233;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;6367a63a576786541930;436;12:18:29;12:15;"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";texto;SIM;13;SIM;1;;;bbe92d0a7ac2745ce1f9;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;232;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;2f2e19ee3120fc161b9f;437;12:19:15;12:15;nao tem pao nem esse jeito de batear kkkkkkkk;texto;NAO;1;NAO;1;;;f22417910b055d99708c;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;231;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;ApooLoRequiem;vovo_smith;128707318;b641659746a5f1be51f5;438;12:19:50;12:15;Que mistura de jogos, vovô! Curti demais!;texto;NAO;1;NAO;1;;;0f7d49ed8b782798c248;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;230;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;ApooLoRequiem;vovo_smith;128707318;f278851d84f10b1b2af4;439;12:19:57;12:15;[emote:5339426:kickDrops];emotes;NAO;1;SIM;2;;;1a101b7d28f4e74bfa9b;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;229;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;1a92a5f7d85603c3068a;440;12:20:22;12:20;pietromod vai faz logo a jogada que a gente ta esperando;texto;NAO;1;NAO;1;;;cbd7f943e0071c779421;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;228;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;ultanm;vovo_smith;128707318;c30fe880c52fd4f5ec02;441;12:21:21;12:20;lampigas só mito;texto;NAO;1;NAO;1;;;69ea7280626cd13695d9;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;227;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;tropadosmendigos;vovo_smith;128707318;d2c61a512b0b744e4ad1;442;12:21:57;12:20;Essa live vai ser doida com tanta coisa acontecendo!;texto;NAO;1;NAO;1;;;3794866ea744b4778f5c;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;226;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;a2f36e8d82763b268c9a;443;12:22:27;12:20;vite e nao pira;texto;NAO;1;NAO;1;;;c9957ed872a808c0495b;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;225;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;JurandirDeCalcinha;vovo_smith;128707318;e5ab7e7a9f590ea9a014;444;12:23:29;12:20;kkkkkkkk caia e charuta??;texto;NAO;1;NAO;1;;;9e454801f7f8fa508f01;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;224;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;AtturcerTV;vovo_smith;128707318;029e28d6acb1a42734bf;445;12:24:01;12:20;Tropa do vovo tá on!;texto;NAO;1;NAO;1;;;2e4babbfd4e0fcf200f4;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;223;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;AtturcerTV;vovo_smith;128707318;c617d1c0fda80574bdc8;446;12:24:10;12:20;[emote:37230:POLICE];emotes;NAO;1;SIM;2;;;2ff8f4b02cbbf2161a2a;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;222;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Paulo0294;vovo_smith;128707318;5943fec5787ae522f14a;447;12:24:42;12:20;piero vai de arremates ai so vai bombar n volta n ta quem sabe pra seguir faz logo a jogada pra dar fe no que vc faz ou q nada;texto;NAO;1;NAO;1;;;e134393f3365edc3f150;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;221;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;0YourName;vovo_smith;128707318;74b9f934dbaf4dd7cd0c;448;12:25:48;12:25;vicina do ramo vai nunca sei pq o viado;texto;NAO;1;NAO;1;;;4f3b1cdd8d5541f4a506;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;220;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;ctt_team;vovo_smith;128707318;416fb12a39a4d2068968;449;12:26:12;12:25;eai vovo;texto;NAO;1;SIM;4;;;303cc9c744d8da928095;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;219;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;21f438dc656bb7a3e922;450;12:26:44;12:25;ai o caralho;texto;NAO;1;NAO;1;;;9c7996011511dcf0741f;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;218;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Daniz1nvlr;vovo_smith;128707318;5de35a30eb6929678b55;451;12:28:06;12:25;vovo smith aqui dizendo que essa mira ta mais lenta q o serviço de internet no bairro;texto;NAO;1;NAO;1;;;9be09de653f14ecae14c;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;217;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;gwenzinha123;vovo_smith;128707318;778e999e33a9898c9e98;452;12:28:16;12:25;fala velho;texto;NAO;1;SIM;4;;;8fb3b1331f2f0b5f92da;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;216;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Paulo0294;vovo_smith;128707318;527554a1722d49760985;453;12:29:24;12:25;vc ja tentou comer batata com ketchup hoje??;texto;NAO;1;NAO;1;;;bfebb5d0e35ae8808e38;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;215;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Paulo0294;vovo_smith;128707318;cb2f973db4b3a3bb93d4;454;12:30:21;12:30;kkkkkkkk);texto;NAO;1;NAO;1;;;7b843f075e2681a6b578;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;214;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Salomaaoo;vovo_smith;128707318;8f4421e267fb651903a8;455;12:31:05;12:30;!sorteio;comando;NAO;1;SIM;4;;;942e3e5b215185941eeb;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;213;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;048b0b85ef592e569669;456;12:31:06;12:30;"✅ COMO PARTICIPAR
+
+Para participar do sorteio, é necessário cumprir todos os requisitos:
+
+🎮 Seguir o canal na Kick.
+📸 Seguir o Instagram oficial.
+🔴 Participar e interagir nas lives.
+🔑 Participar das chamadas de palavras-chave durante as lives.
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";texto;SIM;4;SIM;1;;;de58081e2776f22c26ae;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;212;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;7b3d74de370441808167;457;12:31:59;12:30;po vovo smith viu que ele ta desentupindo a vida dele kkkkkkkk;texto;NAO;1;NAO;1;;;3118f9ed0bc5171b3440;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;211;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;126136354373900bc779;458;12:32:29;12:30;"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";texto;SIM;11;SIM;1;;;b5be042149c081e6320a;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;210;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;RockyMod;vovo_smith;128707318;2ac9a4ca4f8fb2043930;459;12:32:59;12:30;nao da pra nao ficar de olho nisso;texto;NAO;1;NAO;1;;;302a7d0271286d8e7448;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;209;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;KanyCLT;vovo_smith;128707318;1f6502b68fe0e510ab9b;460;12:33:15;12:30;Tropa do vovo;texto;NAO;1;SIM;4;;;1828039ebd36f126c635;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;208;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;84689a52dab1fd1ba348;461;12:34:09;12:30;mexe ai ou finge q ta so de boa?;texto;NAO;1;NAO;1;;;5b84a2f576c613ea09da;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;207;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;RockyMod;vovo_smith;128707318;5040f1010dcff522aad2;462;12:35:15;12:35;expression? kkkkkkkk pq cara ta de uau;texto;NAO;1;NAO;1;;;77fa315b0f5c9d8d9583;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;206;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;TG_ads;vovo_smith;128707318;5e77dcb36c52631450a5;463;12:35:18;12:35;fala cmg vei safado kkkkkkkkkk;texto;NAO;1;SIM;4;;;0e307c029cab3027f644;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;205;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;JurandirDeCalcinha;vovo_smith;128707318;7360a6c4cac69bb866aa;464;12:36:19;12:35;vovo smith so se preocupa com bandagens dos snacks kkkkkkkk;texto;NAO;1;NAO;1;;;a6423b40eb28a9363553;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;204;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;e88408119735f3a5453c;465;12:37:20;12:35;viado ta caindo mais q meu celular sem internet;texto;NAO;1;NAO;1;;;c535c225c1c1e642e22e;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;203;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;RJ1REIS;vovo_smith;128707318;b4ebd2d6a1aabaff4470;466;12:37:21;12:35;bora meu povo compartihar a live do vovo;texto;NAO;1;SIM;4;;;670b884de5153da07dd8;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;202;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;RaaXhid;vovo_smith;128707318;5378110f90e02d742d6c;467;12:37:37;12:35;[emote:39402:Flowie];emotes;NAO;1;SIM;2;;;8732ed48a432154829e9;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;201;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;victor_psx;vovo_smith;128707318;fe46caa9a2b5e6db7220;468;12:38:27;12:35;tch tch tch brabo;texto;NAO;1;NAO;1;;;8f9db7b5eaefe1eed351;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;200;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;b511fa9a775af4a4ff89;469;12:39:21;12:35;Me siga lá https://www.instagram.com/vovosmithrp;texto;SIM;5;SIM;1;;;0db29097e7a1ee1e37eb;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;199;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;yamingr;vovo_smith;128707318;bba195d550876a05ff14;470;12:39:29;12:35;[emote:5339426:kickDrops];emotes;NAO;1;SIM;2;;;927266178e9ea3148111;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;198;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;e5969371c8f8b8ed7834;471;12:39:59;12:35;vovó smith tem comida?;texto;NAO;1;NAO;1;;;feed20cc540498fbb75f;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;197;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;sarahvick;vovo_smith;128707318;8f950e262b41b666ae48;472;12:41:10;12:40;Obrigadoooooo gente;texto;NAO;1;NAO;1;;;2876f5004063cd669d52;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;196;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;597cbe6e233060fddd79;473;12:41:12;12:40;kkkkkkkk;texto;SIM;2;SIM;6;;;a6021a5e432720242ea2;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;195;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;CarolArtemis;vovo_smith;128707318;4f74fc4e1d4553a34b06;474;12:41:28;12:40;slv velho;texto;NAO;1;SIM;3;;;a661c40497b7f339c5ee;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;194;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;kazzteles;vovo_smith;128707318;5e4769fa83de34e3d5c5;475;12:42:31;12:40;piorro eu nao tenho paciencia pra ver teu drake de video faz logo no jogo;texto;NAO;1;NAO;1;;;3cf010f94dbe7c93631d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;193;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MarmotaManca;vovo_smith;128707318;20a522573a0591402855;476;12:43:23;12:40;pensa no drape;texto;NAO;1;NAO;1;;;ab796335a9b58fab2db4;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;192;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;SouzaCaf;vovo_smith;128707318;2435ceba86734243eed4;477;12:44:19;12:40;fala vei broxa;texto;NAO;1;SIM;3;;;23d3e29da32b50c15bd2;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;191;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;dinozzera;vovo_smith;128707318;0a716c713ab2a39e5f7e;478;12:44:24;12:40;pode deixar agor;texto;NAO;1;NAO;1;;;b13c9fc6e32045da5ecc;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;190;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;SouzaCaf;vovo_smith;128707318;adc31b289b6e327858fd;479;12:44:26;12:40;[emote:5756602:NugTime];emotes;NAO;1;NAO;1;;;2da1fae97026fc45b835;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;189;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;2070fa48f07ecc26f6cc;480;12:44:29;12:40;"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";texto;SIM;8;SIM;1;;;3e5614b4e708f7446a60;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;188;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;JhonyGOD;vovo_smith;128707318;51bb0f219f5ff1cfd278;481;12:45:34;12:45;fica ai no 10.50, trem de 1k?;texto;NAO;1;NAO;1;;;0594272cc17e06ac9ed9;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;187;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;tropadosmendigos;vovo_smith;128707318;e527d711ddb2b33db058;482;12:46:27;12:45;ja bebeu agua hoje, vovo?;texto;NAO;1;NAO;1;;;6a4f0535a6e47d9b6bb5;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;186;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;tropadosmendigos;vovo_smith;128707318;e2c2b5688e80966c54f9;483;12:46:35;12:45;[emote:37245:peepoDJ];emotes;NAO;1;SIM;2;;;f7ce28fdd7ffa3cbc281;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;185;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;kazzteles;vovo_smith;128707318;12ef6d129c372fb4246a;484;12:46:41;12:45;vovo smith curti a chuva hoje tu ta curtindo?;texto;NAO;1;NAO;1;;;52db7af3d23513bee7ef;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;184;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;JhonyGOD;vovo_smith;128707318;f334fcf8f00bfc529041;485;12:47:41;12:45;vovo smith sem mira 720 olha so o pipoca;texto;NAO;1;NAO;1;;;79a4b1ae28391b0220ba;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;183;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MexeocanoBot;vovo_smith;128707318;0db660cd0a033c03b082;486;12:48:32;12:45;ei meu reliquia;texto;NAO;1;SIM;3;;;6bbc62e100b521a4a76e;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;182;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;9a5f97c9c9a41ed65af9;487;12:48:47;12:45;kkkkkkkk o 3060 e spt? nunca foi? ￼;texto;NAO;1;NAO;1;;;4a22631cb92f5578a465;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;181;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;AtturcerTV;vovo_smith;128707318;a5e6b8fb78c24f221d30;488;12:49:13;12:45;cheguei em pra curtir a live!;texto;NAO;1;NAO;1;;;1e26b4adefab91208439;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;180;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;ec40174abac3625d045b;489;12:49:47;12:45;se bater no cranio resta so vazio;texto;NAO;1;NAO;1;;;45d8f5a64f7ce5b74433;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;179;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;JurandirDeCalcinha;vovo_smith;128707318;9b35d17ec92ffc47352a;490;12:50:59;12:50;vc troca pra quê vovo smith se liga no bro vai cair na paciência;texto;NAO;1;NAO;1;;;b23942dbeca82d6ec7e1;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;178;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;JondosFps;vovo_smith;128707318;27532fdda32f8fc2e7ed;491;12:51:10;12:50;manda o sub tropa;texto;NAO;1;SIM;3;;;956e6b9ce7c81b88499f;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;177;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;4590c6b6e882bf2fc823;492;12:51:54;12:50;vovo smith ja jogou f1?;texto;NAO;1;NAO;1;;;974ec999e2440d9f901c;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;176;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;be25a878e22709e75504;493;12:53:05;12:50;guilherme ja ta na lista de nao vexe ne? kkkkkkkk;texto;NAO;1;NAO;1;;;21d0299076b044d0dec9;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;175;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Salomaaoo;vovo_smith;128707318;6bfdf08be4934e5618be;494;12:53:10;12:50;Qual a sensação de jogar tantos games diferentes assim?;texto;NAO;1;NAO;1;;;b7bae6e32003e9e19b9a;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;174;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;JurandirDeCalcinha;vovo_smith;128707318;4cc4cb780ef171e0e403;495;12:54:01;12:50;faz logo algo que nao e gato;texto;NAO;1;NAO;1;;;a8e3f114df001d5c4453;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;173;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;bokaofc;vovo_smith;128707318;8507a16045a98f2950b8;496;12:55:14;12:55;tá tudo trancado bicho;texto;NAO;1;NAO;1;;;7aea422a1a5dcef9b94b;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;172;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Toninho_cami;vovo_smith;128707318;1dd8336c3f5440e058c3;497;12:55:56;12:55;cole vei;texto;NAO;1;SIM;3;;;c88a631fd7776a053f3f;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;171;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;bokaofc;vovo_smith;128707318;f16b8eecb808ddb9ba49;498;12:56:17;12:55;piora mais a caçada gnd vovô tem q parar de falar nonsense;texto;NAO;1;NAO;1;;;72bd9e783db9df228d69;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;170;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;JurandirDeCalcinha;vovo_smith;128707318;8fc3ff7173524ed4bef8;499;12:57:19;12:55;porem nem sei se de fato;texto;NAO;1;NAO;1;;;57c3ca0854bbc11af80b;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;169;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;gwenzinha123;vovo_smith;128707318;9616b8db5a06ddc328ea;500;12:57:51;12:55;!pontos;comando;NAO;1;SIM;3;;;e100029952d99a8cae63;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;168;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;949f21f62a87cca70300;501;12:57:52;12:55;"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";texto;SIM;8;SIM;1;;;3e5614b4e708f7446a60;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;167;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;d30600dcd6e6058c79f5;502;12:58:01;12:55;"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";texto;SIM;13;SIM;1;;;bbe92d0a7ac2745ce1f9;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;166;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;tilapia14;vovo_smith;128707318;39e196b82e79a3664981;503;12:58:26;12:55;quebrou meu pac vovo;texto;NAO;1;NAO;1;;;0c3e71d8db0c28fbb6ef;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;165;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;tilapia14;vovo_smith;128707318;32001e444962dc348297;504;12:59:27;12:55;vovo smith e se a vida fosse pizza??;texto;NAO;1;NAO;1;;;d3044a2bce527055e5e2;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;164;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;KanyCLT;vovo_smith;128707318;c1c0a700cc09c5c342d2;505;12:59:47;12:55;!pix;comando;NAO;1;SIM;4;;;501e6675e7bdeebcdb82;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;163;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;04c05aaf16f4480a0f83;506;12:59:49;12:55;https://midpix.com.br/vovo_smith;texto;SIM;4;SIM;1;;;fb08961daaa7c6fdb84d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;162;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;bokaofc;vovo_smith;128707318;a26f0fca216b70802ed3;507;13:00:29;13:00;kkk;texto;NAO;1;SIM;2;;;629417c87f82c883ed08;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;161;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;TG_ads;vovo_smith;128707318;5cf1da86dd3f984099a5;508;13:01:39;13:00;Essa variedade de jogos é pra deixar a gente maluco, hein Vovô?;texto;NAO;1;NAO;1;;;190157b571917d14bbf1;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;160;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;TG_ads;vovo_smith;128707318;86e0edcb27885ad57ecb;509;13:01:47;13:00;[emote:39265:EDMusiC];emotes;NAO;1;NAO;1;;;fce22ecad70009508aba;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;159;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;brad_gamer;vovo_smith;128707318;19ac30f06e06cca67d69;510;13:02:14;13:00;acho que ta dps;texto;NAO;1;NAO;1;;;1faee0d8e724302e951b;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;158;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;viperhalodrift33337;vovo_smith;128707318;dab8cd095d9846941326;511;13:02:27;13:00;Hey stranger, still running the show?;texto;NAO;1;SIM;6;;;7562052bc6f2b6651cf2;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;157;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;viperhalodrift33337;vovo_smith;128707318;ab5f744a2fddc8725b8a;512;13:02:31;13:00;Don't work too hard, leave some success for the rest of us.;texto;NAO;1;SIM;6;;;42d588b89cf0be478327;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;156;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;viperhalodrift33337;vovo_smith;128707318;25a15e1beee214240e28;513;13:02:34;13:00;hq ai stream upgrades botkiva com;texto;NAO;1;SIM;5;;;71544ebacdc3cfbf0c6b;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;155;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;tilapia14;vovo_smith;128707318;d5d5395fdcc47c2821a0;514;13:03:15;13:00;vai trazer mais problema;texto;NAO;1;NAO;1;;;20f66e2129784001b91a;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;154;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;mineirodoacoes;vovo_smith;128707318;9e5601515939053459cd;515;13:03:44;13:00;Salve vovo;texto;NAO;1;SIM;3;;;ebfb0215ce7f32e4c2c5;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;153;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;bokaofc;vovo_smith;128707318;db7f6a7548499e041b0b;516;13:04:16;13:00;vc so quer legenda ne;texto;NAO;1;NAO;1;;;f4917e3376815265c2ee;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;152;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Ghostword;vovo_smith;128707318;f47c52756ee3a68d9000;517;13:05:44;13:05;ja bebeu agua;texto;NAO;1;SIM;3;;;085fb2a9656b4d4b4eab;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;151;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MTCHEFF;vovo_smith;128707318;a85134314a511e086e9b;518;13:06:01;13:05;mo troll do pe;texto;NAO;1;NAO;1;;;9a234a010e9a76806180;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;150;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;tilapia14;vovo_smith;128707318;20968a9813ae53c23054;519;13:07:15;13:05;nao acredito nisso;texto;NAO;1;NAO;1;;;40cbd8b2680e7324e49d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;149;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;huldasanders;vovo_smith;128707318;105ba4de8541461c2cf4;520;13:07:43;13:05;bora ver velinho;texto;SIM;2;SIM;2;;;974c34c43d4649fb1486;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;148;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;GameProPC;vovo_smith;128707318;0c08dfc2ce1612662fbd;521;13:08:25;13:05;vc tem que tirar pizza agora to sem internet;texto;NAO;1;NAO;1;;;0b91fe18b4e06165542a;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;147;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MTCHEFF;vovo_smith;128707318;02c3d2df73f8867de784;522;13:09:52;13:05;k to ja vendo ele pra tras kkkkkkkk;texto;NAO;1;NAO;1;;;5ee2b76c9122503323a6;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;146;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;SouzaCaf;vovo_smith;128707318;d80ec552ad016aaafab8;523;13:10:29;13:10;slv vei;texto;NAO;1;SIM;3;;;13c5afd93f9a21bd52a2;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;145;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;fabaf03424097587dd1e;524;13:10:33;13:10;"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";texto;SIM;11;SIM;1;;;b5be042149c081e6320a;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;144;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;SouzaCaf;vovo_smith;128707318;e8b45b770c06c98b716e;525;13:10:36;13:10;[emote:37217:Bwop];emotes;NAO;1;SIM;2;;;b2c3063b67a18ab86bf1;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;143;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;tilapia14;vovo_smith;128707318;a415297f8933763461d7;526;13:11:49;13:10;falou q o que e isso?;texto;NAO;1;NAO;1;;;8dc0dfe4c19f87f30cfb;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;142;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;tropadosmendigos;vovo_smith;128707318;e1756e9ea7672e4e40f5;527;13:12:46;13:10;E aí, Vovô, o que tá planejando pra hoje?;texto;NAO;1;NAO;1;;;8b3d3181fb8936def1c7;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;141;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;tropadosmendigos;vovo_smith;128707318;9aafb0ff1c0088a97335;528;13:12:53;13:10;[emote:5756628:MuteD];emotes;NAO;1;SIM;2;;;56abab62a3f3c9073b74;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;140;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MTCHEFF;vovo_smith;128707318;c3bdbc92f0294b46273d;529;13:13:09;13:10;e vovo smith viu q esse papo de pe e so fodas e nada;texto;NAO;1;NAO;1;;;b458e18a341e5245c978;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;139;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;kazzteles;vovo_smith;128707318;33a8e50190edd1173f96;530;13:14:14;13:10;bepê? só é mentira ainda tá mais ruim;texto;NAO;1;NAO;1;;;ef6cfe15179950ee9366;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;138;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;JondosFps;vovo_smith;128707318;dd5e331e35db8dba88f4;531;13:14:59;13:10;Que doideira essa lista de jogos!;texto;NAO;1;NAO;1;;;f1f99c93d7994125183b;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;137;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;maniadedbv;vovo_smith;128707318;38c3c197ed28037c8efc;532;13:15:18;13:15;pior que caçar cinderelas sem dardo em rpg;texto;NAO;1;NAO;1;;;f116e45603dcb9ba1b88;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;136;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;kazzteles;vovo_smith;128707318;8033518c551675771bda;533;13:16:29;13:15;pa cima piontro solta a foga agr;texto;NAO;1;NAO;1;;;1e77de19f5939e72b480;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;135;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MexeocanoBot;vovo_smith;128707318;3dc22d458ff84c77a436;534;13:16:57;13:15;Amo essa vibe de variedade!;texto;NAO;1;NAO;1;;;9e9876964d8692fdb188;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;134;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;dydha;vovo_smith;128707318;3bc154fbd25dfa676523;535;13:17:38;13:15;so nem botar pra seguir mas vim pra jogar po mas tu ta quieto;texto;NAO;1;NAO;1;;;29a7cef9b5777567cbcc;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;133;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;9a1375dce7f92fe0eda9;536;13:18:12;13:15;Seja bem vindo(a) @LUKETIS;texto;NAO;1;NAO;1;;;9c564085c429162601d1;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;132;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;LUKETIS;vovo_smith;128707318;4581569bc09a10b5c160;537;13:18:19;13:15;sarve;texto;NAO;1;NAO;1;;;35d9d71a8e1d39dca374;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;131;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Salomaaoo;vovo_smith;128707318;31cd34e80383483f6645;538;13:19:02;13:15;Vamo que vamo, Vovô!;texto;NAO;1;NAO;1;;;e3c599142013974a3133;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;130;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;tilapia14;vovo_smith;128707318;9f583d4acaca6098ef12;539;13:19:11;13:15;pessoa ele tenta seguir mas tá mais difícil que sair do mundo de pizza em gta kkkkkkkk;texto;NAO;1;NAO;1;;;28d94105c8eac6b09f93;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;129;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Salomaaoo;vovo_smith;128707318;6a38d679772b18e854bd;540;13:19:11;13:15;[emote:5756623:OuttaPocket];emotes;NAO;1;SIM;2;;;4c03f37b23ecb413984c;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;128;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;GameProPC;vovo_smith;128707318;6a5ea800bb7f78c099a6;541;13:20:25;13:20;piero desse jeito vai pegar chip de todo mundo e rachar a onda;texto;NAO;1;NAO;1;;;e3284c80030b92d26d99;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;127;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Merdoich34;vovo_smith;128707318;91cc22afe3c4c78da61a;542;13:21:09;13:20;[emote:1730789:emojiKing];emotes;SIM;2;SIM;1;;;15f85a6b1a39dda044f6;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;126;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Merdoich34;vovo_smith;128707318;4014205f3a68634686f7;543;13:21:09;13:20;[emote:1730789:emojiKing];emotes;SIM;2;SIM;1;;;15f85a6b1a39dda044f6;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;125;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MTCHEFF;vovo_smith;128707318;a19fdef1db3f2a59cbb3;544;13:21:49;13:20;pior;texto;NAO;1;NAO;1;;;9f968e852741bad1e6bb;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;124;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;NicollasGamer;vovo_smith;128707318;d3fd66eb02ca61a69983;545;13:22:12;13:20;cheguei em;texto;NAO;1;SIM;3;;;383303ee12c2d0b311f3;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;123;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;2a9de84ddc24370d4921;546;13:22:30;13:20;"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";texto;SIM;13;SIM;1;;;bbe92d0a7ac2745ce1f9;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;122;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;GameProPC;vovo_smith;128707318;36e737432773168823d0;547;13:22:56;13:20;arara aranha-ranha kkkkkkkk;texto;NAO;1;NAO;1;;;5414f1695f8959e82177;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;121;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;mineirodoacoes;vovo_smith;128707318;84ef5990001ed5784023;548;13:24:03;13:20;Essa live promete!;texto;NAO;1;NAO;1;;;960f175ee8fbbfd6bdb0;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;120;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;tilapia14;vovo_smith;128707318;63e9a134819c44dc28ae;549;13:24:06;13:20;facil ouvir? so a bateria escuro;texto;NAO;1;NAO;1;;;e4e65cf9e50353b1d9d6;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;119;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;cafsouzxx;vovo_smith;128707318;3352b8f6be1085764567;550;13:25:14;13:25;tô vendo a galera cair na direitinha e eu tô aqui meio meio morta;texto;NAO;1;NAO;1;;;5c4f28356a595684d4e1;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;118;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Ghostword;vovo_smith;128707318;516f516af95c88bf14c3;551;13:25:57;13:25;Quero ver o que você vai aprontar hoje!;texto;NAO;1;NAO;1;;;cf628cf7fc62a80675b9;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;117;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MTCHEFF;vovo_smith;128707318;c0230a0999dd62841bab;552;13:27:14;13:25;pa cima;texto;NAO;1;SIM;4;;;5b1bfa2a149094d57e70;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;116;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;TG_ads;vovo_smith;128707318;d02581c83cf96b03b6e9;553;13:27:48;13:25;Chegando pra acompanhar a bagunça!;texto;NAO;1;NAO;1;;;0ff2f303abf4e340cd39;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;115;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MTCHEFF;vovo_smith;128707318;fdc2537e3a4145ec8074;554;13:28:12;13:25;e nem ai kkkkkkkk;texto;NAO;1;NAO;1;;;d586208ff83da749ff6c;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;114;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Coelhaao;vovo_smith;128707318;eac97a9d667ee8b064b6;555;13:29:43;13:25;maaaaaah o que e isso entao kkkkkkkk;texto;NAO;1;NAO;1;;;4a67d9cc71688c287564;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;113;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Flupi420;vovo_smith;128707318;9b01f2ce48c890d54687;556;13:29:47;13:25;Tropa do vei broxa kkkkk;texto;NAO;1;NAO;1;;;9d6a617e1e3e5c566e75;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;112;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;GameProPC;vovo_smith;128707318;0d29b7454b8333cc8b4d;557;13:30:46;13:30;bagaçao leve ne?;texto;NAO;1;NAO;1;;;3ab31d45dca1e8b538b7;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;111;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;gwenzinha123;vovo_smith;128707318;2e2bc8e15c7af79e029d;558;13:31:50;13:30;Vovô Smith mandando um salve pra quem tá chegando!;texto;NAO;1;NAO;1;;;6aac6b9170959b2192e6;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;110;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;megajogosstream;vovo_smith;128707318;f544d29c778fc2f88ed5;559;13:32:01;13:30;ah mano a arma tá relaxada mas a gente ainda espera o luis salvar a partida;texto;NAO;1;NAO;1;;;1ad63f576102b8c44759;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;109;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;tilapia14;vovo_smith;128707318;7982278d1a812997c6ad;560;13:33:11;13:30;po que feio;texto;NAO;1;NAO;1;;;268908a595de950b4503;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;108;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;GameProPC;vovo_smith;128707318;f10efbc969eefa00382c;561;13:34:28;13:30;pode ser mas eu nem gosto de ser pego;texto;NAO;1;NAO;1;;;dc84d45c77c2ac5dbb4c;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;107;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;huldasanders;vovo_smith;128707318;98f3a1e108cae72b3e29;562;13:34:39;13:30;Essa live vai ser uma maratona de jogos!;texto;NAO;1;NAO;1;;;b3c050fbd07189c2d40d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;106;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;megajogosstream;vovo_smith;128707318;9c682edfba0d0b5250bb;563;13:35:39;13:35;tá de boa vovó smith;texto;NAO;1;NAO;1;;;fc9514b8a20fd7caee23;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;105;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;SouzaCaf;vovo_smith;128707318;17251b4f21ddcf469d5f;564;13:36:41;13:35;Será que vai ter GTA RP hoje?;texto;NAO;1;NAO;1;;;bc77800f518d47dd402f;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;104;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;megajogosstream;vovo_smith;128707318;fd798098aa21a2f30a62;565;13:36:44;13:35;merda de tiro;texto;NAO;1;NAO;1;;;3bc4eba151ef9401b4ee;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;103;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;GameProPC;vovo_smith;128707318;7813daebfba5ec94a8c2;566;13:37:57;13:35;a merda ah não por favor o furto de streaming;texto;NAO;1;NAO;1;;;31f26775f674f0dd8254;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;102;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;a02d5746d07c4eb9cd51;567;13:38:03;13:35;"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";texto;SIM;11;SIM;1;;;b5be042149c081e6320a;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;101;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Yorunee;vovo_smith;128707318;849155dcbf8f68f916f3;568;13:38:49;13:35;Curti o título, Vovô! Promete que vai ser bom!;texto;NAO;1;NAO;1;;;4ae9671435fdf71375d8;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;100;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MTCHEFF;vovo_smith;128707318;8638035668a7e859da3e;569;13:39:01;13:35;no que e q e vvv??;texto;NAO;1;NAO;1;;;573d1cd4a46d16ede502;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;99;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MTCHEFF;vovo_smith;128707318;bfb4be3cc4c6423bae51;570;13:40:34;13:40;perdao? mas pra que??;texto;NAO;1;NAO;1;;;15749584e3728f97ddcf;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;98;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Graiaaa;vovo_smith;128707318;78e06f216db36458c6cd;571;13:40:52;13:40;Cheguei pra ver a bagunça e os vários jogos!;texto;NAO;1;SIM;2;;;d02770a2824e3cacb98b;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;97;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Graiaaa;vovo_smith;128707318;3a5da03c0d3c935754bd;572;13:41:04;13:40;[emote:5756381:modCheck];emotes;NAO;1;NAO;1;;;52e6ecca90dcff4ea705;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;96;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Locutor_De_Araque;vovo_smith;128707318;43e95b11348dc9e090bd;573;13:41:35;13:40;to sem comida;texto;NAO;1;NAO;1;;;610bcd558e7cd237cc7d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;95;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;e500f8e874652b9d33ba;574;13:41:36;13:40;'@Locutor_De_Araque subiu pro nível 1!;texto;NAO;1;NAO;1;;;bb64b9b246f0146d30c3;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;94;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MTCHEFF;vovo_smith;128707318;10d31e4d90f0ea328e32;575;13:42:39;13:40;ta foda achar um jogo? ate o proprio vlog deles tem mais açao que isso;texto;NAO;1;NAO;1;;;a1740687827dba882613;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;93;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;tropadosmendigos;vovo_smith;128707318;9bdc5f59a99cd39e569b;576;13:43:10;13:40;Essa live promete! Com tantos jogos no título, vai ser difícil escolher um favorito.;texto;NAO;1;NAO;1;;;b31c425c6467608153e4;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;92;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MTCHEFF;vovo_smith;128707318;a26511aeed0c19348a10;577;13:44:01;13:40;pessoal o que diabos e isso que a vovo smith ja nao aceita mais;texto;NAO;1;NAO;1;;;8fd934c0efc0817db777;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;91;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;GameProPC;vovo_smith;128707318;cebe11c7a2acaaf3e4ce;578;13:44:55;13:40;quarante-lhe que ele kkkkkkkk;texto;NAO;1;NAO;1;;;a5cdc792c357f4b600d7;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;90;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;viperpulseshade26955;vovo_smith;128707318;f8e0b76649916dd1f41a;579;13:45:34;13:45;Hey stranger, still running the show?;texto;NAO;1;SIM;6;;;378ab30e859bd4be2da3;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;89;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;viperpulseshade26955;vovo_smith;128707318;e626794b35499773d0e1;580;13:45:38;13:45;Don't work too hard, leave some success for the rest of us.;texto;NAO;1;SIM;6;;;c82c6758fb49125b9b7b;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;88;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;viperpulseshade26955;vovo_smith;128707318;1994f21f5e1ab2b0e1bf;581;13:45:41;13:45;hq ai stream upgrades botkiva com;texto;NAO;1;SIM;5;;;f4faf141066093072eab;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;87;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;megajogosstream;vovo_smith;128707318;858f00ff74c866e2f4cb;582;13:46:02;13:45;papo de ia? kkkkkkkk o que e isso de conversa?;texto;NAO;1;NAO;1;;;3e47458ec6c6e3cb85d3;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;86;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Barkoou;vovo_smith;128707318;6b46128ca6f399e54a3f;583;13:47:02;13:45;Essa live vai ser uma loucura com tantos jogos diferentes! Adoro!;texto;NAO;1;NAO;1;;;7d655d50252b88056782;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;85;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;tilapia14;vovo_smith;128707318;04cc1ca54d61977661d1;584;13:47:04;13:45;badarov?? kkkkkkkk e?;texto;NAO;1;NAO;1;;;e0927203b2fa3faba9c6;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;84;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;148ce5c3ec1a99fce3f5;585;13:48:07;13:45;memórias valem mais q periféricos sem dúvida;texto;NAO;1;NAO;1;;;42f48e24e524423fedb0;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;83;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;bokaofc;vovo_smith;128707318;20603b053a19a74b20a9;586;13:49:10;13:45;n tem jeito mas se liga e troca pro melhor kkkkkkkk;texto;NAO;1;NAO;1;;;53f15fa13c470d54859c;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;82;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;mineirodoacoes;vovo_smith;128707318;28295de9e1f2f5c3dd60;587;13:49:11;13:45;Tô curioso pra ver o que mais vai rolar hoje. Essa lista é só o começo?;texto;NAO;1;NAO;1;;;944c3044fd7f1a714f59;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;81;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;405f80d8e20e8211e899;588;13:49:11;13:45;'@mineirodoacoes subiu pro nível 1!;texto;NAO;1;NAO;1;;;c0529f39bca941a9ec8a;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;80;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;b303500ab8f1f9cb0fd6;589;13:50:15;13:50;faz logo algo mais q isso vovo smith ficou esperando pra ver o q vc consegue;texto;NAO;1;NAO;1;;;6457ad226c7b31bc52d6;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;79;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;cee0115b8d2d9dbbc1fc;590;13:50:29;13:50;"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";texto;SIM;13;SIM;1;;;bbe92d0a7ac2745ce1f9;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;78;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;reizeraX;vovo_smith;128707318;23180f11d801f62be338;591;13:51:02;13:50;Essa lista de jogos é insana! Qual deles você acha que vai ser o mais divertido?;texto;NAO;1;NAO;1;;;fac777f07d4a380beaa1;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;77;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Paulo0294;vovo_smith;128707318;1e46047d7db4eaaae1e4;592;13:51:20;13:50;pietromod vai dar um rolê no gta e nao deixa a galera só esperando faz logo;texto;NAO;1;NAO;1;;;85221c641a40f0d4d89c;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;76;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;bokaofc;vovo_smith;128707318;33ea0b36be773a38b973;593;13:52:50;13:50;ta maluco a diferença nem sente;texto;NAO;1;NAO;1;;;95cbedc5142bba4ecb16;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;75;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;fa2311bcdee4a353c0ab;594;13:52:51;13:50;'@bokaofc subiu pro nível 1!;texto;NAO;1;NAO;1;;;0b149d336943b3559042;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;74;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Norttz;vovo_smith;128707318;29b9d41d386ad51373aa;595;13:52:55;13:50;Tropa do vei broxa;texto;NAO;1;SIM;4;;;c829ef874c1a08d7c421;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;73;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;bokaofc;vovo_smith;128707318;506877bb20b4a64a6fa8;596;13:53:55;13:50;paga o seguro ja;texto;NAO;1;NAO;1;;;19326e2e7c6005552e5e;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;72;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;gwenzinha123;vovo_smith;128707318;8b63877a41159501f38a;597;13:54:46;13:50;chegando para fortalecer;texto;NAO;1;SIM;4;;;36d9d913aaf0795bcf07;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;71;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;gwenzinha123;vovo_smith;128707318;1e03ecb584e243a8bfd3;598;13:54:57;13:50;[emote:37232:PeepoClap];emotes;NAO;1;NAO;1;;;d5070e2ead5e5227e8c2;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;70;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Paulo0294;vovo_smith;128707318;e40fd3177343832ecd11;599;13:55:40;13:55;já tentou fazer pizza com leite de amendoim??;texto;NAO;1;NAO;1;;;f2401da0e5038b579fcb;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;69;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;0YourName;vovo_smith;128707318;50946e2b76025ecdb83e;600;13:57:06;13:55;pode nao que essa vibe ta na mao kkkkkkkk;texto;NAO;1;NAO;1;;;6cd5d6250472ac04f99c;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;68;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;SaciBionico;vovo_smith;128707318;0de808334732b90727d0;601;13:58:05;13:55;Que título insano, Vovô! Ansioso pra ver a bagunça!;texto;NAO;1;NAO;1;;;be82ae9141129ba980ae;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;67;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;GameProPC;vovo_smith;128707318;4fd79fe46e59887a96f1;602;13:58:09;13:55;kkkkkkkk vovo smith aqui e vai dar ruim;texto;NAO;1;NAO;1;;;d232d524b829163f4996;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;66;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;GameProPC;vovo_smith;128707318;c890cad5ffbc0e438852;603;13:59:31;13:55;bota aquele brocolis;texto;NAO;1;NAO;1;;;3b4678f2ea1fa4219532;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;65;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;CaramelaR4;vovo_smith;128707318;580668aa552efa557c3e;604;13:59:58;13:55;Essa variedade de jogos é demais! Qual o seu favorito?;texto;NAO;1;NAO;1;;;03a0bfb5302e58a7f814;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;64;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;2cd7f678d8328702ed57;605;14:00:42;14:00;vc jogou no modo pacifista?;texto;NAO;1;NAO;1;;;4e0a713772875c053c73;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;63;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;KanyCLT;vovo_smith;128707318;b191d226690c902bbc29;606;14:01:53;14:00;Tamo junto, Vovô! Bora pra mais uma live insana!;texto;NAO;1;NAO;1;;;5dd09c2c328247366d57;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;62;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;jackzera;vovo_smith;128707318;cf20ffffaaea7363e640;607;14:02:16;14:00;pinto todo o esquenta kkkkkkkk o fundador cessa de mander tensão e deixa a gente na fria;texto;NAO;1;NAO;1;;;b9c8306a56ce46a974be;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;61;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;kazzteles;vovo_smith;128707318;39f39cf49f6069fdf1f0;608;14:03:21;14:00;vou ver se ele resolve;texto;NAO;1;NAO;1;;;3c3fb013a724816a3adb;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;60;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;tropadosmendigos;vovo_smith;128707318;6580892229e98f1e125c;609;14:03:55;14:00;Slv vei, chegando pra ver a jogatina!;texto;NAO;1;NAO;1;;;fe19c3a0d4e0a16041a6;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;59;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;jackzera;vovo_smith;128707318;567311980d4dce1cbe3a;610;14:04:25;14:00;to sem wifi e nem nem nada;texto;NAO;1;NAO;1;;;8ee9f4ff090153b24a80;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;58;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Graiaaa;vovo_smith;128707318;6b094bd640a72e362493;611;14:05:56;14:05;Que loucura esse título, Vovô! Mal posso esperar!;texto;NAO;1;NAO;1;;;d68885b33570c5cfd42f;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;57;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;7912e185bdeebd36429c;612;14:06:00;14:05;"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";texto;SIM;11;SIM;1;;;b5be042149c081e6320a;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;56;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;rednaaw;vovo_smith;128707318;6904789aece89006a76f;613;14:06:41;14:05;vovo smith aqui ja viu que ele e so miragem kkkkkkk mais quem vai pagar a conta;texto;NAO;1;NAO;1;;;6bef4cf211262ba0ebc3;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;55;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;DarkziNGoD7;vovo_smith;128707318;e9051d4c7802f76c4732;614;14:07:54;14:05;fala a boa pra nos hj;texto;NAO;1;SIM;4;;;6401a17fab91726902a2;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;54;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;GameProPC;vovo_smith;128707318;46d4074f76103c5f6380;615;14:08:12;14:05;po teu gato ficou preso?;texto;NAO;1;NAO;1;;;7b4a739ca3211ee66da1;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;53;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;b346f10a8e71322beb53;616;14:09:17;14:05;to esperando meu cachorro sair da lavanderia;texto;NAO;1;NAO;1;;;983d788a3c35523f918e;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;52;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;megajogosstream;vovo_smith;128707318;a0b90d3e45aedfcf4093;617;14:10:28;14:10;ce ta passando o motor pra mim;texto;NAO;1;NAO;1;;;8c3d074b6a92aa344a90;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;51;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;CarolArtemis;vovo_smith;128707318;4ede22298e90add33ea0;618;14:10:40;14:10;cole a boa hj;texto;NAO;1;SIM;4;;;cecdbeb6b34a34833e9f;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;50;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Ziigraaa;vovo_smith;128707318;48a7ac8798f953700779;619;14:11:36;14:10;peter lmfao essa fala ele sempre faz ce nem liga o;texto;NAO;1;NAO;1;;;043a72c36320434e18a0;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;49;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;DoonkeyDK_Apoio;vovo_smith;128707318;0c277121f5adcf43d300;620;14:12:36;14:10;cheguei em, fala a boa pra nos vovo;texto;NAO;1;SIM;4;;;28f6caf0c04bb5d812e1;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;48;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Ziigraaa;vovo_smith;128707318;19f713ca5bfccfaec9ad;621;14:12:41;14:10;pa cima;texto;NAO;1;SIM;4;;;452209801e883422973f;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;47;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;85c0b014e5c2e0cfc430;622;14:13:44;14:10;gostava de um cafezinho;texto;NAO;1;NAO;1;;;1ecef0f4e85df395026c;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;46;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;bega24;vovo_smith;128707318;918426e7f500c0655245;623;14:14:28;14:10;bora q bora vei;texto;NAO;1;SIM;4;;;df35a7ec691e56b9fc39;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;45;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BOIKAJOGA;vovo_smith;128707318;a36b5e397c4c84c864d3;624;14:14:49;14:10;bolacha? isso ai tem controle de bomba ou so recheio de sono?;texto;NAO;1;NAO;1;;;35f1f1cb241db8dc2444;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;44;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;GameProPC;vovo_smith;128707318;b77634f3c7c7dd30d23e;625;14:15:54;14:15;kkkkkkkk;texto;NAO;1;SIM;6;;;4723013ec1489f2124e3;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;43;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;NicollasGamer;vovo_smith;128707318;1f74a289fd3af7cab89c;626;14:17:14;14:15;ta suave hj meu velho;texto;NAO;1;SIM;4;;;630c1d9765fa18480ca0;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;42;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BOIKAJOGA;vovo_smith;128707318;f6175ff59d3bacad0642;627;14:17:55;14:15;falou de nd vovo smith ja ta aqui pra rir;texto;NAO;1;NAO;1;;;45c861497524c3c6e51f;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;41;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;GameProPC;vovo_smith;128707318;c19082549925933e751e;628;14:18:48;14:15;o outro cara morreu de onde entao kkkkkkkk;texto;NAO;1;NAO;1;;;f6c5682df981b49c74bf;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;40;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Norttz;vovo_smith;128707318;14f7b53f40c1aa4de2cb;629;14:19:13;14:15;bora movimentar esse chat galera;texto;SIM;2;SIM;3;;;3cd0085a398533bb3ac2;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;39;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;jackzera;vovo_smith;128707318;fabf232686c97c84db67;630;14:19:51;14:15;deve ter algo mais nao so tiro e morte kkkkkkkk;texto;NAO;1;NAO;1;;;24ac9cf1a4cbbe491c3c;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;38;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;maniadedbv;vovo_smith;128707318;c07dc0afe9e01f039201;631;14:20:55;14:20;kkkkkkkkk;texto;NAO;1;NAO;1;;;dc9ba43be65404ba6c3d;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;37;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Radanbr20206;vovo_smith;128707318;bfc34332cfec606cbbaa;632;14:21:06;14:20;Vamos ajudar o vovo tropa, manda aquele sub;texto;NAO;1;SIM;4;;;54192dbce60f67b7dcdc;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;36;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;dc2cb05d0fea6a3f9bcc;633;14:21:07;14:20;"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";texto;SIM;8;SIM;1;;;3e5614b4e708f7446a60;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;35;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;RockyMod;vovo_smith;128707318;6d0bea81a15c94f98d8e;634;14:22:03;14:20;pior ainda que o pia nao de o tilt e o ruff td vaza agora;texto;NAO;1;NAO;1;;;2e6682c2c9402515d8df;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;34;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;RJ1REIS;vovo_smith;128707318;5dc379f180788f9d3fb7;635;14:22:58;14:20;fala meu faixa;texto;NAO;1;SIM;4;;;72517d0dc32088e1308a;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;33;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;jackzera;vovo_smith;128707318;bca363a130c9428c8e33;636;14:23:19;14:20;vovó smith zoa pq não tem fim desse drama kkkkkkkk;texto;NAO;1;NAO;1;;;35d6ab4e464534c0d0bc;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;32;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;299af3b82da03c2bed43;637;14:24:55;14:20;gente nao fala nada de rainha e pato e eu ainda preciso pagar conta de agua e achar meu celular de novo kkkkkkkk;texto;NAO;1;NAO;1;;;c422f2f7d50d145164ed;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;31;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MIBRFOREVER;vovo_smith;128707318;2aaeb23c3603ab31a113;638;14:25:36;14:25;Com tantos jogos assim, qual vai ser o primeiro?;texto;NAO;1;NAO;1;;;507b80b50a800d599c95;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;30;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MIBRFOREVER;vovo_smith;128707318;3332e8417f7539b6150e;639;14:25:44;14:25;[emote:4055795:GnomeDisco];emotes;NAO;1;SIM;2;;;5d3e9995bbab56c59b87;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;29;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;jackzera;vovo_smith;128707318;dc8aaad7bf743e4975fd;640;14:26:00;14:25;longe pra um caralho? ai vai ser tarde pra comprar pao;texto;NAO;1;NAO;1;;;8f66210dee2d9603a4e9;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;28;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;dydha;vovo_smith;128707318;fc9fc70b7b6a86d88e7b;641;14:27:05;14:25;pior caca de loot tmb e mole ainda mas o pz me aguenta;texto;NAO;1;NAO;1;;;8b06e8b2ed31b5136f0e;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;27;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;9055c6636b21202f83b3;642;14:27:06;14:25;'@dydha subiu pro nível 1!;texto;NAO;1;NAO;1;;;3da4ae0be6f33da87cc1;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;26;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;fandojeffin;vovo_smith;128707318;bf240a2c545c0fe44728;643;14:27:45;14:25;eai vovo;texto;NAO;1;SIM;4;;;7f5ca39d03282d4fa8c3;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;25;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;GameProPC;vovo_smith;128707318;a87713479d1ab683c627;644;14:28:25;14:25;pessoa ta fazendo isso em cadeia mas a saga fica so um lance ruim sem graça;texto;NAO;1;NAO;1;;;c522f490ad24fc85b0b3;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;24;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;jackzera;vovo_smith;128707318;87bc1e25db2969373403;645;14:29:31;14:25;vovo smith ta vendo o proximo update do fifa??;texto;NAO;1;NAO;1;;;51f4f67941b3bb7d1fb8;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;23;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;brasil_streamers;vovo_smith;128707318;1383ca2dfaa7cd028ef3;646;14:29:48;14:25;Essa live vai ser doida com essa lista!;texto;NAO;1;NAO;1;;;4128eb71a70d5e016114;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;22;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;kazzteles;vovo_smith;128707318;f01605d30df114350ca6;647;14:30:28;14:30;pato isso tá pra nadar ou sei lá;texto;NAO;1;NAO;1;;;721e662e867ffc7e6025;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;21;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Kleber_SF;vovo_smith;128707318;1cc0edce05dd1144666f;648;14:31:39;14:30;ah sim o susto da peste mas o pz nao faz nada kkk galera;texto;NAO;1;NAO;1;;;404a927c1329de66062c;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;20;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Graiaaa;vovo_smith;128707318;48f5345349e41527d8c1;649;14:32:09;14:30;fala velho;texto;NAO;1;SIM;4;;;3bb3ee287257da5e6699;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;19;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Graiaaa;vovo_smith;128707318;9dbc5098c5654d815b32;650;14:32:21;14:30;[emote:4147892:PatrickBoo];emotes;NAO;1;NAO;1;;;968dd3ae6e4001159a0b;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;18;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Cacafpss1;vovo_smith;128707318;fe675a9f88794b68d4e3;651;14:32:51;14:30;rs so quem aguenta;texto;NAO;1;NAO;1;;;a64b0a5d52e303bd5f00;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;17;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;f3yh;vovo_smith;128707318;fec898dae41488773b88;652;14:33:51;14:30;k agiu??;texto;NAO;1;NAO;1;;;65c5906f36fe2bf3fbce;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;16;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;2114777afbc38ea68353;653;14:34:23;14:30;"✅ COMO PARTICIPAR
+
+Para participar do sorteio, é necessário cumprir todos os requisitos:
+
+🎮 Seguir o canal na Kick.
+📸 Seguir o Instagram oficial.
+🔴 Participar e interagir nas lives.
+🔑 Participar das chamadas de palavras-chave durante as lives.
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";texto;SIM;4;SIM;1;;;de58081e2776f22c26ae;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;15;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;junninhofuthyper;vovo_smith;128707318;b7d7a4d0b1b65f9166d9;654;14:34:23;14:30;!sorteio;comando;NAO;1;SIM;4;;;82c03a0d340376c7520a;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;14;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;f3yh;vovo_smith;128707318;ba00c9cb3e28f969508d;655;14:35:00;14:35;so se eu fosse teu irmao kkkk;texto;NAO;1;NAO;1;;;d2e4befc4ee69492b7bf;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;13;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;f7991e12b65cf7027197;656;14:35:29;14:35;"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";texto;SIM;13;SIM;1;;;bbe92d0a7ac2745ce1f9;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;12;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Neto_Sniper;vovo_smith;128707318;5d78c7054716d5169f6a;657;14:36:02;14:35;kkkkkkkk esse msm;texto;NAO;1;NAO;1;;;c59b735ae05be849f93e;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;11;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Kleber_SF;vovo_smith;128707318;743cd71c1f2edc249a7d;658;14:36:28;14:35;Tropa do vovo;texto;NAO;1;SIM;4;;;16a733e64a8a2ca53039;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;10;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Kleber_SF;vovo_smith;128707318;ef6f5be2d7247b258a77;659;14:37:19;14:35;se quiser o carro pegar hein vovo;texto;NAO;1;NAO;1;;;16aeabe423991c01a580;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;9;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;brad_gamer;vovo_smith;128707318;941254c81f5a3bfeb5f9;660;14:38:25;14:35;minha mae vai me mandar balde kkkkkkkk;texto;NAO;1;NAO;1;;;1ffdedb9cfd88bdb6866;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;8;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;FabioGeovani;vovo_smith;128707318;6c304cf9e3ffc03ed240;661;14:39:14;14:35;fala cmg vei safado kkkkkkkkkk;texto;NAO;1;SIM;4;;;a67f3cff942e746f2ea7;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;7;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;MiinaExplosiva;vovo_smith;128707318;29c9ac8cd358ab86def0;662;14:39:41;14:35;vc ja fez test drive de teleferico?;texto;NAO;1;NAO;1;;;d489fdb5b6469658fb3c;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;6;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;jackzera;vovo_smith;128707318;960e18e80b3c2d3bae18;663;14:41:00;14:40;so mais um hype n tem jeito pra isso;texto;NAO;1;NAO;1;;;5ea50f8fbe8ba7bb16b2;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;5;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Salomaaoo;vovo_smith;128707318;05f051dfc323e20e8d4b;664;14:41:12;14:40;bora meu povo compartihar a live do vovo;texto;NAO;1;SIM;4;;;77276e7a9eb67e2ddf9c;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;4;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;Salomaaoo;vovo_smith;128707318;8b72c64f45929b4b35d7;665;14:41:22;14:40;[emote:4147900:catKISS];emotes;NAO;1;NAO;1;;;e8f947d2eb0c610020c9;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;3;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;brad_gamer;vovo_smith;128707318;bd657f39eff6d3bc5db8;666;14:42:04;14:40;faz logo isso;texto;NAO;1;NAO;1;;;8f32019cf80a9ae268e7;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;2;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;xPROFESSOR;vovo_smith;128707318;9b334ff820bedf21dc99;667;14:43:22;14:40;!instagram;comando;NAO;1;SIM;4;;;596c126f54c80ac9da0a;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;1;INDEFINIDO;INDEFINIDO;INDEFINIDO
+kick;BotRix;vovo_smith;128707318;11ca2566a6909575366b;668;14:43:22;14:40;Me siga lá https://www.instagram.com/vovosmithrp;texto;SIM;5;SIM;1;;;0db29097e7a1ee1e37eb;2026-09-23T11:42:00+00:00;;display_only;partial_or_unverified;;;0;INDEFINIDO;INDEFINIDO;INDEFINIDO

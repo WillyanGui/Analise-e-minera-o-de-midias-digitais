@@ -1,0 +1,8 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;giovanilol;jukes;133901267;2026-10-23T20:26:00+00:00;2026-10-24T01:02:30+00:00;3;21:01:10;21:01:29;1;9;1;SIM;partial_or_unverified
+kick;digolhos;jukes;133901267;2026-10-23T20:26:00+00:00;2026-10-24T01:02:30+00:00;1;21:01:14;21:01:14;3;3;1;NAO;partial_or_unverified
+kick;pablocazeca;jukes;133901267;2026-10-23T20:26:00+00:00;2026-10-24T01:02:30+00:00;1;21:01:15;21:01:15;4;4;1;NAO;partial_or_unverified
+kick;SrPxt0;jukes;133901267;2026-10-23T20:26:00+00:00;2026-10-24T01:02:30+00:00;1;21:01:18;21:01:18;5;5;1;NAO;partial_or_unverified
+kick;Blazinhellhound;jukes;133901267;2026-10-23T20:26:00+00:00;2026-10-24T01:02:30+00:00;2;21:01:21;21:01:26;6;7;1;SIM;partial_or_unverified
+kick;VicksuCris;jukes;133901267;2026-10-23T20:26:00+00:00;2026-10-24T01:02:30+00:00;1;21:01:28;21:01:28;8;8;1;NAO;partial_or_unverified
+kick;iHAZEEHZ;jukes;133901267;2026-10-23T20:26:00+00:00;2026-10-24T01:02:30+00:00;1;21:02:27;21:02:27;10;10;1;NAO;partial_or_unverified

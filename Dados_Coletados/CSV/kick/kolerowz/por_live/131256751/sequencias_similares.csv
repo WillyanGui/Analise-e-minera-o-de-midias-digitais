@@ -1,0 +1,8 @@
+﻿plataforma;usuario;canal;id_live;id_ancora;id_seguinte;tipo_comparacao;similaridade;distancia_mensagens_usuario;mensagens_intercaladas_chat;horario_ancora;horario_seguinte;frase_ancora;frase_seguinte;cobertura_chat
+kick;ItsRandal;kolerowz;131256751;76736427b62ddf569925;0b607b4534eca1a07455;igual;1.0;5;4;18:56:30;19:02:34;[emote:5748063:collectiblesFIRE];[emote:5748063:collectiblesFIRE];complete_reported_total
+kick;ItsRandal;kolerowz;131256751;aada28892a089b9fd06a;d1e3c845bc22c709b9c3;igual;1.0;3;2;18:56:30;18:56:31;[emote:5748029:collectiblesOneGuy];[emote:5748029:collectiblesOneGuy];complete_reported_total
+kick;ItsRandal;kolerowz;131256751;e4b028c8cad8d877bd51;81a310fe912219ab5157;igual;1.0;3;2;18:56:31;19:02:34;[emote:37243:gachiGASM];[emote:37243:gachiGASM];complete_reported_total
+kick;ItsRandal;kolerowz;131256751;e4b028c8cad8d877bd51;f7881c4f8557534e245c;igual;1.0;4;3;18:56:31;19:02:34;[emote:37243:gachiGASM];[emote:37243:gachiGASM];complete_reported_total
+kick;ItsRandal;kolerowz;131256751;d1e3c845bc22c709b9c3;8d89f1df0678fb8ec385;igual;1.0;4;3;18:56:31;19:02:34;[emote:5748029:collectiblesOneGuy];[emote:5748029:collectiblesOneGuy];complete_reported_total
+kick;ItsRandal;kolerowz;131256751;0b607b4534eca1a07455;b4cf791449291de24b81;igual;1.0;4;3;19:02:34;19:02:34;[emote:5748063:collectiblesFIRE];[emote:5748063:collectiblesFIRE];complete_reported_total
+kick;ItsRandal;kolerowz;131256751;81a310fe912219ab5157;f7881c4f8557534e245c;igual;1.0;1;0;19:02:34;19:02:34;[emote:37243:gachiGASM];[emote:37243:gachiGASM];complete_reported_total

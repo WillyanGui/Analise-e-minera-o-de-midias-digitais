@@ -1,0 +1,10 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;DannyGyn21;skygamessg;126917732;2026-09-12T11:22:00+00:00;2026-09-12T13:27:00+00:00;11;07:25:25;07:31:53;1;14;2;NAO;complete_reported_total
+kick;KickBot;skygamessg;126917732;2026-09-12T11:22:00+00:00;2026-09-12T13:27:00+00:00;6;07:28:44;09:04:32;6;105;6;SIM;complete_reported_total
+kick;Dr4GON_NOIA;skygamessg;126917732;2026-09-12T11:22:00+00:00;2026-09-12T13:27:00+00:00;2;07:29:55;07:31:23;7;11;2;NAO;complete_reported_total
+kick;Al3xz4nd3r;skygamessg;126917732;2026-09-12T11:22:00+00:00;2026-09-12T13:27:00+00:00;3;07:35:23;07:37:07;15;18;1;NAO;complete_reported_total
+kick;Veteraan;skygamessg;126917732;2026-09-12T11:22:00+00:00;2026-09-12T13:27:00+00:00;33;07:39:09;09:09:41;19;111;6;SIM;complete_reported_total
+kick;BotRix;skygamessg;126917732;2026-09-12T11:22:00+00:00;2026-09-12T13:27:00+00:00;6;07:42:01;09:12:00;25;113;6;SIM;complete_reported_total
+kick;Kleberszz;skygamessg;126917732;2026-09-12T11:22:00+00:00;2026-09-12T13:27:00+00:00;2;07:43:36;07:43:36;26;27;1;NAO;complete_reported_total
+kick;th3bl4ckcl0wn;skygamessg;126917732;2026-09-12T11:22:00+00:00;2026-09-12T13:27:00+00:00;7;07:44:09;09:10:02;28;112;4;NAO;complete_reported_total
+kick;Arezitha;skygamessg;126917732;2026-09-12T11:22:00+00:00;2026-09-12T13:27:00+00:00;43;08:29:08;08:52:28;35;83;6;SIM;complete_reported_total

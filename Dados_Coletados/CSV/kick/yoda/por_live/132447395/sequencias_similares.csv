@@ -1,0 +1,4 @@
+﻿plataforma;usuario;canal;id_live;id_ancora;id_seguinte;tipo_comparacao;similaridade;distancia_mensagens_usuario;mensagens_intercaladas_chat;horario_ancora;horario_seguinte;frase_ancora;frase_seguinte;cobertura_chat
+kick;GardenalJunglerr;yoda;132447395;78690eff33e961d9ad7c;4412a1d5aedb5f647eed;igual;1.0;1;2;15:40:07;15:40:14;[emote:37234:Prayge];[emote:37234:Prayge];partial_or_unverified
+kick;GardenalJunglerr;yoda;132447395;78690eff33e961d9ad7c;0307da1e83fec306be25;igual;1.0;2;3;15:40:07;15:40:20;[emote:37234:Prayge];[emote:37234:Prayge];partial_or_unverified
+kick;GardenalJunglerr;yoda;132447395;4412a1d5aedb5f647eed;0307da1e83fec306be25;igual;1.0;1;0;15:40:14;15:40:20;[emote:37234:Prayge];[emote:37234:Prayge];partial_or_unverified

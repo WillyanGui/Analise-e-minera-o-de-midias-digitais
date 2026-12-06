@@ -1,0 +1,41 @@
+﻿plataforma;usuario;canal;id_live;id_ancora;id_seguinte;tipo_comparacao;similaridade;distancia_mensagens_usuario;mensagens_intercaladas_chat;horario_ancora;horario_seguinte;frase_ancora;frase_seguinte;cobertura_chat
+kick;LouiseVillany;skygamessg;125693761;e36deb55a398997d2e57;742f893fad2c979da46c;igual;1.0;1;0;20:09:51;20:09:52;[emote:39402:Flowie];[emote:39402:Flowie];complete_reported_total
+kick;LouiseVillany;skygamessg;125693761;74169ba871cae2a19c9f;78b7e296d15a66093169;igual;1.0;4;57;20:25:11;20:53:45;!spin;!spin;complete_reported_total
+kick;LouiseVillany;skygamessg;125693761;81558a6ae6004d07e696;d7d72634dc58fcf0475a;igual;1.0;1;0;20:51:15;20:51:16;[emote:5748083:collectiblespeepoFAT];[emote:5748083:collectiblespeepoFAT];complete_reported_total
+kick;LouiseVillany;skygamessg;125693761;38f0e9fa2c095131811e;ca1d5ea9ff77997c865b;igual;1.0;1;0;21:16:22;21:16:23;[emote:39402:Flowie];[emote:39402:Flowie];complete_reported_total
+kick;LouiseVillany;skygamessg;125693761;f1ef8e6c8141e4b1beac;f7938e3977bc73ff774f;igual;1.0;1;0;21:16:44;21:16:45;[emote:6047236:skygamessglove];[emote:6047236:skygamessglove];complete_reported_total
+kick;LouiseVillany;skygamessg;125693761;f1ef8e6c8141e4b1beac;bf658c57be791f6014e5;igual;1.0;2;1;21:16:44;21:16:46;[emote:6047236:skygamessglove];[emote:6047236:skygamessglove];complete_reported_total
+kick;LouiseVillany;skygamessg;125693761;f7938e3977bc73ff774f;bf658c57be791f6014e5;igual;1.0;1;0;21:16:45;21:16:46;[emote:6047236:skygamessglove];[emote:6047236:skygamessglove];complete_reported_total
+kick;LouiseVillany;skygamessg;125693761;5baa5c14d6cbd0801075;3d3318fa39d6cf1cf55f;igual;1.0;1;0;23:25:30;23:25:33;[emote:5977978:louisevillanyemote01];[emote:5977978:louisevillanyemote01];complete_reported_total
+kick;LouiseVillany;skygamessg;125693761;5baa5c14d6cbd0801075;377659e5d9438a62da6d;igual;1.0;2;1;23:25:30;23:25:35;[emote:5977978:louisevillanyemote01];[emote:5977978:louisevillanyemote01];complete_reported_total
+kick;LouiseVillany;skygamessg;125693761;3d3318fa39d6cf1cf55f;377659e5d9438a62da6d;igual;1.0;1;0;23:25:33;23:25:35;[emote:5977978:louisevillanyemote01];[emote:5977978:louisevillanyemote01];complete_reported_total
+kick;KickBot;skygamessg;125693761;b1bfe7eb790b358ffc36;29a9ae46e34d3aa2d4c7;igual;1.0;1;0;20:25:38;20:25:43;'@LouiseVillany acabou de presentear com 1 tênis!;'@LouiseVillany acabou de presentear com 1 tênis!;complete_reported_total
+kick;KickBot;skygamessg;125693761;b1bfe7eb790b358ffc36;b1a1a4304d8c28f10a5a;igual;1.0;2;1;20:25:38;20:25:46;'@LouiseVillany acabou de presentear com 1 tênis!;'@LouiseVillany acabou de presentear com 1 tênis!;complete_reported_total
+kick;KickBot;skygamessg;125693761;b1bfe7eb790b358ffc36;c8c2f31677b2e758b375;igual;1.0;3;2;20:25:38;20:25:50;'@LouiseVillany acabou de presentear com 1 tênis!;'@LouiseVillany acabou de presentear com 1 tênis!;complete_reported_total
+kick;KickBot;skygamessg;125693761;b1bfe7eb790b358ffc36;42b3390eff5b5c2d404d;igual;1.0;4;3;20:25:38;20:25:53;'@LouiseVillany acabou de presentear com 1 tênis!;'@LouiseVillany acabou de presentear com 1 tênis!;complete_reported_total
+kick;KickBot;skygamessg;125693761;29a9ae46e34d3aa2d4c7;b1a1a4304d8c28f10a5a;igual;1.0;1;0;20:25:43;20:25:46;'@LouiseVillany acabou de presentear com 1 tênis!;'@LouiseVillany acabou de presentear com 1 tênis!;complete_reported_total
+kick;KickBot;skygamessg;125693761;29a9ae46e34d3aa2d4c7;c8c2f31677b2e758b375;igual;1.0;2;1;20:25:43;20:25:50;'@LouiseVillany acabou de presentear com 1 tênis!;'@LouiseVillany acabou de presentear com 1 tênis!;complete_reported_total
+kick;KickBot;skygamessg;125693761;29a9ae46e34d3aa2d4c7;42b3390eff5b5c2d404d;igual;1.0;3;2;20:25:43;20:25:53;'@LouiseVillany acabou de presentear com 1 tênis!;'@LouiseVillany acabou de presentear com 1 tênis!;complete_reported_total
+kick;KickBot;skygamessg;125693761;b1a1a4304d8c28f10a5a;c8c2f31677b2e758b375;igual;1.0;1;0;20:25:46;20:25:50;'@LouiseVillany acabou de presentear com 1 tênis!;'@LouiseVillany acabou de presentear com 1 tênis!;complete_reported_total
+kick;KickBot;skygamessg;125693761;b1a1a4304d8c28f10a5a;42b3390eff5b5c2d404d;igual;1.0;2;1;20:25:46;20:25:53;'@LouiseVillany acabou de presentear com 1 tênis!;'@LouiseVillany acabou de presentear com 1 tênis!;complete_reported_total
+kick;KickBot;skygamessg;125693761;c8c2f31677b2e758b375;42b3390eff5b5c2d404d;igual;1.0;1;0;20:25:50;20:25:53;'@LouiseVillany acabou de presentear com 1 tênis!;'@LouiseVillany acabou de presentear com 1 tênis!;complete_reported_total
+kick;KickBot;skygamessg;125693761;72cc43e2116e676c6984;76d578ed6325cab42e14;igual;1.0;2;62;20:48:29;21:07:40;🔥 Chat tá tímido hoje ou é impressão minha?;🔥 Chat tá tímido hoje ou é impressão minha?;complete_reported_total
+kick;KickBot;skygamessg;125693761;6255053cb24b60f88025;93b8be50e5049fd6a28a;igual;1.0;3;86;20:55:42;21:23:56;🚀 Quem chegou agora já chega deixando o follow 👀;🚀 Quem chegou agora já chega deixando o follow 👀;complete_reported_total
+kick;KickBot;skygamessg;125693761;76d578ed6325cab42e14;0644fff21577dd1a0cc2;igual;1.0;5;70;21:07:40;21:35:52;🔥 Chat tá tímido hoje ou é impressão minha?;🔥 Chat tá tímido hoje ou é impressão minha?;complete_reported_total
+kick;KickBot;skygamessg;125693761;93b8be50e5049fd6a28a;5b739c2c1f2b5c28ae70;igual;1.0;5;34;21:23:56;22:35:46;🚀 Quem chegou agora já chega deixando o follow 👀;🚀 Quem chegou agora já chega deixando o follow 👀;complete_reported_total
+kick;Kel_Cyber;skygamessg;125693761;07edf0a0a009933e064e;8f31c1f0e90311be565a;igual;1.0;1;0;20:14:59;20:14:59;[emote:5797857:malevolamelIUPI];[emote:5797857:malevolamelIUPI];complete_reported_total
+kick;Kel_Cyber;skygamessg;125693761;a40d564cc6428a499529;66c68ce405ce438ce5ad;igual;1.0;3;91;20:15:28;21:02:59;!spin;!spin;complete_reported_total
+kick;Kel_Cyber;skygamessg;125693761;a40d564cc6428a499529;2bb8194702f5db2900de;igual;1.0;4;142;20:15:28;21:17:24;!spin;!spin;complete_reported_total
+kick;Kel_Cyber;skygamessg;125693761;2543bb7095dc7bf14626;0bdba349d932606e36d0;igual;1.0;1;0;21:01:57;21:01:57;[emote:4017020:mad-danielAliceDance];[emote:4017020:mad-danielAliceDance];complete_reported_total
+kick;Kel_Cyber;skygamessg;125693761;66c68ce405ce438ce5ad;2bb8194702f5db2900de;igual;1.0;1;50;21:02:59;21:17:24;!spin;!spin;complete_reported_total
+kick;Kel_Cyber;skygamessg;125693761;66c68ce405ce438ce5ad;25b2d2fb9f754c38c9ad;igual;1.0;3;90;21:02:59;22:15:09;!spin;!spin;complete_reported_total
+kick;Kel_Cyber;skygamessg;125693761;66c68ce405ce438ce5ad;b377609f9850403111d3;igual;1.0;4;108;21:02:59;23:02:42;!spin;!spin;complete_reported_total
+kick;Kel_Cyber;skygamessg;125693761;2bb8194702f5db2900de;25b2d2fb9f754c38c9ad;igual;1.0;2;39;21:17:24;22:15:09;!spin;!spin;complete_reported_total
+kick;Kel_Cyber;skygamessg;125693761;2bb8194702f5db2900de;b377609f9850403111d3;igual;1.0;3;57;21:17:24;23:02:42;!spin;!spin;complete_reported_total
+kick;Kel_Cyber;skygamessg;125693761;25b2d2fb9f754c38c9ad;b377609f9850403111d3;igual;1.0;1;17;22:15:09;23:02:42;!spin;!spin;complete_reported_total
+kick;imkingoo;skygamessg;125693761;2304111d634f65728141;2228d70e5e31f26c86a3;igual;1.0;4;3;20:44:39;20:45:15;[emote:5748026:collectiblesuuh];[emote:5748026:collectiblesuuh];complete_reported_total
+kick;imkingoo;skygamessg;125693761;2ee2c7ffb12bbc7080e7;af66b6899b37b2a48c4d;igual;1.0;3;7;20:53:43;20:54:53;[emote:5748026:collectiblesuuh];[emote:5748026:collectiblesuuh];complete_reported_total
+kick;imkingoo;skygamessg;125693761;68d4740723e1da2dee95;dbf38b04e669168a7656;igual;1.0;1;10;21:02:26;21:07:12;[emote:5747868:collectiblesFeelsDankMan];[emote:5747868:collectiblesFeelsDankMan];complete_reported_total
+kick;BotRix;skygamessg;125693761;21bc0a1a40e76064ab0e;8aa7c848cec855869a1c;parecida;0.989;3;101;20:54:07;21:30:46;Resultado: 22 | Ah não, @imkingoo! Tenta de novo, na próxima vai! 😔 Você perdeu 100 pontos.;Resultado: 20 | Ah não, @imkingoo! Tenta de novo, na próxima vai! 😔 Você perdeu 100 pontos.;complete_reported_total
+kick;Arezitha;skygamessg;125693761;31064f0f7c8863a2c043;41da1b61536a7bc13700;igual;1.0;4;11;21:06:28;21:08:47;[emote:5747963:collectiblesLUL];[emote:5747963:collectiblesLUL];complete_reported_total
+kick;Jonnyquestsupreme;skygamessg;125693761;ad11b5ccc4d08cb4f69c;04817f637f080abfe5d6;igual;1.0;4;34;21:26:00;22:51:17;[emote:5748119:collectiblespeepoWave];[emote:5748119:collectiblespeepoWave];complete_reported_total

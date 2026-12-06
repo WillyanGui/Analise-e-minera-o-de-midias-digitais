@@ -1,0 +1,6 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;RafikRP;vovo_smith;117618787;2026-07-15T23:02:00+00:00;2026-07-15T23:12:30+00:00;6;19:02:09;19:02:21;1;7;1;NAO;complete_reported_total
+kick;vovo_smith;vovo_smith;117618787;2026-07-15T23:02:00+00:00;2026-07-15T23:12:30+00:00;2;19:02:18;19:07:23;4;10;2;NAO;complete_reported_total
+kick;Jamesbondrp;vovo_smith;117618787;2026-07-15T23:02:00+00:00;2026-07-15T23:12:30+00:00;1;19:02:49;19:02:49;8;8;1;NAO;complete_reported_total
+kick;jedaizera;vovo_smith;117618787;2026-07-15T23:02:00+00:00;2026-07-15T23:12:30+00:00;1;19:05:11;19:05:11;9;9;1;NAO;complete_reported_total
+kick;AKDOFLAMENGO2;vovo_smith;117618787;2026-07-15T23:02:00+00:00;2026-07-15T23:12:30+00:00;1;19:09:26;19:09:26;11;11;1;NAO;complete_reported_total

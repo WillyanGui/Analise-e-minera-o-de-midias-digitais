@@ -1,0 +1,2 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;leonansantosdasilva123456;kolerowz;125962761;2026-09-06T15:51:30+00:00;2026-09-06T20:32:00+00:00;2;13:11:10;13:11:24;1;2;1;NAO;complete_reported_total

@@ -1,0 +1,3 @@
+﻿plataforma;usuario;canal;id_live;id_ancora;id_seguinte;tipo_comparacao;similaridade;distancia_mensagens_usuario;mensagens_intercaladas_chat;horario_ancora;horario_seguinte;frase_ancora;frase_seguinte;cobertura_chat
+kick;pandush;kolerowz;128382467;b1d0f836ec57cb366c5f;693cf3330124e2f158ae;parecida;0.9041;3;58;06:13:53;06:17:26;chinês não fala inglês mas joga bem;chinês não fala inglês mas joga melhor;partial_or_unverified
+kick;906k;kolerowz;128382467;b22cd0e52685809e743a;3cd8aab6ccbbdbeb4f9c;parecida;0.9032;4;83;06:52:35;06:57:19;alguém dá um mapa pro streamer;alguém dá um casaco pro streamer;partial_or_unverified

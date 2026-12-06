@@ -1,0 +1,21 @@
+﻿plataforma;usuario;canal;id_live;id_mensagem;ordem_cronologica;horario_exibido;janela_5min;conteudo;tipo_mensagem;repetiu_na_mesma_live;ocorrencias_usuario_na_live;texto_repetido_no_chat_da_live;usuarios_com_mesmo_texto_na_live;repetiu_em_outras_lives;ocorrencias_usuario_total;id_frase;inicio_live_utc;data_completa_mensagem_utc;timestamp_status;cobertura_chat;badges;emotes;ordem_fonte;periodo_7d;periodo_30d;periodo_90d
+twitch;dszaa0;gaules;318677786229;5384104ec817b972eb7d;1;23:13:25;23:10;"!loja
+";comando;NAO;1;NAO;1;;;5477d10a940937a50da9;2026-08-11T04:17:51+00:00;;display_only;partial_or_unverified;;;9;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;StreamElements;gaules;318677786229;5ccb606fbdd37a5db966;2;23:13:26;23:10;"'@dszaa0 dszaa0 https://streamelements.com/gaules/store Redes Sociais da Loja, fique por dentro de tudo!
+";texto;NAO;1;NAO;1;;;ec3568c39ae1a7feacb2;2026-08-11T04:17:51+00:00;;display_only;partial_or_unverified;Moderator;;8;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318677786229;1d5a5a7c5fd4a01ad6c2;3;23:13:45;23:10;"COMUNIDADE OFICIAL AGON BY AOC! Entre no Discord: https://discord.gg/agon
+";texto;NAO;1;NAO;1;;;37edcc9ee01d79af0c85;2026-08-11T04:17:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;gamesedooo;gaules;318677786229;9fd9f95c17c028a0cc5a;4;23:27:12;23:25;"[emote:VoHiYo]
+";emotes;NAO;1;NAO;1;;;68d45589a17af6d580e7;2026-08-11T04:17:51+00:00;;display_only;partial_or_unverified;;VoHiYo;6;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318677786229;dcb50473100f2403c284;5;23:27:12;23:25;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;;;557401aef1b42bdfa8f0;2026-08-11T04:17:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;gamesedooo;gaules;318677786229;c4e45f76c46d3f041671;6;23:28:04;23:25;"[emote:HeyGuys]
+";emotes;NAO;1;NAO;1;;;99e35225ce5088d6d589;2026-08-11T04:17:51+00:00;;display_only;partial_or_unverified;;HeyGuys;4;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318677786229;787f504f3f2a1d5604f9;7;23:28:04;23:25;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;NAO;1;NAO;1;;;7be08941a3d02b4b6363;2026-08-11T04:17:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Rowzigrus;gaules;318677786229;125aeec005708b97f558;8;23:28:15;23:25;"'@gamesedooo [emote:mynluvsxHi]
+";texto;NAO;1;NAO;1;;;b3a355c286ed645093f7;2026-08-11T04:17:51+00:00;;display_only;partial_or_unverified;Moderator;mynluvsxHi;2;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318677786229;8e3d1eb72b97ff07b99f;9;23:28:15;23:25;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;NAO;1;NAO;1;;;9dbeef4c89a1dfad0478;2026-08-11T04:17:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318677786229;93ac35c8881c245770a1;10;23:28:15;23:25;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;NAO;1;NAO;1;;;c2c284de4ffdf7bd8e70;2026-08-11T04:17:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;INDEFINIDO;INDEFINIDO;INDEFINIDO

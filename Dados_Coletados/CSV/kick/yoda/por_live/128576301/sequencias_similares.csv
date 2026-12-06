@@ -1,0 +1,11 @@
+﻿plataforma;usuario;canal;id_live;id_ancora;id_seguinte;tipo_comparacao;similaridade;distancia_mensagens_usuario;mensagens_intercaladas_chat;horario_ancora;horario_seguinte;frase_ancora;frase_seguinte;cobertura_chat
+kick;Petruscio;yoda;128576301;073769c594a19e1f6eb1;c342ea5f7258b9daa68f;igual;1.0;1;0;20:17:29;20:17:31;stripp;stripp;partial_or_unverified
+kick;Petruscio;yoda;128576301;073769c594a19e1f6eb1;ece3460fa0b4d3e9be9a;igual;1.0;2;1;20:17:29;20:17:37;stripp;stripp;partial_or_unverified
+kick;Petruscio;yoda;128576301;073769c594a19e1f6eb1;ff60543ace19fd19290b;igual;1.0;3;2;20:17:29;20:17:46;stripp;stripp;partial_or_unverified
+kick;Petruscio;yoda;128576301;073769c594a19e1f6eb1;6e41b0f7c286eab2cd63;igual;1.0;4;3;20:17:29;20:17:52;stripp;stripp;partial_or_unverified
+kick;Petruscio;yoda;128576301;c342ea5f7258b9daa68f;ece3460fa0b4d3e9be9a;igual;1.0;1;0;20:17:31;20:17:37;stripp;stripp;partial_or_unverified
+kick;Petruscio;yoda;128576301;c342ea5f7258b9daa68f;ff60543ace19fd19290b;igual;1.0;2;1;20:17:31;20:17:46;stripp;stripp;partial_or_unverified
+kick;Petruscio;yoda;128576301;c342ea5f7258b9daa68f;6e41b0f7c286eab2cd63;igual;1.0;3;2;20:17:31;20:17:52;stripp;stripp;partial_or_unverified
+kick;Petruscio;yoda;128576301;ece3460fa0b4d3e9be9a;ff60543ace19fd19290b;igual;1.0;1;0;20:17:37;20:17:46;stripp;stripp;partial_or_unverified
+kick;Petruscio;yoda;128576301;ece3460fa0b4d3e9be9a;6e41b0f7c286eab2cd63;igual;1.0;2;1;20:17:37;20:17:52;stripp;stripp;partial_or_unverified
+kick;Petruscio;yoda;128576301;ff60543ace19fd19290b;6e41b0f7c286eab2cd63;igual;1.0;1;0;20:17:46;20:17:52;stripp;stripp;partial_or_unverified

@@ -1,0 +1,15 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;Survivor_DC;skygamessg;129977113;2026-10-01T01:16:30+00:00;2026-10-01T03:24:00+00:00;2;21:22:31;21:23:13;1;4;1;NAO;complete_reported_total
+kick;imkingoo;skygamessg;129977113;2026-10-01T01:16:30+00:00;2026-10-01T03:24:00+00:00;18;21:22:39;22:25:08;2;49;6;NAO;complete_reported_total
+kick;RAFATEKKEN;skygamessg;129977113;2026-10-01T01:16:30+00:00;2026-10-01T03:24:00+00:00;6;21:26:53;21:33:41;8;23;2;SIM;complete_reported_total
+kick;BotRix;skygamessg;129977113;2026-10-01T01:16:30+00:00;2026-10-01T03:24:00+00:00;5;21:27:06;23:17:06;12;89;5;SIM;complete_reported_total
+kick;Melinhaa;skygamessg;129977113;2026-10-01T01:16:30+00:00;2026-10-01T03:24:00+00:00;2;21:41:47;21:41:47;24;25;1;SIM;complete_reported_total
+kick;Dollface_Amordepessoa;skygamessg;129977113;2026-10-01T01:16:30+00:00;2026-10-01T03:24:00+00:00;5;21:47:53;21:55:52;26;35;3;NAO;complete_reported_total
+kick;LouiseVillany;skygamessg;129977113;2026-10-01T01:16:30+00:00;2026-10-01T03:24:00+00:00;25;21:52:03;22:54:03;27;77;4;SIM;complete_reported_total
+kick;donadomorro;skygamessg;129977113;2026-10-01T01:16:30+00:00;2026-10-01T03:24:00+00:00;4;22:07:14;22:07:41;36;39;1;NAO;complete_reported_total
+kick;skygamessg;skygamessg;129977113;2026-10-01T01:16:30+00:00;2026-10-01T03:24:00+00:00;3;22:08:32;23:17:43;42;90;3;NAO;complete_reported_total
+kick;'@Kicklet;skygamessg;129977113;2026-10-01T01:16:30+00:00;2026-10-01T03:24:00+00:00;4;22:14:59;23:03:41;43;83;3;NAO;complete_reported_total
+kick;FANTASMA_GIRL;skygamessg;129977113;2026-10-01T01:16:30+00:00;2026-10-01T03:24:00+00:00;8;22:20:23;22:56:47;47;81;3;SIM;complete_reported_total
+kick;Volkarpys;skygamessg;129977113;2026-10-01T01:16:30+00:00;2026-10-01T03:24:00+00:00;3;22:27:57;22:28:20;50;52;1;NAO;complete_reported_total
+kick;'@MissXss;skygamessg;129977113;2026-10-01T01:16:30+00:00;2026-10-01T03:24:00+00:00;1;23:03:40;23:03:40;82;82;1;NAO;complete_reported_total
+kick;Chiviitz;skygamessg;129977113;2026-10-01T01:16:30+00:00;2026-10-01T03:24:00+00:00;4;23:12:10;23:13:49;85;88;1;NAO;complete_reported_total

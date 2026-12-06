@@ -1,0 +1,4 @@
+﻿plataforma;usuario;canal;id_live;id_ancora;id_seguinte;tipo_comparacao;similaridade;distancia_mensagens_usuario;mensagens_intercaladas_chat;horario_ancora;horario_seguinte;frase_ancora;frase_seguinte;cobertura_chat
+kick;Shadowiix;vovo_smith;121494789;3cde0bc746b12a447598;f54f1de9548dca253e12;igual;1.0;3;2;17:41:15;17:41:16;[emote:5756668:EZ];[emote:5756668:EZ];complete_reported_total
+kick;Shadowiix;vovo_smith;121494789;462e3d1eaec1fb36fcba;a758f44343647af258ba;igual;1.0;1;0;17:41:16;17:41:16;[emote:5748123:collectiblespepeJAM];[emote:5748123:collectiblespepeJAM];complete_reported_total
+kick;BRUNAO1;vovo_smith;121494789;0e4b3c4414468415d371;6dad01f0ca962f41b605;igual;1.0;1;0;17:48:11;17:48:11;[emote:5827201:pixzinhawaggle];[emote:5827201:pixzinhawaggle];complete_reported_total

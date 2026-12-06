@@ -1,0 +1,14 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;LouiseVillany;skygamessg;131185581;2026-10-08T04:43:00+00:00;2026-10-08T14:46:00+00:00;20;00:50:07;04:26:47;1;53;5;SIM;complete_reported_total
+kick;skygamessg;skygamessg;131185581;2026-10-08T04:43:00+00:00;2026-10-08T14:46:00+00:00;9;00:57:54;06:11:57;7;68;9;NAO;complete_reported_total
+kick;BotRix;skygamessg;131185581;2026-10-08T04:43:00+00:00;2026-10-08T14:46:00+00:00;7;01:48:50;08:27:50;13;83;6;SIM;complete_reported_total
+kick;OverclockMax;skygamessg;131185581;2026-10-08T04:43:00+00:00;2026-10-08T14:46:00+00:00;4;02:04:37;07:33:36;18;73;2;NAO;complete_reported_total
+kick;Jonnyquestsupreme;skygamessg;131185581;2026-10-08T04:43:00+00:00;2026-10-08T14:46:00+00:00;6;02:08:36;06:54:18;21;69;4;SIM;complete_reported_total
+kick;imkingoo;skygamessg;131185581;2026-10-08T04:43:00+00:00;2026-10-08T14:46:00+00:00;18;03:50:38;04:06:19;27;48;4;SIM;complete_reported_total
+kick;Kel_Cyber;skygamessg;131185581;2026-10-08T04:43:00+00:00;2026-10-08T14:46:00+00:00;5;05:05:02;07:15:25;56;71;2;NAO;complete_reported_total
+kick;Diguynhobm;skygamessg;131185581;2026-10-08T04:43:00+00:00;2026-10-08T14:46:00+00:00;6;06:05:54;10:41:02;60;97;2;NAO;complete_reported_total
+kick;canalprorrogacao2;skygamessg;131185581;2026-10-08T04:43:00+00:00;2026-10-08T14:46:00+00:00;1;08:00:05;08:00:05;74;74;1;NAO;complete_reported_total
+kick;dicasdodico;skygamessg;131185581;2026-10-08T04:43:00+00:00;2026-10-08T14:46:00+00:00;8;08:26:37;08:27:43;75;82;1;NAO;complete_reported_total
+kick;BianoMedeiros;skygamessg;131185581;2026-10-08T04:43:00+00:00;2026-10-08T14:46:00+00:00;3;08:52:55;10:29:29;84;96;2;NAO;complete_reported_total
+kick;Dr4GON_NOIA;skygamessg;131185581;2026-10-08T04:43:00+00:00;2026-10-08T14:46:00+00:00;2;09:24:30;09:24:32;86;87;1;NAO;complete_reported_total
+kick;RAFATEKKEN;skygamessg;131185581;2026-10-08T04:43:00+00:00;2026-10-08T14:46:00+00:00;8;09:26:54;09:54:16;88;95;2;NAO;complete_reported_total

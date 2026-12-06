@@ -1,0 +1,21 @@
+﻿plataforma;usuario;canal;id_live;id_mensagem;ordem_cronologica;horario_exibido;janela_5min;conteudo;tipo_mensagem;repetiu_na_mesma_live;ocorrencias_usuario_na_live;texto_repetido_no_chat_da_live;usuarios_com_mesmo_texto_na_live;repetiu_em_outras_lives;ocorrencias_usuario_total;id_frase;inicio_live_utc;data_completa_mensagem_utc;timestamp_status;cobertura_chat;badges;emotes;ordem_fonte;periodo_7d;periodo_30d;periodo_90d
+twitch;Dall4sFPS;gaules;318738523765;caf87995971f21fc475c;1;03:23:42;03:20;"!pioints
+";comando;NAO;1;NAO;1;;;aa0ac2a84c027e8d5319;2026-08-18T19:25:53+00:00;;display_only;partial_or_unverified;;;9;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318738523765;7596a9afde28c13523d4;2;03:23:42;03:20;"Conheça os novos planos do Sócio Fundador do G3X e ajude a construir nosso CT: https://g3x.gg
+";texto;NAO;1;NAO;1;;;a33e7f06116327058f26;2026-08-18T19:25:53+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318738523765;90eeee3434d39d59430b;3;03:23:43;03:20;"Todos subs ganham um capacete da Tribo ao lado do nick, 2x mais Gaupoints, não pega ads e não é afetado pelo modo lento do chat! Vire um sub em: https://www.twitch.tv/products/gaules
+";texto;NAO;1;NAO;1;;;5f0f27b39016cd213735;2026-08-18T19:25:53+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Dall4sFPS;gaules;318738523765;ab447efbc3711363a100;4;03:23:49;03:20;"!points
+";comando;NAO;1;SIM;2;;;e35a967094e06b36ce0f;2026-08-18T19:25:53+00:00;;display_only;partial_or_unverified;;;6;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;ThePandinhaH;gaules;318738523765;6872323b0cf580f3e38c;5;03:36:25;03:35;"!points
+";comando;NAO;1;SIM;2;;;27dcb21fcb95e2a48d3e;2026-08-18T19:25:53+00:00;;display_only;partial_or_unverified;;;5;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318738523765;5553e8c02a9607d3b39d;6;03:36:39;03:35;"COMUNIDADE OFICIAL AGON BY AOC! Entre no Discord: https://discord.gg/agon
+";texto;NAO;1;NAO;1;;;37edcc9ee01d79af0c85;2026-08-18T19:25:53+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;4;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318738523765;0b8d046640e5c0f61eec;7;03:36:39;03:35;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;;;557401aef1b42bdfa8f0;2026-08-18T19:25:53+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;ThePandinhaH;gaules;318738523765;49514dfa4df4494ad026;8;03:36:54;03:35;"!loja
+";comando;NAO;1;NAO;1;;;a5fa99914bcde61a0dee;2026-08-18T19:25:53+00:00;;display_only;partial_or_unverified;;;2;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;StreamElements;gaules;318738523765;14e50f3f601b84bc4894;9;03:36:54;03:35;"'@ThePandinhaH ThePandinhaH https://streamelements.com/gaules/store Redes Sociais da Loja, fique por dentro de tudo!
+";texto;NAO;1;NAO;1;;;96bf2ec04399b0b6896e;2026-08-18T19:25:53+00:00;;display_only;partial_or_unverified;Moderator;;1;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318738523765;8c82ab0ff0945d4e0f06;10;03:37:09;03:35;"Vem pro alambrado com a torcida organizada! https://www.instagram.com/topahg3x
+";texto;NAO;1;NAO;1;;;edb05785b513bccb71fd;2026-08-18T19:25:53+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;INDEFINIDO;INDEFINIDO;INDEFINIDO

@@ -1,0 +1,21 @@
+﻿plataforma;usuario;canal;id_live;id_mensagem;ordem_cronologica;horario_exibido;janela_5min;conteudo;tipo_mensagem;repetiu_na_mesma_live;ocorrencias_usuario_na_live;texto_repetido_no_chat_da_live;usuarios_com_mesmo_texto_na_live;repetiu_em_outras_lives;ocorrencias_usuario_total;id_frase;inicio_live_utc;data_completa_mensagem_utc;timestamp_status;cobertura_chat;badges;emotes;ordem_fonte;periodo_7d;periodo_30d;periodo_90d
+twitch;Gaules;gaules;319345961460;9662d924e913b5b7ad47;1;10:58:24;10:55;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;;;f839425730e6c5585e8b;2026-10-19T15:03:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;9;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;rdgrodrigues;gaules;319345961460;a662a3a923447ac7c4d6;2;11:01:22;11:00;"!points
+";comando;SIM;3;SIM;1;;;724c293e8fddd634db47;2026-10-19T15:03:51+00:00;;display_only;partial_or_unverified;Subscriber | Prime;;8;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;rdgrodrigues;gaules;319345961460;ec21ba3572680219cd21;3;11:01:22;11:00;"!points
+";comando;SIM;3;SIM;1;;;724c293e8fddd634db47;2026-10-19T15:03:51+00:00;;display_only;partial_or_unverified;Subscriber | Prime;;7;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;rdgrodrigues;gaules;319345961460;514d9ab81811a2df6ae9;4;11:01:22;11:00;"!points
+";comando;SIM;3;SIM;1;;;724c293e8fddd634db47;2026-10-19T15:03:51+00:00;;display_only;partial_or_unverified;Subscriber | Prime;;6;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319345961460;69df0e09b9861dd0422d;5;11:01:24;11:00;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;SIM;3;SIM;1;;;c2c284de4ffdf7bd8e70;2026-10-19T15:03:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319345961460;2b39593c0b029fad375d;6;11:01:24;11:00;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;SIM;3;SIM;1;;;c2c284de4ffdf7bd8e70;2026-10-19T15:03:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;4;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319345961460;165b8cf30773d2b4f458;7;11:01:24;11:00;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;SIM;3;SIM;1;;;c2c284de4ffdf7bd8e70;2026-10-19T15:03:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319345961460;972b57bcf9d6fdb1bb6e;8;11:01:24;11:00;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;SIM;3;SIM;1;;;9dbeef4c89a1dfad0478;2026-10-19T15:03:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319345961460;27e28223b49a6d9316d1;9;11:01:24;11:00;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;SIM;3;SIM;1;;;9dbeef4c89a1dfad0478;2026-10-19T15:03:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319345961460;9416917709de14402182;10;11:01:24;11:00;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;SIM;3;SIM;1;;;9dbeef4c89a1dfad0478;2026-10-19T15:03:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;INDEFINIDO;INDEFINIDO;INDEFINIDO

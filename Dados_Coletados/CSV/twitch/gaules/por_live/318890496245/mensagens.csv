@@ -1,0 +1,21 @@
+﻿plataforma;usuario;canal;id_live;id_mensagem;ordem_cronologica;horario_exibido;janela_5min;conteudo;tipo_mensagem;repetiu_na_mesma_live;ocorrencias_usuario_na_live;texto_repetido_no_chat_da_live;usuarios_com_mesmo_texto_na_live;repetiu_em_outras_lives;ocorrencias_usuario_total;id_frase;inicio_live_utc;data_completa_mensagem_utc;timestamp_status;cobertura_chat;badges;emotes;ordem_fonte;periodo_7d;periodo_30d;periodo_90d
+twitch;Gaules;gaules;318890496245;f86ced197aec37931d69;1;14:12:13;14:10;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;NAO;1;NAO;1;;;9dbeef4c89a1dfad0478;2026-09-05T19:06:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;9;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;nitr0z;gaules;318890496245;eee8ec85566bd7efb6ea;2;14:21:01;14:20;"!loja
+";comando;NAO;1;NAO;1;;;ff30bad3b822206821dc;2026-09-05T19:06:22+00:00;;display_only;partial_or_unverified;Bits;;8;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;StreamElements;gaules;318890496245;493db39bbd09e5c987ce;3;14:21:01;14:20;"'@nitr0z nitr0z https://streamelements.com/gaules/store Redes Sociais da Loja, fique por dentro de tudo!
+";texto;NAO;1;NAO;1;;;ff1095261d8df10c2b1f;2026-09-05T19:06:22+00:00;;display_only;partial_or_unverified;Moderator;;7;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318890496245;ceab2092db0aed6af43b;4;14:21:06;14:20;"Confira os periféricos da Corsair https://corsairbr.short.gy/GaulesK70pro
+";texto;NAO;1;NAO;1;;;ff380a82858e1c3fc7e1;2026-09-05T19:06:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318890496245;797dc20b0bdc5fc1ca8c;5;14:21:07;14:20;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;;;f839425730e6c5585e8b;2026-09-05T19:06:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;DanielBnd_;gaules;318890496245;727aa18e8c596a465284;6;14:29:46;14:25;"!jogos
+";comando;NAO;1;NAO;1;;;eff12d253aafc58bd2bc;2026-09-05T19:06:22+00:00;;display_only;partial_or_unverified;;;4;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;StreamElements;gaules;318890496245;11c3538e75b4f6cd321b;7;14:29:46;14:25;"'@DanielBnd_ DanielBnd_ JOGOS MADRUGADA DO DIA 08/09 -> FISSURE Playground 3 || MD3 || 9Z x 5stars às 00h00 || Legacy x magic ás 00h00 || The MongolZ vs MIBR ás 03h00 || Faze vs Alliance ás 03h00 || PARIVISION vs TYLOO ás 06h00 || BETBOOM vs BIG ás 06h00 || G2 vs Astralis ás 09h00 || FURIA vs GamerLegion ás 09h00 || OS HORÁRIOS/JOGOS PODEM SOFRER ALTERAÇÕES! MAIS INFOS EM -> https://www.hltv.org/matches
+";texto;NAO;1;NAO;1;;;c9600ffa86d6491f7198;2026-09-05T19:06:22+00:00;;display_only;partial_or_unverified;Moderator;;3;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318890496245;e4962162c0699180b73b;8;14:30:08;14:30;"COMUNIDADE OFICIAL AGON BY AOC! Entre no Discord: https://discord.gg/agon
+";texto;NAO;1;NAO;1;;;37edcc9ee01d79af0c85;2026-09-05T19:06:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318890496245;3fdbeb99415845de3470;9;14:56:03;14:55;"Obrigado @KROIIZ por fazer parte da tribo por 53 meses! [emote:<3]
+";texto;NAO;1;NAO;1;;;452254488616a2650d6f;2026-09-05T19:06:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;<3;1;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318890496245;660625465d6aa80f9518;10;14:56:04;14:55;"https://www.g3x.gg -> Se torne Sócio Fundador do G3X, participe da criação do Centro de Treinamento do nosso time e garanta seu kit exclusivo! [emote:gaulesG3XFC]
+";texto;NAO;1;NAO;1;;;fbf91fb0531825a2153b;2026-09-05T19:06:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;gaulesG3XFC;0;INDEFINIDO;INDEFINIDO;INDEFINIDO

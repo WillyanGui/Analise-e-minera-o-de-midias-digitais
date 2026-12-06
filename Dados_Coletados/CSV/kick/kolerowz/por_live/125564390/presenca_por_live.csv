@@ -1,0 +1,9 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;mirageroyalbyte60820;kolerowz;125564390;2026-09-04T04:24:00+00:00;2026-09-04T08:39:30+00:00;1;02:12:09;02:12:09;1;1;1;NAO;complete_reported_total
+kick;rogueironblaze3339;kolerowz;125564390;2026-09-04T04:24:00+00:00;2026-09-04T08:39:30+00:00;1;02:12:12;02:12:12;2;2;1;NAO;complete_reported_total
+kick;storm_glintfox95772;kolerowz;125564390;2026-09-04T04:24:00+00:00;2026-09-04T08:39:30+00:00;1;02:12:15;02:12:15;3;3;1;NAO;complete_reported_total
+kick;lunastormdrift23122;kolerowz;125564390;2026-09-04T04:24:00+00:00;2026-09-04T08:39:30+00:00;1;03:20:16;03:20:16;4;4;1;NAO;complete_reported_total
+kick;Echo_Qhlca82184;kolerowz;125564390;2026-09-04T04:24:00+00:00;2026-09-04T08:39:30+00:00;1;03:20:19;03:20:19;5;5;1;NAO;complete_reported_total
+kick;zenhalodrift73968;kolerowz;125564390;2026-09-04T04:24:00+00:00;2026-09-04T08:39:30+00:00;1;03:20:22;03:20:22;6;6;1;NAO;complete_reported_total
+kick;pixel_silverviper63871;kolerowz;125564390;2026-09-04T04:24:00+00:00;2026-09-04T08:39:30+00:00;1;03:20:25;03:20:25;7;7;1;NAO;complete_reported_total
+kick;orbitaetherknight27440;kolerowz;125564390;2026-09-04T04:24:00+00:00;2026-09-04T08:39:30+00:00;1;03:20:28;03:20:28;8;8;1;NAO;complete_reported_total

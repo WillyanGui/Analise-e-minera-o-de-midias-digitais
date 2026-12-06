@@ -1,0 +1,881 @@
+﻿plataforma;usuario;canal;id_live;id_mensagem;ordem_cronologica;horario_exibido;janela_5min;conteudo;tipo_mensagem;repetiu_na_mesma_live;ocorrencias_usuario_na_live;texto_repetido_no_chat_da_live;usuarios_com_mesmo_texto_na_live;repetiu_em_outras_lives;ocorrencias_usuario_total;id_frase;inicio_live_utc;data_completa_mensagem_utc;timestamp_status;cobertura_chat;badges;emotes;ordem_fonte;periodo_7d;periodo_30d;periodo_90d
+twitch;Gaules;gaules;319364976757;44ba482b26c06d60d37f;1;08:37:17;08:35;"Vem pro alambrado com a torcida organizada! https://www.instagram.com/topahg3x
+";texto;NAO;1;NAO;1;SIM;7;edb05785b513bccb71fd;2026-10-29T16:20:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;9;SIM;SIM;SIM
+twitch;tiff_011;gaules;319364976757;283b9f7e237f68ad5d8d;2;09:05:30;09:05;"!jogos
+";comando;NAO;1;NAO;1;NAO;1;8ce29bd69bf063562df2;2026-10-29T16:20:22+00:00;;display_only;partial_or_unverified;;;8;SIM;SIM;SIM
+twitch;StreamElements;gaules;319364976757;e3c896d198be89a36700;3;09:05:30;09:05;"'@tiff_011 tiff_011 JOGOS 30/10 -> PGL Masters Bucharest 2026 || MD3 || Vitality x Nemiga às 09h00 || MOUZ x FURIA às 12h00 || OS HORÁRIOS/JOGOS PODEM SOFRER ALTERAÇÕES! MAIS INFO EM -> https://www.hltv.org/matches
+";texto;NAO;1;NAO;1;NAO;1;802a34d82534375d5f93;2026-10-29T16:20:22+00:00;;display_only;partial_or_unverified;Moderator;;7;SIM;SIM;SIM
+twitch;Gaules;gaules;319364976757;19df2af4ad375e732945;4;09:05:47;09:05;"TRIBO, LANÇOU! AGON QD-OLED 27” com 240Hz e 0,03ms. Confira: https://www.mercadolivre.com.br/aoc-gaming-q27g4zdr-27-preto/p/MLB78832321
+";texto;SIM;2;SIM;1;SIM;9;17e03ff78628039e7acd;2026-10-29T16:20:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;SIM;SIM;SIM
+twitch;Gaules;gaules;319364976757;9490e68ffbdf5ff1b93d;5;09:05:47;09:05;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-10-29T16:20:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;SIM;SIM;SIM
+twitch;Arthurzera1903;gaules;319364976757;959e420818ea7328fded;6;09:47:16;09:45;"opa
+";texto;NAO;1;NAO;1;NAO;1;c297e614189c2436c87a;2026-10-29T16:20:22+00:00;;display_only;partial_or_unverified;Prime;;4;SIM;SIM;SIM
+twitch;Gaules;gaules;319364976757;0b272c25a3fa4ced79ff;7;09:47:17;09:45;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;NAO;1;NAO;1;SIM;23;7be08941a3d02b4b6363;2026-10-29T16:20:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;SIM;SIM;SIM
+twitch;tataesfota;gaules;319364976757;910a72492ec4591a6c55;8;10:11:13;10:10;"aoooba
+";texto;NAO;1;NAO;1;NAO;1;f2186c7ba675f8f42990;2026-10-29T16:20:22+00:00;;display_only;partial_or_unverified;;;2;SIM;SIM;SIM
+twitch;Gaules;gaules;319364976757;1694ba390a92d1410f65;9;10:11:13;10:10;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;SIM;37;f839425730e6c5585e8b;2026-10-29T16:20:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;SIM;SIM;SIM
+twitch;Gaules;gaules;319364976757;4c9afb5597f66ea1db47;10;10:11:17;10:10;"TRIBO, LANÇOU! AGON QD-OLED 27” com 240Hz e 0,03ms. Confira: https://www.mercadolivre.com.br/aoc-gaming-q27g4zdr-27-preto/p/MLB78832321
+";texto;SIM;2;SIM;1;SIM;9;17e03ff78628039e7acd;2026-10-29T16:20:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;SIM;SIM;SIM
+twitch;Gaules;gaules;319347764981;2ef23d57f50ffe603266;1;12:00:46;12:00;"Vem pro alambrado com a torcida organizada! https://www.instagram.com/topahg3x
+";texto;NAO;1;NAO;1;SIM;7;edb05785b513bccb71fd;2026-10-27T17:48:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;9;SIM;SIM;SIM
+twitch;Gaules;gaules;319347764981;d095bb8bd7e36ecc8139;2;12:00:46;12:00;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;NAO;1;NAO;1;SIM;21;9dbeef4c89a1dfad0478;2026-10-27T17:48:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;SIM;SIM;SIM
+twitch;henrique231022;gaules;319347764981;c2ca30a47f545a88d700;3;12:04:32;12:00;"Furia nao passa mais aqui? 🔞😭
+";texto;NAO;1;NAO;1;NAO;1;6611cfd22501260394b1;2026-10-27T17:48:23+00:00;;display_only;partial_or_unverified;;;7;SIM;SIM;SIM
+twitch;Lanxaa;gaules;319347764981;1e9694b4c5dad73abb06;4;12:04:52;12:00;"'@henrique231022 estamos on na kick ja rei
+";texto;NAO;1;NAO;1;NAO;1;444041bb2ad552e5f134;2026-10-27T17:48:23+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;6;SIM;SIM;SIM
+twitch;Lanxaa;gaules;319347764981;04f5618fc4d02301a8ad;5;12:04:54;12:00;"só por la e ytb
+";texto;NAO;1;NAO;1;NAO;1;2b07c44aeb42bacb1626;2026-10-27T17:48:23+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;5;SIM;SIM;SIM
+twitch;Gaules;gaules;319347764981;ead6ed01bdf0046f6682;6;12:04:55;12:00;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-10-27T17:48:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;4;SIM;SIM;SIM
+twitch;henrique231022;gaules;319347764981;2318a4c03dc5794dc457;7;12:04:56;12:00;"O emoji 18 foi s querer
+";texto;NAO;1;NAO;1;NAO;1;2b3556f9651012b5cbff;2026-10-27T17:48:23+00:00;;display_only;partial_or_unverified;;;3;SIM;SIM;SIM
+twitch;Gaules;gaules;319347764981;b9408b3759820e3c890a;8;12:05:16;12:05;"Confira os periféricos da Corsair https://corsairbr.short.gy/k70protklGaules
+";texto;NAO;1;NAO;1;SIM;2;2a3c89948301ebee803c;2026-10-27T17:48:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;SIM;SIM;SIM
+twitch;Gaules;gaules;319347764981;4465fe8d950525f4d7b4;9;12:05:16;12:05;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;NAO;1;NAO;1;SIM;23;7be08941a3d02b4b6363;2026-10-27T17:48:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;SIM;SIM;SIM
+twitch;henrique231022;gaules;319347764981;e20cf91ec7636a6acef3;10;12:05:17;12:05;"'@Lanxaa ah vlw, vou acompanhar no yt, tmj
+";texto;NAO;1;NAO;1;NAO;1;504d14924785392cc298;2026-10-27T17:48:23+00:00;;display_only;partial_or_unverified;;;0;SIM;SIM;SIM
+twitch;princeso26;gaules;319363615476;84e65f5ddcefcbfffea7;1;11:12:24;11:10;"uai estou jogando csgo
+";texto;NAO;1;NAO;1;NAO;1;1f90c94f3cdf41288026;2026-10-21T15:25:21+00:00;;display_only;partial_or_unverified;;;9;SIM;SIM;SIM
+twitch;Gaules;gaules;319363615476;be77c085b0144ca023fd;2;11:12:24;11:10;"Confira os periféricos da Corsair https://corsairbr.short.gy/GaulesK70pro
+";texto;NAO;1;NAO;1;SIM;11;ff380a82858e1c3fc7e1;2026-10-21T15:25:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;SIM;SIM;SIM
+twitch;Gaules;gaules;319363615476;e9e7587bd0b937c14489;3;11:12:25;11:10;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-10-21T15:25:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;SIM;SIM;SIM
+twitch;Lanxaa;gaules;319363615476;01b26b7c72acb920e5e8;4;11:13:55;11:10;"'@princeso26 salve rei
+";texto;NAO;1;NAO;1;NAO;1;751f736c81602075aa9b;2026-10-21T15:25:21+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;6;SIM;SIM;SIM
+twitch;Gaules;gaules;319363615476;e2d9b8835ed3998ef136;5;11:13:55;11:10;"https://www.g3x.gg -> Se torne Sócio Fundador do G3X, participe da criação do Centro de Treinamento do nosso time e garanta seu kit exclusivo! [emote:gaulesG3XFC]
+";texto;NAO;1;NAO;1;SIM;13;fbf91fb0531825a2153b;2026-10-21T15:25:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;gaulesG3XFC;5;SIM;SIM;SIM
+twitch;Lanxaa;gaules;319363615476;a4c025f9c347df8b459e;6;11:13:57;11:10;"aqui é reprise
+";texto;NAO;1;NAO;1;NAO;1;4198f52c2453e83f7cd2;2026-10-21T15:25:21+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;4;SIM;SIM;SIM
+twitch;Gaules;gaules;319363615476;ad4e46a929a8399a25c7;7;11:14:24;11:10;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;NAO;1;NAO;1;SIM;18;c2c284de4ffdf7bd8e70;2026-10-21T15:25:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;SIM;SIM;SIM
+twitch;Gaules;gaules;319363615476;9dae9a22bb7c759af57c;8;11:14:25;11:10;"Todos subs ganham um capacete da Tribo ao lado do nick, 2x mais Gaupoints, não pega ads e não é afetado pelo modo lento do chat! Vire um sub em: https://www.twitch.tv/products/gaules
+";texto;NAO;1;NAO;1;SIM;8;5f0f27b39016cd213735;2026-10-21T15:25:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;SIM;SIM;SIM
+twitch;princeso26;gaules;319363615476;32c4b785525d58ae7147;9;11:17:43;11:15;"salve
+";texto;NAO;1;NAO;1;NAO;1;192855368581766fc00a;2026-10-21T15:25:21+00:00;;display_only;partial_or_unverified;;;1;SIM;SIM;SIM
+twitch;Gaules;gaules;319363615476;8587ac6e1b3f3b2b9f1d;10;11:17:43;11:15;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;SIM;37;f839425730e6c5585e8b;2026-10-21T15:25:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;SIM;SIM;SIM
+twitch;Gaules;gaules;319345961460;9662d924e913b5b7ad47;1;10:58:24;10:55;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;SIM;37;f839425730e6c5585e8b;2026-10-19T15:03:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;9;NAO;SIM;SIM
+twitch;rdgrodrigues;gaules;319345961460;a662a3a923447ac7c4d6;2;11:01:22;11:00;"!points
+";comando;SIM;3;SIM;1;SIM;6;724c293e8fddd634db47;2026-10-19T15:03:51+00:00;;display_only;partial_or_unverified;Subscriber | Prime;;8;NAO;SIM;SIM
+twitch;rdgrodrigues;gaules;319345961460;ec21ba3572680219cd21;3;11:01:22;11:00;"!points
+";comando;SIM;3;SIM;1;SIM;6;724c293e8fddd634db47;2026-10-19T15:03:51+00:00;;display_only;partial_or_unverified;Subscriber | Prime;;7;NAO;SIM;SIM
+twitch;rdgrodrigues;gaules;319345961460;514d9ab81811a2df6ae9;4;11:01:22;11:00;"!points
+";comando;SIM;3;SIM;1;SIM;6;724c293e8fddd634db47;2026-10-19T15:03:51+00:00;;display_only;partial_or_unverified;Subscriber | Prime;;6;NAO;SIM;SIM
+twitch;Gaules;gaules;319345961460;69df0e09b9861dd0422d;5;11:01:24;11:00;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;SIM;3;SIM;1;SIM;18;c2c284de4ffdf7bd8e70;2026-10-19T15:03:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;NAO;SIM;SIM
+twitch;Gaules;gaules;319345961460;2b39593c0b029fad375d;6;11:01:24;11:00;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;SIM;3;SIM;1;SIM;18;c2c284de4ffdf7bd8e70;2026-10-19T15:03:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;4;NAO;SIM;SIM
+twitch;Gaules;gaules;319345961460;165b8cf30773d2b4f458;7;11:01:24;11:00;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;SIM;3;SIM;1;SIM;18;c2c284de4ffdf7bd8e70;2026-10-19T15:03:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;NAO;SIM;SIM
+twitch;Gaules;gaules;319345961460;972b57bcf9d6fdb1bb6e;8;11:01:24;11:00;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;SIM;3;SIM;1;SIM;21;9dbeef4c89a1dfad0478;2026-10-19T15:03:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;NAO;SIM;SIM
+twitch;Gaules;gaules;319345961460;27e28223b49a6d9316d1;9;11:01:24;11:00;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;SIM;3;SIM;1;SIM;21;9dbeef4c89a1dfad0478;2026-10-19T15:03:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;NAO;SIM;SIM
+twitch;Gaules;gaules;319345961460;9416917709de14402182;10;11:01:24;11:00;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;SIM;3;SIM;1;SIM;21;9dbeef4c89a1dfad0478;2026-10-19T15:03:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;NAO;SIM;SIM
+twitch;nad0mingues;gaules;319328113396;732e80d421b73ed4cf0f;1;10:43:36;10:40;"https://www.g3x.gg → Se torne Sócio Fundador do G3X, participe da criação do Centro de Treinamento do nosso time e garanta seu kit exclusivo!
+";texto;NAO;1;NAO;1;NAO;1;2959ca3073b8e085deb4;2026-10-17T15:06:52+00:00;;display_only;partial_or_unverified;Moderator;;9;NAO;SIM;SIM
+twitch;Gaules;gaules;319328113396;1dee2f479f5fa29a1d8f;2;10:43:36;10:40;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-10-17T15:06:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;NAO;SIM;SIM
+twitch;carloshr_alves;gaules;319328113396;d3f87a54607829e1955a;3;10:51:14;10:50;"!loja
+";comando;NAO;1;NAO;1;NAO;1;0806cb96bd090022e8b2;2026-10-17T15:06:52+00:00;;display_only;partial_or_unverified;;;7;NAO;SIM;SIM
+twitch;StreamElements;gaules;319328113396;1e2b9d250c0d5513a3dc;4;10:51:14;10:50;"'@carloshr_alves carloshr_alves https://streamelements.com/gaules/store Redes Sociais da Loja, fique por dentro de tudo!
+";texto;NAO;1;NAO;1;NAO;1;f1a602870d24e98e5488;2026-10-17T15:06:52+00:00;;display_only;partial_or_unverified;Moderator;;6;NAO;SIM;SIM
+twitch;Gaules;gaules;319328113396;6b595507c8bf25d8e025;5;10:51:18;10:50;"Confira os periféricos da Corsair https://corsairbr.short.gy/GaulesK70pro
+";texto;NAO;1;NAO;1;SIM;11;ff380a82858e1c3fc7e1;2026-10-17T15:06:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;NAO;SIM;SIM
+twitch;Lanxaa;gaules;319328113396;bdd0462e53b9938e07e4;6;11:00:17;11:00;"https://sociosofredor.com Conheça a nossa Rede Social e torça junto com a Tribo!
+";texto;NAO;1;NAO;1;NAO;1;42f3735f62c734c5184f;2026-10-17T15:06:52+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;4;NAO;SIM;SIM
+twitch;Gaules;gaules;319328113396;0e2b7bb4e62feef35c16;7;11:00:17;11:00;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;SIM;37;f839425730e6c5585e8b;2026-10-17T15:06:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;NAO;SIM;SIM
+twitch;rdgrodrigues;gaules;319328113396;ef72e0d0856be73efd4d;8;11:01:18;11:00;"!points
+";comando;NAO;1;NAO;1;SIM;6;724c293e8fddd634db47;2026-10-17T15:06:52+00:00;;display_only;partial_or_unverified;Subscriber | Prime;;2;NAO;SIM;SIM
+twitch;Gaules;gaules;319328113396;8f8835dad3203e58eaec;9;11:01:39;11:00;"TRIBO, LANÇOU! AGON QD-OLED 27” com 240Hz e 0,03ms. Confira: https://www.mercadolivre.com.br/aoc-gaming-q27g4zdr-27-preto/p/MLB78832321
+";texto;NAO;1;NAO;1;SIM;9;17e03ff78628039e7acd;2026-10-17T15:06:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;NAO;SIM;SIM
+twitch;Gaules;gaules;319328113396;24b4de228b6909fc5331;10;11:01:39;11:00;"Este canal é um canal que está ON 24 horas por dia com conteúdos ao vivo e on demand. Lembrando que isso não quebra nem infringe nenhuma regra da plataforma e é permitido pela mesma. Se desejar saber mais sobre isso criei um vídeo explicativo: http://bit.ly/3ZPIimQ
+";texto;NAO;1;NAO;1;SIM;5;2d620397e590afb764f6;2026-10-17T15:06:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;NAO;SIM;SIM
+twitch;Gaules;gaules;319291954548;5f9fb4d85079fd58e8e6;1;10:42:37;10:40;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;NAO;1;NAO;1;SIM;23;7be08941a3d02b4b6363;2026-10-13T15:30:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;9;NAO;SIM;SIM
+twitch;Gaules;gaules;319291954548;640e1f556cbe61822f94;2;10:48:43;10:45;"Obrigado @LYONNBR por fazer parte da tribo por 59 meses! [emote:<3]
+";texto;NAO;1;NAO;1;NAO;1;dc6825f841775f8c3487;2026-10-13T15:30:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;<3;8;NAO;SIM;SIM
+twitch;Gaules;gaules;319291954548;4d7209c1411f2694053c;3;10:48:43;10:45;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;SIM;37;f839425730e6c5585e8b;2026-10-13T15:30:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;NAO;SIM;SIM
+twitch;Therm1te_;gaules;319291954548;ddce624e14d074871edd;4;10:56:15;10:55;"[emote:DinoDance]
+";emotes;NAO;1;NAO;1;NAO;1;8393148e0acb473d9805;2026-10-13T15:30:51+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;DinoDance;6;NAO;SIM;SIM
+twitch;Renatosx6;gaules;319291954548;4eed51fdb9b21b962de4;5;10:57:54;10:55;"[emote:badges2Bom] [emote:gaulesGelado]
+";emotes;NAO;1;NAO;1;NAO;1;55086ae8dc269707254b;2026-10-13T15:30:51+00:00;;display_only;partial_or_unverified;Subscriber;badges2Bom | gaulesGelado;5;NAO;SIM;SIM
+twitch;Gaules;gaules;319291954548;ee2227f1f424047537d9;6;10:58:05;10:55;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;NAO;1;NAO;1;SIM;18;c2c284de4ffdf7bd8e70;2026-10-13T15:30:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;4;NAO;SIM;SIM
+twitch;AirtonSilvaHD;gaules;319291954548;f4aff5b7f19230bc2792;7;11:00:01;11:00;"vish caiu até o rerun, foi tenso a parada
+";texto;NAO;1;NAO;1;NAO;1;875f73c33d2209055f20;2026-10-13T15:30:51+00:00;;display_only;partial_or_unverified;;;3;NAO;SIM;SIM
+twitch;Gaules;gaules;319291954548;3c5729893be83fb582ab;8;11:00:01;11:00;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-10-13T15:30:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;NAO;SIM;SIM
+twitch;rdgrodrigues;gaules;319291954548;9cd2d63df305dd525a34;9;11:01:18;11:00;"!points
+";comando;NAO;1;NAO;1;SIM;6;724c293e8fddd634db47;2026-10-13T15:30:51+00:00;;display_only;partial_or_unverified;Subscriber | Prime;;1;NAO;SIM;SIM
+twitch;Gaules;gaules;319291954548;8eb240ad2149880da7f3;10;11:01:37;11:00;"TRIBO, LANÇOU! AGON QD-OLED 27” com 240Hz e 0,03ms. Confira: https://www.mercadolivre.com.br/aoc-gaming-q27g4zdr-27-preto/p/MLB78832321
+";texto;NAO;1;NAO;1;SIM;9;17e03ff78628039e7acd;2026-10-13T15:30:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;NAO;SIM;SIM
+twitch;Lanxaa;gaules;319272538740;9695e727cdc0c37e92b2;1;11:03:11;11:00;"https://sociosofredor.com/ Conheça a nossa Rede Social e torça junto com a Tribo!
+";texto;NAO;1;NAO;1;SIM;2;d1de792163445cab38f2;2026-10-11T15:45:52+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;9;NAO;SIM;SIM
+twitch;Gaules;gaules;319272538740;7e6a2c3c66cbc20c6b97;2;11:03:11;11:00;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-10-11T15:45:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;NAO;SIM;SIM
+twitch;Gaules;gaules;319272538740;3c30d8f6f63d01ad1ced;3;11:03:23;11:00;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;SIM;2;SIM;1;SIM;18;c2c284de4ffdf7bd8e70;2026-10-11T15:45:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;NAO;SIM;SIM
+twitch;Gaules;gaules;319272538740;2b11096c8700e247019b;4;11:03:23;11:00;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;SIM;37;f839425730e6c5585e8b;2026-10-11T15:45:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;NAO;SIM;SIM
+twitch;Gabriell_81;gaules;319272538740;9e1de32835c293cab855;5;11:17:33;11:15;"[emote:alinal8Angel]
+";emotes;NAO;1;NAO;1;NAO;1;82d5e9dfa1d592bda586;2026-10-11T15:45:52+00:00;;display_only;partial_or_unverified;;alinal8Angel;5;NAO;SIM;SIM
+twitch;Gabriell_81;gaules;319272538740;1302bb4a3be772268a18;6;11:17:40;11:15;"Prayge
+";texto;NAO;1;NAO;1;NAO;1;33871e1caad0a338508c;2026-10-11T15:45:52+00:00;;display_only;partial_or_unverified;;;4;NAO;SIM;SIM
+twitch;Gaules;gaules;319272538740;e71a1a32d0a81e63d684;7;11:17:53;11:15;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;SIM;2;SIM;1;SIM;18;c2c284de4ffdf7bd8e70;2026-10-11T15:45:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;NAO;SIM;SIM
+twitch;Gaules;gaules;319272538740;7dbfcc71d9e97b8fc89b;8;11:17:53;11:15;"Todos subs ganham um capacete da Tribo ao lado do nick, 2x mais Gaupoints, não pega ads e não é afetado pelo modo lento do chat! Vire um sub em: https://www.twitch.tv/products/gaules
+";texto;NAO;1;NAO;1;SIM;8;5f0f27b39016cd213735;2026-10-11T15:45:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;NAO;SIM;SIM
+twitch;edinhotopatama;gaules;319272538740;e74e8f7d08c58606225b;9;11:25:00;11:25;"vou ter que zerar pela nona vez
+";texto;NAO;1;NAO;1;NAO;1;933540ba99d0746aca59;2026-10-11T15:45:52+00:00;;display_only;partial_or_unverified;;;1;NAO;SIM;SIM
+twitch;Gaules;gaules;319272538740;442c457ab2293d020aaa;10;11:25:01;11:25;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;NAO;1;NAO;1;SIM;23;7be08941a3d02b4b6363;2026-10-11T15:45:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;NAO;SIM;SIM
+twitch;Lanxaa;gaules;319255380724;5f59b6bbf30987e191ca;1;10:59:20;10:55;"https://sociosofredor.com/ Conheça a nossa Rede Social e torça junto com a Tribo!
+";texto;NAO;1;NAO;1;SIM;2;d1de792163445cab38f2;2026-10-09T18:42:23+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;9;NAO;SIM;SIM
+twitch;Gaules;gaules;319255380724;5249d0801a58f779cc9a;2;10:59:20;10:55;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-10-09T18:42:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;NAO;SIM;SIM
+twitch;Gaules;gaules;319255380724;81406c94fb78e037e94b;3;10:59:22;10:55;"TRIBO, LANÇOU! AGON QD-OLED 27” com 240Hz e 0,03ms. Confira: https://www.mercadolivre.com.br/aoc-gaming-q27g4zdr-27-preto/p/MLB78832321
+";texto;SIM;2;SIM;1;SIM;9;17e03ff78628039e7acd;2026-10-09T18:42:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;NAO;SIM;SIM
+twitch;rdgrodrigues;gaules;319255380724;c1449ec4a8b2ccfacb7b;4;11:01:18;11:00;"!points
+";comando;NAO;1;NAO;1;SIM;6;724c293e8fddd634db47;2026-10-09T18:42:23+00:00;;display_only;partial_or_unverified;Subscriber | Prime;;6;NAO;SIM;SIM
+twitch;Gaules;gaules;319255380724;9f178c97d19e5f34f621;5;11:26:40;11:25;"Obrigado @CBRFPS por fazer parte da tribo por 61 meses! [emote:<3]
+";texto;NAO;1;NAO;1;NAO;1;c6fb9d2d802d5918baf7;2026-10-09T18:42:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;<3;5;NAO;SIM;SIM
+twitch;Gaules;gaules;319255380724;083205490bfc3b88e810;6;11:26:41;11:25;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;SIM;37;f839425730e6c5585e8b;2026-10-09T18:42:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;4;NAO;SIM;SIM
+twitch;marcolajp33;gaules;319255380724;17a1ab5b5404cdea02aa;7;11:30:59;11:30;"Cheer100 gau? gau? gau? solta pra nós novidade do novo manto da G? 3? X! X! se falou outro x, mamou
+";texto;NAO;1;NAO;1;NAO;1;8481dc883c96d3542ee2;2026-10-09T18:42:23+00:00;;display_only;partial_or_unverified;Subscriber | Bits;;3;NAO;SIM;SIM
+twitch;Gaules;gaules;319255380724;22dc7bf22e1cea22447b;8;11:31:00;11:30;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;NAO;1;NAO;1;SIM;23;7be08941a3d02b4b6363;2026-10-09T18:42:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;NAO;SIM;SIM
+twitch;Gaules;gaules;319255380724;14a671c03613cc4df208;9;11:31:00;11:30;"Obrigado pela ajuda guerreiro @MARCOLAJP33 [emote:<3]
+";texto;NAO;1;NAO;1;NAO;1;c1744d98c1b3a4f451b2;2026-10-09T18:42:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;<3;1;NAO;SIM;SIM
+twitch;Gaules;gaules;319255380724;1aba31cf4094beae75a9;10;11:31:21;11:30;"TRIBO, LANÇOU! AGON QD-OLED 27” com 240Hz e 0,03ms. Confira: https://www.mercadolivre.com.br/aoc-gaming-q27g4zdr-27-preto/p/MLB78832321
+";texto;SIM;2;SIM;1;SIM;9;17e03ff78628039e7acd;2026-10-09T18:42:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;NAO;SIM;SIM
+twitch;Therm1te_;gaules;319238524020;308e9710f213f0aa936d;1;14:07:28;14:05;"https://www.g3x.gg → Se torne Sócio Fundador do G3X, participe da criação do Centro de Treinamento do nosso time e garanta seu kit exclusivo!
+";texto;NAO;1;NAO;1;NAO;1;464ca04954bb2919e218;2026-10-07T19:22:22+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;9;NAO;SIM;SIM
+twitch;mlkr0;gaules;319238524020;13290681910923727f9b;2;14:08:48;14:05;"!loja
+";comando;NAO;1;NAO;1;NAO;1;2aac0b16cd1ddd4b15ec;2026-10-07T19:22:22+00:00;;display_only;partial_or_unverified;;;8;NAO;SIM;SIM
+twitch;StreamElements;gaules;319238524020;3507d9c5540b38cd4bae;3;14:08:48;14:05;"'@mlkr0 mlkr0 https://streamelements.com/gaules/store Redes Sociais da Loja, fique por dentro de tudo!
+";texto;NAO;1;NAO;1;NAO;1;d075131d0b27ea1741ae;2026-10-07T19:22:22+00:00;;display_only;partial_or_unverified;Moderator;;7;NAO;SIM;SIM
+twitch;Gaules;gaules;319238524020;c619f8a7bacbec52f505;4;14:08:57;14:05;"TRIBO, LANÇOU! AGON QD-OLED 27” com 240Hz e 0,03ms. Confira: https://www.mercadolivre.com.br/aoc-gaming-q27g4zdr-27-preto/p/MLB78832321
+";texto;SIM;2;SIM;1;SIM;9;17e03ff78628039e7acd;2026-10-07T19:22:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;NAO;SIM;SIM
+twitch;Gaules;gaules;319238524020;6d12ffd13b03e199af4f;5;14:08:57;14:05;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;SIM;37;f839425730e6c5585e8b;2026-10-07T19:22:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;NAO;SIM;SIM
+twitch;imSushi;gaules;319238524020;9ce964cec542d4691384;6;14:24:32;14:20;"e o kiko
+";texto;NAO;1;NAO;1;NAO;1;1e6ffc72213793a8b3b6;2026-10-07T19:22:22+00:00;;display_only;partial_or_unverified;;;4;NAO;SIM;SIM
+twitch;Gaules;gaules;319238524020;e8a06e8c1ab4a2696974;7;14:24:32;14:20;"Este canal é um canal que está ON 24 horas por dia com conteúdos ao vivo e on demand. Lembrando que isso não quebra nem infringe nenhuma regra da plataforma e é permitido pela mesma. Se desejar saber mais sobre isso criei um vídeo explicativo: http://bit.ly/3ZPIimQ
+";texto;NAO;1;NAO;1;SIM;5;2d620397e590afb764f6;2026-10-07T19:22:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;NAO;SIM;SIM
+twitch;Therm1te_;gaules;319238524020;28a70af2dac5bb5d24f1;8;14:39:09;14:35;"Novo Uniforme Oficial G3X --> https://storebrasil.kingsleague.pro/p/camisa-g3x-kings-league-adidas-masculina-FBA-833C-030
+";texto;NAO;1;NAO;1;SIM;3;54070e7e7c7ac5abe507;2026-10-07T19:22:22+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;2;NAO;SIM;SIM
+twitch;Gaules;gaules;319238524020;201eb43ad28901de813f;9;14:39:26;14:35;"TRIBO, LANÇOU! AGON QD-OLED 27” com 240Hz e 0,03ms. Confira: https://www.mercadolivre.com.br/aoc-gaming-q27g4zdr-27-preto/p/MLB78832321
+";texto;SIM;2;SIM;1;SIM;9;17e03ff78628039e7acd;2026-10-07T19:22:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;NAO;SIM;SIM
+twitch;Gaules;gaules;319238524020;cacbf969592cd9788984;10;14:39:27;14:35;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-10-07T19:22:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;NAO;SIM;SIM
+twitch;Gaules;gaules;319098435701;435e3e30723bad910cdb;1;00:17:32;00:15;"Quer dar a god para sua coluna? Acesse Flexform e confira: https://bit.ly/gaules-flexform
+";texto;NAO;1;NAO;1;SIM;2;03f999470cb2291f01cd;2026-09-29T20:11:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;9;NAO;SIM;SIM
+twitch;Gaules;gaules;319098435701;8837df231d7085c50a53;2;00:17:32;00:15;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;SIM;37;f839425730e6c5585e8b;2026-09-29T20:11:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;NAO;SIM;SIM
+twitch;zkttz_1337;gaules;319098435701;d2fb2f6d127157d55d15;3;00:20:14;00:20;"Sol
+";texto;NAO;1;NAO;1;NAO;1;3222736407d30dc703a1;2026-09-29T20:11:23+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;7;NAO;SIM;SIM
+twitch;Gaules;gaules;319098435701;06523f6392d3864a2196;4;00:20:14;00:20;"Todos subs ganham um capacete da Tribo ao lado do nick, 2x mais Gaupoints, não pega ads e não é afetado pelo modo lento do chat! Vire um sub em: https://www.twitch.tv/products/gaules
+";texto;NAO;1;NAO;1;SIM;8;5f0f27b39016cd213735;2026-09-29T20:11:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;NAO;SIM;SIM
+twitch;Gaules;gaules;319098435701;2a9d7e66940cfe87bf87;5;01:29:55;01:25;"Obrigado @ZEHCKA por fazer parte da tribo por 67 meses! [emote:<3]
+";texto;NAO;1;NAO;1;NAO;1;f9b4fb1861020066033d;2026-09-29T20:11:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;<3;5;NAO;SIM;SIM
+twitch;robertocesarlopes;gaules;319098435701;8b163d207465fe13d131;6;01:47:28;01:45;"[emote:DinoDance] [emote:DinoDance] [emote:DinoDance]
+";emotes;NAO;1;NAO;1;NAO;1;9119de5a415de0614bdf;2026-09-29T20:11:23+00:00;;display_only;partial_or_unverified;Subscriber;DinoDance | DinoDance | DinoDance;4;NAO;SIM;SIM
+twitch;Gaules;gaules;319098435701;8fabb0f04d6e1cb9d962;7;01:47:28;01:45;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-09-29T20:11:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;NAO;SIM;SIM
+twitch;Gaules;gaules;319098435701;503533226ec56e8f03c5;8;01:47:29;01:45;"TRIBO, LANÇOU! AGON QD-OLED 27” com 240Hz e 0,03ms. Confira: https://www.mercadolivre.com.br/aoc-gaming-q27g4zdr-27-preto/p/MLB78832321
+";texto;NAO;1;NAO;1;SIM;9;17e03ff78628039e7acd;2026-09-29T20:11:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;NAO;SIM;SIM
+twitch;zkttz_1337;gaules;319098435701;4de44bffb3af653a3981;9;02:05:50;02:05;"[emote:gaules777]
+";emotes;NAO;1;NAO;1;NAO;1;8dc02af07f043a170126;2026-09-29T20:11:23+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;gaules777;1;NAO;SIM;SIM
+twitch;Gaules;gaules;319098435701;2ea8323767c628eede95;10;02:05:51;02:05;"https://www.g3x.gg -> Se torne Sócio Fundador do G3X, participe da criação do Centro de Treinamento do nosso time e garanta seu kit exclusivo! [emote:gaulesG3XFC]
+";texto;NAO;1;NAO;1;SIM;13;fbf91fb0531825a2153b;2026-09-29T20:11:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;gaulesG3XFC;0;NAO;SIM;SIM
+twitch;wallacebkenpachi;gaules;318998785397;9dafa8b748937a646bd1;1;00:12:19;00:10;"foi de arrasta
+";texto;NAO;1;NAO;1;NAO;1;4a207b0a4dbc16e4bf95;2026-09-18T05:15:21+00:00;;display_only;partial_or_unverified;;;9;NAO;NAO;SIM
+twitch;Gaules;gaules;318998785397;4008d57df2a5fdb92cba;2;00:12:19;00:10;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;SIM;37;f839425730e6c5585e8b;2026-09-18T05:15:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;NAO;NAO;SIM
+twitch;jesusdebikee;gaules;318998785397;b1271811f6bd1087954e;3;00:26:05;00:25;"já faz uma semana Gau não aparece
+";texto;NAO;1;NAO;1;NAO;1;5165539df038b6144984;2026-09-18T05:15:21+00:00;;display_only;partial_or_unverified;;;7;NAO;NAO;SIM
+twitch;Gaules;gaules;318998785397;a169697d5812a8db7f3e;4;00:26:13;00:25;"OneBlade. Feito para cortar o pelo, não a pele! https://link.amazon/B06qLXLip
+";texto;SIM;2;SIM;1;SIM;7;7dbd2214ad78a16b85fe;2026-09-18T05:15:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;NAO;NAO;SIM
+twitch;Rowzigrus;gaules;318998785397;e07079c0a0af8a935c5a;5;00:30:13;00:30;"'@jesusdebikee Ta tendo Stream nas outras plataformas rei, aqui não
+";texto;NAO;1;NAO;1;NAO;1;28fc5945959e967c4ca5;2026-09-18T05:15:21+00:00;;display_only;partial_or_unverified;Moderator;;5;NAO;NAO;SIM
+twitch;jesusdebikee;gaules;318998785397;91c8d3c39bacd1d86055;6;00:31:24;00:30;"vlw mestre
+";texto;NAO;1;NAO;1;NAO;1;5e70f36f0a2b250d95dc;2026-09-18T05:15:21+00:00;;display_only;partial_or_unverified;;;4;NAO;NAO;SIM
+twitch;Gaules;gaules;318998785397;5308806fea6343bda48e;7;00:31:24;00:30;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-09-18T05:15:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;NAO;NAO;SIM
+twitch;Gaules;gaules;318998785397;3e38d3e76dbc0a4794c1;8;00:31:30;00:30;"OneBlade. Feito para cortar o pelo, não a pele! https://link.amazon/B06qLXLip
+";texto;SIM;2;SIM;1;SIM;7;7dbd2214ad78a16b85fe;2026-09-18T05:15:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;NAO;NAO;SIM
+twitch;kininho;gaules;318998785397;c9fbf60db93bd1d754ed;9;00:44:08;00:40;"!followage
+";comando;NAO;1;NAO;1;NAO;1;6cf9e011a7643304583c;2026-09-18T05:15:21+00:00;;display_only;partial_or_unverified;;;1;NAO;NAO;SIM
+twitch;Gaules;gaules;318998785397;a2e690ef99c5bd66c00f;10;00:44:09;00:40;"'@kininho segue o canal há 8 anos 5 meses 9 dias 13 horas 16 minutos !
+";texto;NAO;1;NAO;1;NAO;1;632837d9cd8f860e24d1;2026-09-18T05:15:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;NAO;NAO;SIM
+twitch;Gaules;gaules;319055091572;9b165b8af99122727883;1;00:12:53;00:10;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;SIM;37;f839425730e6c5585e8b;2026-09-16T18:27:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;9;NAO;NAO;SIM
+twitch;Gaules;gaules;319055091572;ba708912f596a0da27e8;2;00:12:53;00:10;"Conheça os novos planos do Sócio Fundador do G3X e ajude a construir nosso CT: https://g3x.gg
+";texto;NAO;1;NAO;1;SIM;3;a33e7f06116327058f26;2026-09-16T18:27:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;NAO;NAO;SIM
+twitch;FilipeMrK;gaules;319055091572;dac2e9eec8f421f2e252;3;00:13:18;00:10;"aa
+";texto;NAO;1;NAO;1;NAO;1;9366ec57f1ec8fdbd0eb;2026-09-16T18:27:52+00:00;;display_only;partial_or_unverified;Subscriber;;7;NAO;NAO;SIM
+twitch;Rowzigrus;gaules;319055091572;3eb7929c7e25c32b6431;4;00:14:22;00:10;"'@FilipeMrK [emote:akamepNoted]
+";texto;NAO;1;NAO;1;NAO;1;a2692369dfd3474f78c3;2026-09-16T18:27:52+00:00;;display_only;partial_or_unverified;Moderator;akamepNoted;6;NAO;NAO;SIM
+twitch;Gaules;gaules;319055091572;bdc71cbaf6caa951634d;5;00:14:22;00:10;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-09-16T18:27:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;NAO;NAO;SIM
+twitch;Gaules;gaules;319055091572;8bf942b0089ddf30ac78;6;00:14:23;00:10;"Quer ganhar um R$1.000,00 na hora? Participe da Promo Bauducco®️ Encontre o B Premiado e descubra como. ➡️ https://bpremiado.bauduccotododia.com.br/
+";texto;NAO;1;NAO;1;NAO;1;a79d894854de61d98e09;2026-09-16T18:27:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;4;NAO;NAO;SIM
+twitch;FilipeMrK;gaules;319055091572;5919647c5d4b443326f6;7;00:27:26;00:25;"'@Rowzigrus [emote:HypeCool]
+";texto;NAO;1;NAO;1;NAO;1;2896afd2ec490c86ef31;2026-09-16T18:27:52+00:00;;display_only;partial_or_unverified;Subscriber;HypeCool;3;NAO;NAO;SIM
+twitch;Gaules;gaules;319055091572;fb8ddb348db3727677f0;8;00:27:27;00:25;"https://www.g3x.gg -> Se torne Sócio Fundador do G3X, participe da criação do Centro de Treinamento do nosso time e garanta seu kit exclusivo! [emote:gaulesG3XFC]
+";texto;NAO;1;NAO;1;SIM;13;fbf91fb0531825a2153b;2026-09-16T18:27:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;gaulesG3XFC;2;NAO;NAO;SIM
+twitch;FilipeMrK;gaules;319055091572;43f9402894dc05b7aeaa;9;00:27:33;00:25;"[emote:gaules777]
+";emotes;NAO;1;NAO;1;NAO;1;276d8145c9d261a78100;2026-09-16T18:27:52+00:00;;display_only;partial_or_unverified;Subscriber;gaules777;1;NAO;NAO;SIM
+twitch;Gaules;gaules;319055091572;621e8255deef1a94885a;10;00:27:42;00:25;"COMUNIDADE OFICIAL AGON BY AOC! Entre no Discord: https://discord.gg/agon
+";texto;NAO;1;NAO;1;SIM;18;37edcc9ee01d79af0c85;2026-09-16T18:27:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;NAO;NAO;SIM
+twitch;Gaules;gaules;318890496245;f86ced197aec37931d69;1;14:12:13;14:10;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;NAO;1;NAO;1;SIM;21;9dbeef4c89a1dfad0478;2026-09-05T19:06:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;9;NAO;NAO;SIM
+twitch;nitr0z;gaules;318890496245;eee8ec85566bd7efb6ea;2;14:21:01;14:20;"!loja
+";comando;NAO;1;NAO;1;NAO;1;ff30bad3b822206821dc;2026-09-05T19:06:22+00:00;;display_only;partial_or_unverified;Bits;;8;NAO;NAO;SIM
+twitch;StreamElements;gaules;318890496245;493db39bbd09e5c987ce;3;14:21:01;14:20;"'@nitr0z nitr0z https://streamelements.com/gaules/store Redes Sociais da Loja, fique por dentro de tudo!
+";texto;NAO;1;NAO;1;NAO;1;ff1095261d8df10c2b1f;2026-09-05T19:06:22+00:00;;display_only;partial_or_unverified;Moderator;;7;NAO;NAO;SIM
+twitch;Gaules;gaules;318890496245;ceab2092db0aed6af43b;4;14:21:06;14:20;"Confira os periféricos da Corsair https://corsairbr.short.gy/GaulesK70pro
+";texto;NAO;1;NAO;1;SIM;11;ff380a82858e1c3fc7e1;2026-09-05T19:06:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;NAO;NAO;SIM
+twitch;Gaules;gaules;318890496245;797dc20b0bdc5fc1ca8c;5;14:21:07;14:20;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;SIM;37;f839425730e6c5585e8b;2026-09-05T19:06:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;NAO;NAO;SIM
+twitch;DanielBnd_;gaules;318890496245;727aa18e8c596a465284;6;14:29:46;14:25;"!jogos
+";comando;NAO;1;NAO;1;NAO;1;eff12d253aafc58bd2bc;2026-09-05T19:06:22+00:00;;display_only;partial_or_unverified;;;4;NAO;NAO;SIM
+twitch;StreamElements;gaules;318890496245;11c3538e75b4f6cd321b;7;14:29:46;14:25;"'@DanielBnd_ DanielBnd_ JOGOS MADRUGADA DO DIA 08/09 -> FISSURE Playground 3 || MD3 || 9Z x 5stars às 00h00 || Legacy x magic ás 00h00 || The MongolZ vs MIBR ás 03h00 || Faze vs Alliance ás 03h00 || PARIVISION vs TYLOO ás 06h00 || BETBOOM vs BIG ás 06h00 || G2 vs Astralis ás 09h00 || FURIA vs GamerLegion ás 09h00 || OS HORÁRIOS/JOGOS PODEM SOFRER ALTERAÇÕES! MAIS INFOS EM -> https://www.hltv.org/matches
+";texto;NAO;1;NAO;1;NAO;1;c9600ffa86d6491f7198;2026-09-05T19:06:22+00:00;;display_only;partial_or_unverified;Moderator;;3;NAO;NAO;SIM
+twitch;Gaules;gaules;318890496245;e4962162c0699180b73b;8;14:30:08;14:30;"COMUNIDADE OFICIAL AGON BY AOC! Entre no Discord: https://discord.gg/agon
+";texto;NAO;1;NAO;1;SIM;18;37edcc9ee01d79af0c85;2026-09-05T19:06:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;NAO;NAO;SIM
+twitch;Gaules;gaules;318890496245;3fdbeb99415845de3470;9;14:56:03;14:55;"Obrigado @KROIIZ por fazer parte da tribo por 53 meses! [emote:<3]
+";texto;NAO;1;NAO;1;NAO;1;452254488616a2650d6f;2026-09-05T19:06:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;<3;1;NAO;NAO;SIM
+twitch;Gaules;gaules;318890496245;660625465d6aa80f9518;10;14:56:04;14:55;"https://www.g3x.gg -> Se torne Sócio Fundador do G3X, participe da criação do Centro de Treinamento do nosso time e garanta seu kit exclusivo! [emote:gaulesG3XFC]
+";texto;NAO;1;NAO;1;SIM;13;fbf91fb0531825a2153b;2026-09-05T19:06:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;gaulesG3XFC;0;NAO;NAO;SIM
+twitch;StreamElements;gaules;318872318325;81203732b1e21d8fb098;1;09:49:56;09:45;"'@jmiranda007 jmiranda007 JOGOS 05/09 -> BLAST Open Porto || MD3 || Spirit x Falcons às 11h00 || Vitality x MOUZ às 14h30 || OS HORÁRIOS/JOGOS PODEM SOFRER ALTERAÇÕES! MAIS INFOS EM -> https://www.hltv.org/matches
+";texto;NAO;1;NAO;1;NAO;1;88c499ac484be1987868;2026-09-03T14:10:22+00:00;;display_only;partial_or_unverified;Moderator;;9;NAO;NAO;SIM
+twitch;Gaules;gaules;318872318325;b2086d63bc9fdf929a82;2;09:50:06;09:50;"COMUNIDADE OFICIAL AGON BY AOC! Entre no Discord: https://discord.gg/agon
+";texto;SIM;2;SIM;1;SIM;18;37edcc9ee01d79af0c85;2026-09-03T14:10:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;NAO;NAO;SIM
+twitch;Gaules;gaules;318872318325;fc4b6bb981b3de0d41ed;3;09:50:06;09:50;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-09-03T14:10:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;NAO;NAO;SIM
+twitch;Gaules;gaules;318872318325;7c0cf0fc62970a3c7e4f;4;10:00:03;10:00;"Obrigado @LUANJND por fazer parte da tribo por 43 meses! [emote:<3]
+";texto;NAO;1;NAO;1;NAO;1;a12145359a17b1788581;2026-09-03T14:10:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;<3;6;NAO;NAO;SIM
+twitch;Gaules;gaules;318872318325;5a3e34f76369787cf62c;5;10:00:04;10:00;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;SIM;37;f839425730e6c5585e8b;2026-09-03T14:10:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;NAO;NAO;SIM
+twitch;Gaules;gaules;318872318325;8dab67c2e03b1fac1d71;6;10:01:24;10:00;"Obrigado @ANDRLUIZZ7 por fazer parte da tribo por 36 meses! [emote:<3]
+";texto;NAO;1;NAO;1;NAO;1;5c85440fd36f2725343c;2026-09-03T14:10:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;<3;4;NAO;NAO;SIM
+twitch;Gaules;gaules;318872318325;20b38fdf6ae3fe19da74;7;10:01:25;10:00;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;NAO;1;NAO;1;SIM;23;7be08941a3d02b4b6363;2026-09-03T14:10:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;NAO;NAO;SIM
+twitch;rzl_demon;gaules;318872318325;c74a3b62110b7cc08272;8;10:03:09;10:00;"Opa n foi o sub
+";texto;NAO;1;NAO;1;NAO;1;34b5dfb70d82c1f3f21c;2026-09-03T14:10:22+00:00;;display_only;partial_or_unverified;Subscriber;;2;NAO;NAO;SIM
+twitch;rzl_demon;gaules;318872318325;f864b0177105b921439c;9;10:04:19;10:00;"Eita
+";texto;NAO;1;NAO;1;NAO;1;084297ec17170620ac5a;2026-09-03T14:10:22+00:00;;display_only;partial_or_unverified;Subscriber;;1;NAO;NAO;SIM
+twitch;Gaules;gaules;318872318325;f868e6d225e2a404451b;10;10:04:36;10:00;"COMUNIDADE OFICIAL AGON BY AOC! Entre no Discord: https://discord.gg/agon
+";texto;SIM;2;SIM;1;SIM;18;37edcc9ee01d79af0c85;2026-09-03T14:10:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;NAO;NAO;SIM
+twitch;Gaules;gaules;318936004468;755656d27d92eccbecd9;1;09:58:16;09:55;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-09-02T11:31:37+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;9;NAO;NAO;SIM
+twitch;malanndrex;gaules;318936004468;a60424111c91d752de43;2;09:58:21;09:55;"Lucas paqueta
+";texto;NAO;1;NAO;1;NAO;1;102da4af24841298db02;2026-09-02T11:31:37+00:00;;display_only;partial_or_unverified;;;8;NAO;NAO;SIM
+twitch;Gaules;gaules;318936004468;f5cb900d85e33284b0cb;3;09:58:36;09:55;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;NAO;1;NAO;1;SIM;18;c2c284de4ffdf7bd8e70;2026-09-02T11:31:37+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;NAO;NAO;SIM
+twitch;Gaules;gaules;318936004468;730cd4c529270bdccbc0;4;09:58:37;09:55;"https://www.g3x.gg -> Se torne Sócio Fundador do G3X, participe da criação do Centro de Treinamento do nosso time e garanta seu kit exclusivo! [emote:gaulesG3XFC]
+";texto;NAO;1;NAO;1;SIM;13;fbf91fb0531825a2153b;2026-09-02T11:31:37+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;gaulesG3XFC;6;NAO;NAO;SIM
+twitch;malanndrex;gaules;318936004468;c8f7542c5d7e9e1752e3;5;09:59:17;09:55;"oxi
+";texto;NAO;1;NAO;1;NAO;1;95cdc6a5cd68845c6eba;2026-09-02T11:31:37+00:00;;display_only;partial_or_unverified;;;5;NAO;NAO;SIM
+twitch;Gaules;gaules;318936004468;0e4c94f399545b4bfc3c;6;09:59:17;09:55;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;SIM;37;f839425730e6c5585e8b;2026-09-02T11:31:37+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;4;NAO;NAO;SIM
+twitch;fherdinando;gaules;318936004468;b8945cf5be16ffabf5d4;7;10:00:07;10:00;"https://sociosofredor.com/ Conheça a nossa Rede Social e torça junto com a Tribo!
+";texto;NAO;1;NAO;1;SIM;4;611b90053c95c7ec1113;2026-09-02T11:31:37+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;3;NAO;NAO;SIM
+twitch;malanndrex;gaules;318936004468;a3bcac759ee0611f2d68;8;10:00:25;10:00;"o que houve ferdinando
+";texto;NAO;1;NAO;1;NAO;1;7bc1ad9d644cc9f5ce94;2026-09-02T11:31:37+00:00;;display_only;partial_or_unverified;;;2;NAO;NAO;SIM
+twitch;Gaules;gaules;318936004468;3c1b1170da428a439157;9;10:00:36;10:00;"Vem pro alambrado com a torcida organizada! https://www.instagram.com/topahg3x
+";texto;NAO;1;NAO;1;SIM;7;edb05785b513bccb71fd;2026-09-02T11:31:37+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;NAO;NAO;SIM
+twitch;fherdinando;gaules;318936004468;44c66385d582c9ff0254;10;10:01:55;10:00;"'@malanndrex Gau chegou pras gameplays [emote:PewPewPew]
+";texto;NAO;1;NAO;1;NAO;1;7f9e804034da7155c9aa;2026-09-02T11:31:37+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;PewPewPew;0;NAO;NAO;SIM
+twitch;arianegbar;gaules;318929329780;c0c1608a5f6b17114d4a;1;06:57:38;06:55;"esse
+";texto;NAO;1;NAO;1;NAO;1;8ebb5323abd1f1b2a1e6;2026-09-01T16:50:21+00:00;;display_only;partial_or_unverified;;;9;NAO;NAO;SIM
+twitch;fherdinando;gaules;318929329780;548f6fe4f7896e8550aa;2;06:57:40;06:55;"'@arianegbar Project Zomboid
+";texto;NAO;1;NAO;1;NAO;1;3721583d0fcccec53d2f;2026-09-01T16:50:21+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;8;NAO;NAO;SIM
+twitch;Gaules;gaules;318929329780;5d127165baa2945af115;3;06:57:41;06:55;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;SIM;37;f839425730e6c5585e8b;2026-09-01T16:50:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;NAO;NAO;SIM
+twitch;Gaules;gaules;318929329780;40735893933777813245;4;06:57:56;06:55;"Confira os periféricos da Corsair https://corsairbr.short.gy/GaulesK70pro
+";texto;NAO;1;NAO;1;SIM;11;ff380a82858e1c3fc7e1;2026-09-01T16:50:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;NAO;NAO;SIM
+twitch;Gaules;gaules;318929329780;10b579f683fbae23a9b5;5;06:57:56;06:55;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-09-01T16:50:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;NAO;NAO;SIM
+twitch;tomzinho_ets2;gaules;318929329780;3f82cd493325fd42a9f0;6;07:23:17;07:20;"bom dia
+";texto;NAO;1;NAO;1;NAO;1;ed504904c05603881269;2026-09-01T16:50:21+00:00;;display_only;partial_or_unverified;;;4;NAO;NAO;SIM
+twitch;fherdinando;gaules;318929329780;0fcefd31eff886093630;7;07:25:01;07:25;"'@tomzinho_ets2 Aoba, bom dia
+";texto;NAO;1;NAO;1;NAO;1;5cbd045ea9f854919b3c;2026-09-01T16:50:21+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;3;NAO;NAO;SIM
+twitch;Gaules;gaules;318929329780;b13d46f4b69491a45637;8;07:25:25;07:25;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;NAO;1;NAO;1;SIM;18;c2c284de4ffdf7bd8e70;2026-09-01T16:50:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;NAO;NAO;SIM
+twitch;Gaules;gaules;318929329780;339b920a95d9d7aeaba8;9;07:25:25;07:25;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;NAO;1;NAO;1;SIM;23;7be08941a3d02b4b6363;2026-09-01T16:50:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;NAO;NAO;SIM
+twitch;fherdinando;gaules;318929329780;75f7ea21b93d82f27407;10;07:30:10;07:30;"https://sociosofredor.com/ Conheça a nossa Rede Social e torça junto com a Tribo!
+";texto;NAO;1;NAO;1;SIM;4;611b90053c95c7ec1113;2026-09-01T16:50:21+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;0;NAO;NAO;SIM
+twitch;Gaules;gaules;318928257268;9b6abeabda33f9e06a19;1;12:29:55;12:25;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;SIM;2;SIM;1;SIM;37;f839425730e6c5585e8b;2026-09-01T12:35:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;9;NAO;NAO;SIM
+twitch;luaangarciaa;gaules;318928257268;6487cc2e8ec22ca6b767;2;12:33:55;12:30;"!csmoney
+";comando;NAO;1;NAO;1;NAO;1;d2c6c416e6bf8600c20e;2026-09-01T12:35:21+00:00;;display_only;partial_or_unverified;;;8;NAO;NAO;SIM
+twitch;Gaules;gaules;318928257268;06715a3f8279b48b61aa;3;12:33:55;12:30;"'@luaangarciaa Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;NAO;1;adfd34e703fa30b5196a;2026-09-01T12:35:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;NAO;NAO;SIM
+twitch;Gaules;gaules;318928257268;8025028100ee06b3f50b;4;12:33:55;12:30;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;SIM;2;SIM;1;SIM;37;f839425730e6c5585e8b;2026-09-01T12:35:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;NAO;NAO;SIM
+twitch;Gaules;gaules;318928257268;6921c7dfba20e1f97e8b;5;12:33:55;12:30;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-09-01T12:35:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;NAO;NAO;SIM
+twitch;Gaules;gaules;318928257268;b45901ccc6af9ddc97e6;6;12:43:51;12:40;"Obrigado @FELIPE2079 por fazer parte da tribo por 52 meses! [emote:<3]
+";texto;NAO;1;NAO;1;NAO;1;108c0efd0ba049e28cc8;2026-09-01T12:35:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;<3;4;NAO;NAO;SIM
+twitch;Gaules;gaules;318928257268;8a9c2615f57888f785ce;7;12:43:52;12:40;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;NAO;1;NAO;1;SIM;23;7be08941a3d02b4b6363;2026-09-01T12:35:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;NAO;NAO;SIM
+twitch;vascoyu;gaules;318928257268;544ee8c802d736118eb0;8;12:47:13;12:45;"que dia que a fúria joga o playoff
+";texto;NAO;1;NAO;1;NAO;1;0bd5f1e0f7941b154b53;2026-09-01T12:35:21+00:00;;display_only;partial_or_unverified;;;2;NAO;NAO;SIM
+twitch;Gaules;gaules;318928257268;471ba03a2ea21146cdf6;9;12:47:25;12:45;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;NAO;1;NAO;1;SIM;18;c2c284de4ffdf7bd8e70;2026-09-01T12:35:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;NAO;NAO;SIM
+twitch;Gaules;gaules;318928257268;f903e25dafb2ab6fcf7f;10;12:47:25;12:45;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;NAO;1;NAO;1;SIM;21;9dbeef4c89a1dfad0478;2026-09-01T12:35:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;NAO;NAO;SIM
+twitch;Gaules;gaules;318849434997;aacdff8193b3b76e1094;1;08:06:29;08:05;"USE O CÓDIGO ""FREEZETIME"" - para ganhar FREE $0.7 e +10% de REFIL! https://hellca.se/4jDeCln
+";texto;NAO;1;NAO;1;SIM;2;fc0be99bfb87780bb277;2026-08-31T17:47:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;9;NAO;NAO;SIM
+twitch;Gaules;gaules;318849434997;e92eb396a5af7bdf21d6;2;08:06:29;08:05;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-08-31T17:47:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;NAO;NAO;SIM
+twitch;Gaules;gaules;318849434997;82f64e58db06aa2bce72;3;08:22:58;08:20;"Obrigado @VICTOR_VALIM por fazer parte da tribo por 17 meses! [emote:<3]
+";texto;NAO;1;NAO;1;NAO;1;843677769cc706f92c01;2026-08-31T17:47:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;<3;7;NAO;NAO;SIM
+twitch;Gaules;gaules;318849434997;67c162ffd6e3c8d9dc38;4;08:22:59;08:20;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;NAO;1;NAO;1;SIM;21;9dbeef4c89a1dfad0478;2026-08-31T17:47:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;NAO;NAO;SIM
+twitch;LuigyLive;gaules;318849434997;1a1a9973b5aca80e35c0;5;08:23:40;08:20;"[emote:NotLikeThis]
+";emotes;NAO;1;NAO;1;NAO;1;ad30e830fe555a259094;2026-08-31T17:47:22+00:00;;display_only;partial_or_unverified;;NotLikeThis;5;NAO;NAO;SIM
+twitch;Gaules;gaules;318849434997;575ec3b98d9b29c22f12;6;08:23:41;08:20;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;NAO;1;NAO;1;SIM;23;7be08941a3d02b4b6363;2026-08-31T17:47:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;4;NAO;NAO;SIM
+twitch;fherdinando;gaules;318849434997;e96945a82b3a49ed8e76;7;08:25:11;08:25;"https://sociosofredor.com/ Conheça a nossa Rede Social e torça junto com a Tribo!
+";texto;NAO;1;NAO;1;SIM;4;611b90053c95c7ec1113;2026-08-31T17:47:22+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;3;NAO;NAO;SIM
+twitch;Gaules;gaules;318849434997;894d3ae938ce884e7ae2;8;08:25:25;08:25;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;NAO;1;NAO;1;SIM;18;c2c284de4ffdf7bd8e70;2026-08-31T17:47:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;NAO;NAO;SIM
+twitch;Gaules;gaules;318849434997;b10c5737e3a3b9cdbd7e;9;08:25:25;08:25;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;SIM;37;f839425730e6c5585e8b;2026-08-31T17:47:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;NAO;NAO;SIM
+twitch;victor_valim;gaules;318849434997;56d6644cb61bc5ab5af9;10;08:28:43;08:25;"!points
+";comando;NAO;1;NAO;1;NAO;1;f0d62c0bf2b5d08541c3;2026-08-31T17:47:22+00:00;;display_only;partial_or_unverified;Subscriber | Prime;;0;NAO;NAO;SIM
+twitch;Gaules;gaules;318770536310;6f3e4a29b72e4c91b9a9;1;13:15:24;13:15;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-08-29T17:43:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;9;NAO;NAO;SIM
+twitch;badgojou;gaules;318770536310;a7e1eac2f41cbc54dd6d;2;13:18:46;13:15;"!furia
+";comando;NAO;1;NAO;1;NAO;1;e67aee7891bf6480c529;2026-08-29T17:43:52+00:00;;display_only;partial_or_unverified;Subscriber;;8;NAO;NAO;SIM
+twitch;StreamElements;gaules;318770536310;0625dc6ac5b2529d7f38;3;13:18:47;13:15;"'@badgojou badgojouA Furia jogou contra a M80 e venceu (2-0). Joga no dia 31/08 às 06h00 contra a Spirit pela BLAST OPEN Porto 2026! OS HORÁRIOS/JOGOS PODEM SOFRER ALTERAÇÕES! MAIS INFOS EM -> https://www.hltv.org/matches
+";texto;NAO;1;NAO;1;NAO;1;1e08964503af8abdfdc8;2026-08-29T17:43:52+00:00;;display_only;partial_or_unverified;Moderator;;7;NAO;NAO;SIM
+twitch;Gaules;gaules;318770536310;88861ae4ec589426b80e;4;13:18:55;13:15;"Participe dos Sorteios do Freezetime! https://hellcase.com/giveaways/user/blastfreezetime
+";texto;NAO;1;NAO;1;SIM;2;9d8c856c3c1c430a111b;2026-08-29T17:43:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;NAO;NAO;SIM
+twitch;Gaules;gaules;318770536310;ca559fbec0c0adb83c3a;5;13:18:55;13:15;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;SIM;37;f839425730e6c5585e8b;2026-08-29T17:43:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;NAO;NAO;SIM
+twitch;RVGdota;gaules;318770536310;5a7bd8962f1ac8651e13;6;13:25:30;13:25;"alguém tem uma key sobrando desse jogo?
+";texto;NAO;1;NAO;1;NAO;1;cebbf464bfe1c10b12e3;2026-08-29T17:43:52+00:00;;display_only;partial_or_unverified;;;4;NAO;NAO;SIM
+twitch;Gaules;gaules;318770536310;583ecc2ec580c43dff7d;7;13:25:30;13:25;"Todos subs ganham um capacete da Tribo ao lado do nick, 2x mais Gaupoints, não pega ads e não é afetado pelo modo lento do chat! Vire um sub em: https://www.twitch.tv/products/gaules
+";texto;NAO;1;NAO;1;SIM;8;5f0f27b39016cd213735;2026-08-29T17:43:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;NAO;NAO;SIM
+twitch;gugs_gg;gaules;318770536310;e32579ff3fdb5355628a;8;13:42:04;13:40;"f
+";texto;NAO;1;NAO;1;NAO;1;4cb021c001d971c87c29;2026-08-29T17:43:52+00:00;;display_only;partial_or_unverified;;;2;NAO;NAO;SIM
+twitch;Gaules;gaules;318770536310;c4686174c217c46e2084;9;13:42:25;13:40;"COMUNIDADE OFICIAL AGON BY AOC! Entre no Discord: https://discord.gg/agon
+";texto;NAO;1;NAO;1;SIM;18;37edcc9ee01d79af0c85;2026-08-29T17:43:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;NAO;NAO;SIM
+twitch;Gaules;gaules;318770536310;79f4c2a1a01ce34ff592;10;13:42:26;13:40;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;NAO;1;NAO;1;SIM;23;7be08941a3d02b4b6363;2026-08-29T17:43:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;NAO;NAO;SIM
+twitch;Gaules;gaules;318752710262;651db80fdc75bc07900e;1;13:11:27;13:10;"https://www.g3x.gg -> Se torne Sócio Fundador do G3X, participe da criação do Centro de Treinamento do nosso time e garanta seu kit exclusivo! [emote:gaulesG3XFC]
+";texto;NAO;1;NAO;1;SIM;13;fbf91fb0531825a2153b;2026-08-27T17:31:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;gaulesG3XFC;9;NAO;NAO;SIM
+twitch;Gaules;gaules;318752710262;086dd111ec84ecd19604;2;13:17:29;13:15;"Agora você é um guerreiro gaules e está livre dos ads e ainda ganhou 1000 gaupoints! Use os emotes sem moderação, @KRUSTZINGGG! 👊🏻
+";texto;NAO;1;NAO;1;NAO;1;8ff46173ebdce402b425;2026-08-27T17:31:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;NAO;NAO;SIM
+twitch;Gaules;gaules;318752710262;6bf07581fa51b0902c0f;3;13:17:30;13:15;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;SIM;37;f839425730e6c5585e8b;2026-08-27T17:31:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;NAO;NAO;SIM
+twitch;Gaules;gaules;318752710262;25d312e99a6491fdfb01;4;13:18:46;13:15;"Obrigado @KRUSTZINGGG por fazer parte da tribo por 35 meses! [emote:<3]
+";texto;NAO;1;NAO;1;NAO;1;57c7b7da2bad3c27fd44;2026-08-27T17:31:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;<3;6;NAO;NAO;SIM
+twitch;Gaules;gaules;318752710262;a20c6054e9063ca88d59;5;13:18:47;13:15;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;NAO;1;NAO;1;SIM;21;9dbeef4c89a1dfad0478;2026-08-27T17:31:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;NAO;NAO;SIM
+twitch;01muppet;gaules;318752710262;f2e98125041bfc5be7b6;6;13:21:13;13:20;"!pc
+";comando;NAO;1;NAO;1;NAO;1;daf8a5b19d0be890d4bd;2026-08-27T17:31:22+00:00;;display_only;partial_or_unverified;;;4;NAO;NAO;SIM
+twitch;Gaules;gaules;318752710262;36321b2b20578a97e022;7;13:21:13;13:20;"'@01muppet DESKTOP GAMER ALIENWARE AURORA R1513th Gen Intel(R) Core(TM) i9-14900KF 3.00 GHz / Memória 2 x 16GB / Placa de vídeo RTX 5090 / SSD NVME PCI-E 4.0 4TB / Cadeira Embody Gaming - Herman Miller / Monitor AGON PRO CS24A
+";texto;NAO;1;NAO;1;NAO;1;db1b8112b26fd3a6622d;2026-08-27T17:31:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;NAO;NAO;SIM
+twitch;Gaules;gaules;318752710262;50ff31f4dedd6056a6ce;8;13:21:25;13:20;"Confira os periféricos da Corsair https://corsairbr.short.gy/GaulesK70pro
+";texto;NAO;1;NAO;1;SIM;11;ff380a82858e1c3fc7e1;2026-08-27T17:31:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;NAO;NAO;SIM
+twitch;Gaules;gaules;318752710262;7494454bd44fe2ced461;9;13:21:25;13:20;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-08-27T17:31:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;NAO;NAO;SIM
+twitch;Krismic;gaules;318752710262;37d751d9be1261ba452c;10;13:30:25;13:30;"éfi
+";texto;NAO;1;NAO;1;NAO;1;bc9f8c3ebcbef26c3655;2026-08-27T17:31:22+00:00;;display_only;partial_or_unverified;;;0;NAO;NAO;SIM
+twitch;jmiranda007;gaules;318869029492;cf3930d1fe80c1326aa5;1;12:46:19;12:45;"!legacy
+";comando;NAO;1;NAO;1;NAO;1;c27659f47673551f53fd;2026-08-25T16:51:22+00:00;;display_only;partial_or_unverified;;;9;NAO;NAO;SIM
+twitch;StreamElements;gaules;318869029492;024a47da7d0207af98e1;2;12:46:20;12:45;"jmiranda007 A Legacy jogou contra a FUT e venceu (2-0) joga no dia 29/08 às 13h30 contra o vencedor de Falcons x Lynn Vision pela BLAST OPEN Porto 2026! OS HORÁRIOS/JOGOS PODEM SOFRER ALTERAÇÕES! MAIS INFOS EM -> https://www.hltv.org/matches
+";texto;NAO;1;NAO;1;NAO;1;d303510117f71674d83a;2026-08-25T16:51:22+00:00;;display_only;partial_or_unverified;Moderator;;8;NAO;NAO;SIM
+twitch;Gaules;gaules;318869029492;b241d8a28bf5e72f417a;3;12:46:25;12:45;"OneBlade. Feito para cortar o pelo, não a pele! https://link.amazon/B06qLXLip
+";texto;NAO;1;NAO;1;SIM;7;7dbd2214ad78a16b85fe;2026-08-25T16:51:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;NAO;NAO;SIM
+twitch;Gaules;gaules;318869029492;9c75297f96599cae1fea;4;12:46:25;12:45;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-08-25T16:51:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;NAO;NAO;SIM
+twitch;Gaules;gaules;318869029492;6c50f26307cdd6a1399d;5;12:47:39;12:45;"Agora você é um guerreiro gaules e está livre dos ads e ainda ganhou 1000 gaupoints! Use os emotes sem moderação, @DIEGOSAMT! 👊🏻
+";texto;NAO;1;NAO;1;NAO;1;4d62959aa4434dba17dd;2026-08-25T16:51:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;NAO;NAO;SIM
+twitch;Gaules;gaules;318869029492;17f88147ded1f188349e;6;12:47:39;12:45;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;NAO;1;NAO;1;SIM;23;7be08941a3d02b4b6363;2026-08-25T16:51:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;4;NAO;NAO;SIM
+twitch;caiohbg777;gaules;318869029492;6d15de872062105111dc;7;12:48:49;12:45;"!loja
+";comando;NAO;1;NAO;1;NAO;1;01edb416297d1667c715;2026-08-25T16:51:22+00:00;;display_only;partial_or_unverified;;;3;NAO;NAO;SIM
+twitch;StreamElements;gaules;318869029492;3712d4c7b88407a61b13;8;12:48:49;12:45;"'@caiohbg777 caiohbg777 https://streamelements.com/gaules/store Redes Sociais da Loja, fique por dentro de tudo!
+";texto;NAO;1;NAO;1;NAO;1;5a1617fa88448220e408;2026-08-25T16:51:22+00:00;;display_only;partial_or_unverified;Moderator;;2;NAO;NAO;SIM
+twitch;Gaules;gaules;318869029492;c5d8ce2902066bd008d2;9;12:48:55;12:45;"Conheça os novos planos do Sócio Fundador do G3X e ajude a construir nosso CT: https://g3x.gg
+";texto;NAO;1;NAO;1;SIM;3;a33e7f06116327058f26;2026-08-25T16:51:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;NAO;NAO;SIM
+twitch;Gaules;gaules;318869029492;ba214c94ee1df64ea621;10;12:48:55;12:45;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;NAO;1;NAO;1;SIM;21;9dbeef4c89a1dfad0478;2026-08-25T16:51:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;NAO;NAO;SIM
+twitch;Lanxaa;gaules;318864953076;8c82486a7de97c6373c9;1;12:07:27;12:05;"'@eredintw não
+";texto;NAO;1;NAO;1;NAO;1;cc7b6ab8ee4aec3f513a;2026-08-25T00:36:52+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;9;NAO;NAO;SIM
+twitch;leopopoldo;gaules;318864953076;ce352c0a66a8ee09616d;2;12:14:08;12:10;"livepix.gg/leopoldin01  pix
+";texto;NAO;1;NAO;1;NAO;1;16f80feb72d007aba959;2026-08-25T00:36:52+00:00;;display_only;partial_or_unverified;;;8;NAO;NAO;SIM
+twitch;Gaules;gaules;318864953076;ba91060c7c49c5db34ef;3;12:14:08;12:10;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;SIM;37;f839425730e6c5585e8b;2026-08-25T00:36:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;NAO;NAO;SIM
+twitch;Nightbot;gaules;318864953076;2e435c3edbff425684b5;4;12:14:09;12:10;"'@leopopoldo -> I'm only trying to help. [stop posting links] [warning]
+";texto;NAO;1;NAO;1;NAO;1;8d1bb249726f21af4a6f;2026-08-25T00:36:52+00:00;;display_only;partial_or_unverified;Moderator;;6;NAO;NAO;SIM
+twitch;Gaules;gaules;318864953076;f8ff53055c8ee253a293;5;12:14:23;12:10;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;NAO;1;NAO;1;SIM;18;c2c284de4ffdf7bd8e70;2026-08-25T00:36:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;NAO;NAO;SIM
+twitch;Artorius_;gaules;318864953076;3b881671103d8c5aeaf8;6;12:21:06;12:20;"Maluco segue desde 2021 e inventa de so mandar o Pix...
+";texto;NAO;1;NAO;1;NAO;1;1f9014aea672832633c6;2026-08-25T00:36:52+00:00;;display_only;partial_or_unverified;;;4;NAO;NAO;SIM
+twitch;Gaules;gaules;318864953076;121ed73ffda3fa6cc3dc;7;12:21:07;12:20;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-08-25T00:36:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;NAO;NAO;SIM
+twitch;Lanxaa;gaules;318864953076;3f7aa4e0bb00964f27cc;8;12:21:12;12:20;"'@Artorius_ loucura né
+";texto;NAO;1;NAO;1;NAO;1;25ec1954536d01664400;2026-08-25T00:36:52+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;2;NAO;NAO;SIM
+twitch;Gaules;gaules;318864953076;96ac5494dd6d451d895d;9;12:21:24;12:20;"Confira os periféricos da Corsair https://corsairbr.short.gy/GaulesK70pro
+";texto;NAO;1;NAO;1;SIM;11;ff380a82858e1c3fc7e1;2026-08-25T00:36:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;NAO;NAO;SIM
+twitch;Gaules;gaules;318864953076;0bae0742b08c851fb7b3;10;12:21:24;12:20;"https://www.g3x.gg -> Se torne Sócio Fundador do G3X, participe da criação do Centro de Treinamento do nosso time e garanta seu kit exclusivo! [emote:gaulesG3XFC]
+";texto;NAO;1;NAO;1;SIM;13;fbf91fb0531825a2153b;2026-08-25T00:36:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;gaulesG3XFC;0;NAO;NAO;SIM
+twitch;iuribitencourt;gaules;318863126516;c508c08f05f19c2bb917;1;20:04:12;20:00;"corina
+";texto;NAO;1;NAO;1;NAO;1;bacc1bf79e4f6ef80802;2026-08-24T22:13:52+00:00;;display_only;partial_or_unverified;;;9;NAO;NAO;SIM
+twitch;iuribitencourt;gaules;318863126516;a6ada760e84c6dc15ada;2;20:04:14;20:00;"cortina
+";texto;NAO;1;NAO;1;NAO;1;fc45a00edeaee0d717b0;2026-08-24T22:13:52+00:00;;display_only;partial_or_unverified;;;8;NAO;NAO;SIM
+twitch;Gaules;gaules;318863126516;d73b0d6d42367d43614a;3;20:04:23;20:00;"COMUNIDADE OFICIAL AGON BY AOC! Entre no Discord: https://discord.gg/agon
+";texto;NAO;1;NAO;1;SIM;18;37edcc9ee01d79af0c85;2026-08-24T22:13:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;NAO;NAO;SIM
+twitch;annefaely;gaules;318863126516;4bdcb535dca75aeff73e;4;20:05:05;20:05;"'@iuribitencourt boa noite! [emote:<3] o gau nao ta ao vivo, estamos em rerun (:
+";texto;NAO;1;NAO;1;NAO;1;74b3ab87c05e4fd6b644;2026-08-24T22:13:52+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;<3;6;NAO;NAO;SIM
+twitch;Gaules;gaules;318863126516;fbb1931c8fc50c23b75f;5;20:05:05;20:05;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;NAO;1;NAO;1;SIM;23;7be08941a3d02b4b6363;2026-08-24T22:13:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;NAO;NAO;SIM
+twitch;zxskankzx;gaules;318863126516;5ab743448a61785af997;6;20:05:30;20:05;"!furia]
+";comando;NAO;1;NAO;1;NAO;1;02bf97041c68441db830;2026-08-24T22:13:52+00:00;;display_only;partial_or_unverified;;;4;NAO;NAO;SIM
+twitch;zxskankzx;gaules;318863126516;4777badac28fb6606f01;7;20:05:37;20:05;"!furia
+";comando;NAO;1;NAO;1;NAO;1;9219c89dd42663d1b639;2026-08-24T22:13:52+00:00;;display_only;partial_or_unverified;;;3;NAO;NAO;SIM
+twitch;StreamElements;gaules;318863126516;5ad1f7f25d57680250de;8;20:05:38;20:05;"'@zxskankzx zxskankzx A FURIA joga contra a paiN no dia 26/08 às 12h30 pela BLAST OPEN Porto 2026! OS HORÁRIOS/JOGOS PODEM SOFRER ALTERAÇÕES! MAIS INFOS EM -> https://www.hltv.org/matches
+";texto;NAO;1;NAO;1;NAO;1;dc08f6a1f58bca29389c;2026-08-24T22:13:52+00:00;;display_only;partial_or_unverified;Moderator;;2;NAO;NAO;SIM
+twitch;Gaules;gaules;318863126516;00d2ca2254793ae70d36;9;20:05:53;20:05;"Aproveite as ofertas no dia do pagamento com o cupom 8DO8 no Kabum: https://kb1.me/gaupayday8do8
+";texto;NAO;1;NAO;1;NAO;1;d0e2247c78a98243fb5f;2026-08-24T22:13:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;NAO;NAO;SIM
+twitch;Gaules;gaules;318863126516;5d48d2ff967e76c5b419;10;20:05:53;20:05;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-08-24T22:13:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;NAO;NAO;SIM
+twitch;annefaely;gaules;318846177140;eee005b995efdff96950;1;17:30:08;17:30;"Novo Uniforme Oficial G3X --> https://storebrasil.kingsleague.pro/p/camisa-g3x-kings-league-adidas-masculina-FBA-833C-030
+";texto;NAO;1;NAO;1;NAO;1;71d0a055a1cc12dc554d;2026-08-22T22:15:23+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;9;NAO;NAO;SIM
+twitch;Gaules;gaules;318846177140;524fa495c6b2c465ce6a;2;17:30:09;17:30;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;SIM;37;f839425730e6c5585e8b;2026-08-22T22:15:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;NAO;NAO;SIM
+twitch;iuribitencourt;gaules;318846177140;2ee0d45cfe98ab8cde70;3;17:32:31;17:30;"mprto
+";texto;NAO;1;NAO;1;NAO;1;0ca4a614f2a4a851e4f4;2026-08-22T22:15:23+00:00;;display_only;partial_or_unverified;;;7;NAO;NAO;SIM
+twitch;Gaules;gaules;318846177140;7022a30469fa70f10e79;4;17:32:53;17:30;"Participe dos Sorteios do Freezetime! https://hellcase.com/giveaways/user/blastfreezetime
+";texto;NAO;1;NAO;1;SIM;2;9d8c856c3c1c430a111b;2026-08-22T22:15:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;NAO;NAO;SIM
+twitch;Gaules;gaules;318846177140;ae90f0963b3154039027;5;17:32:54;17:30;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-08-22T22:15:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;NAO;NAO;SIM
+twitch;Dall4sFPS;gaules;318846177140;4acd5f119f2f85166023;6;17:54:02;17:50;"!points
+";comando;NAO;1;NAO;1;SIM;2;e35a967094e06b36ce0f;2026-08-22T22:15:23+00:00;;display_only;partial_or_unverified;;;4;NAO;NAO;SIM
+twitch;annefaely;gaules;318846177140;fae99bcf34337e7079a1;7;18:00:22;18:00;"Conheça os novos planos do Sócio Fundador do G3X e ajude a construir nosso CT: https://bit.ly/3P3YMpC
+";texto;NAO;1;NAO;1;NAO;1;4d43b2d180b362091c85;2026-08-22T22:15:23+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;3;NAO;NAO;SIM
+twitch;Gaules;gaules;318846177140;c18cf3b8100ef93bfc7a;8;18:00:23;18:00;"COMUNIDADE OFICIAL AGON BY AOC! Entre no Discord: https://discord.gg/agon
+";texto;NAO;1;NAO;1;SIM;18;37edcc9ee01d79af0c85;2026-08-22T22:15:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;NAO;NAO;SIM
+twitch;Petherrr_14;gaules;318846177140;75e831546896c3a09825;9;18:11:53;18:10;"gg
+";texto;NAO;1;NAO;1;NAO;1;9b0c605643a5fad64ed0;2026-08-22T22:15:23+00:00;;display_only;partial_or_unverified;;;1;NAO;NAO;SIM
+twitch;Gaules;gaules;318846177140;0be0e054fbd472008beb;10;18:11:53;18:10;"https://www.g3x.gg -> Se torne Sócio Fundador do G3X, participe da criação do Centro de Treinamento do nosso time e garanta seu kit exclusivo! [emote:gaulesG3XFC]
+";texto;NAO;1;NAO;1;SIM;13;fbf91fb0531825a2153b;2026-08-22T22:15:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;gaulesG3XFC;0;NAO;NAO;SIM
+twitch;annefaely;gaules;318708698614;b0f3425a4c599dff0ff0;1;17:01:03;17:00;"salveee triboo
+";texto;NAO;1;NAO;1;NAO;1;faefdae7a98a9b843b12;2026-08-22T16:43:22+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;9;NAO;NAO;SIM
+twitch;Gaules;gaules;318708698614;92fe494400a0b096b213;2;17:01:03;17:00;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;SIM;37;f839425730e6c5585e8b;2026-08-22T16:43:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;NAO;NAO;SIM
+twitch;annefaely;gaules;318708698614;414a0b464172885d12ba;3;17:01:05;17:00;"boa noite [emote:<3]
+";texto;NAO;1;NAO;1;NAO;1;cc86c99ec39b8557d9ec;2026-08-22T16:43:22+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;<3;7;NAO;NAO;SIM
+twitch;Gaules;gaules;318708698614;ffc560f866864d4467df;4;17:01:23;17:00;"COMUNIDADE OFICIAL AGON BY AOC! Entre no Discord: https://discord.gg/agon
+";texto;NAO;1;NAO;1;SIM;18;37edcc9ee01d79af0c85;2026-08-22T16:43:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;NAO;NAO;SIM
+twitch;Gaules;gaules;318708698614;363b266928631f6a9da3;5;17:01:24;17:00;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;NAO;1;NAO;1;SIM;21;9dbeef4c89a1dfad0478;2026-08-22T16:43:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;NAO;NAO;SIM
+twitch;Gaules;gaules;318708698614;2fcc49325b6da95102ba;6;17:05:37;17:05;"Agora você é um guerreiro gaules e está livre dos ads e ainda ganhou 1000 gaupoints! Use os emotes sem moderação, @SAULPDR! 👊🏻
+";texto;NAO;1;NAO;1;NAO;1;ae6831df9d689daf702c;2026-08-22T16:43:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;4;NAO;NAO;SIM
+twitch;Gaules;gaules;318708698614;3a16c7599064ec2105d4;7;17:05:37;17:05;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-08-22T16:43:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;NAO;NAO;SIM
+twitch;JuniiorOliveira;gaules;318708698614;faedcdd862b67ca994a5;8;17:12:26;17:10;"!jogos
+";comando;NAO;1;NAO;1;NAO;1;89032aeb612b900de939;2026-08-22T16:43:22+00:00;;display_only;partial_or_unverified;;;2;NAO;NAO;SIM
+twitch;StreamElements;gaules;318708698614;07f42cb189a1c91ec60b;9;17:12:27;17:10;"'@JuniiorOliveira JuniiorOliveira JOGOS 23/08 -> Esports World Cup 2026 || 3º lugar MD3 || FURIA x Legacy às 05h00 || Grande Final MD5 || FUT x Spirit às 08h30 || OS HORÁRIOS/JOGOS PODEM SOFRER ALTERAÇÕES! MAIS INFOS EM ->
+";texto;NAO;1;NAO;1;NAO;1;cd59919fbbaf79cd56c8;2026-08-22T16:43:22+00:00;;display_only;partial_or_unverified;Moderator;;1;NAO;NAO;SIM
+twitch;Gaules;gaules;318708698614;9655126ee9b8b978e815;10;17:12:53;17:10;"Confira os periféricos da Corsair https://corsairbr.short.gy/GaulesK70pro
+";texto;NAO;1;NAO;1;SIM;11;ff380a82858e1c3fc7e1;2026-08-22T16:43:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;NAO;NAO;SIM
+twitch;Gaules;gaules;318707165174;b92c5c666012aab499e2;1;12:27:08;12:25;"Confira os periféricos da Corsair https://corsairbr.short.gy/GaulesK70pro
+";texto;NAO;1;NAO;1;SIM;11;ff380a82858e1c3fc7e1;2026-08-22T11:00:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;9;NAO;NAO;SIM
+twitch;Therm1te_;gaules;318707165174;c778a0d8f63cf51e52e6;2;12:31:35;12:30;"Novo Uniforme Oficial G3X --> https://storebrasil.kingsleague.pro/p/camisa-g3x-kings-league-adidas-masculina-FBA-833C-030
+";texto;NAO;1;NAO;1;SIM;3;54070e7e7c7ac5abe507;2026-08-22T11:00:51+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;8;NAO;NAO;SIM
+twitch;Gaules;gaules;318707165174;d0c10c2b39361f7608b1;3;12:31:35;12:30;"https://www.g3x.gg -> Se torne Sócio Fundador do G3X, participe da criação do Centro de Treinamento do nosso time e garanta seu kit exclusivo! [emote:gaulesG3XFC]
+";texto;NAO;1;NAO;1;SIM;13;fbf91fb0531825a2153b;2026-08-22T11:00:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;gaulesG3XFC;7;NAO;NAO;SIM
+twitch;kiritoffof;gaules;318707165174;9a71c574ba5bc640f0b9;4;12:32:21;12:30;"[emote:gaulesMara]
+";emotes;NAO;1;NAO;1;NAO;1;57aaa98e042df7ce813b;2026-08-22T11:00:51+00:00;;display_only;partial_or_unverified;;gaulesMara;6;NAO;NAO;SIM
+twitch;Gaules;gaules;318707165174;0f3a1cac371b6271a5e6;5;12:32:38;12:30;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;SIM;37;f839425730e6c5585e8b;2026-08-22T11:00:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;NAO;NAO;SIM
+twitch;Therm1te_;gaules;318707165174;363cb6ccfdaddb911616;6;12:34:02;12:30;"E a Furia ein rapaziada
+";texto;NAO;1;NAO;1;NAO;1;6684fd9f3b0ee080728d;2026-08-22T11:00:51+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;4;NAO;NAO;SIM
+twitch;The2k2;gaules;318707165174;5ef05741b610cb24d905;7;12:38:07;12:35;"Fut come back pog
+";texto;NAO;1;NAO;1;NAO;1;986512f50c771e6a11bf;2026-08-22T11:00:51+00:00;;display_only;partial_or_unverified;;;3;NAO;NAO;SIM
+twitch;Gaules;gaules;318707165174;eb4d83b75560d6e08e88;8;12:38:08;12:35;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;NAO;1;NAO;1;SIM;18;c2c284de4ffdf7bd8e70;2026-08-22T11:00:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;NAO;NAO;SIM
+twitch;Therm1te_;gaules;318707165174;f5b9ec3be16054270688;9;12:38:28;12:35;"Fut e muito forte
+";texto;NAO;1;NAO;1;NAO;1;836f6edfac0f7f66651a;2026-08-22T11:00:51+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;1;NAO;NAO;SIM
+twitch;Gaules;gaules;318707165174;04e35c444e322d598fc2;10;12:38:28;12:35;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;NAO;1;NAO;1;SIM;21;9dbeef4c89a1dfad0478;2026-08-22T11:00:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;NAO;NAO;SIM
+twitch;shadow0000022;gaules;318699242102;1f4dd5a045835a6ffcd7;1;06:42:49;06:40;"Oi
+";texto;NAO;1;SIM;2;NAO;1;b2c2cb54703ffe1fce1e;2026-08-21T18:39:22+00:00;;display_only;partial_or_unverified;Prime;;9;NAO;NAO;SIM
+twitch;Gaules;gaules;318699242102;c2f38188b4c99c3551c4;2;06:45:38;06:45;"Venha torcer junto na nova casa do Povo, Isso é G3X 🤍💙 https://sociosofredor.com
+";texto;NAO;1;NAO;1;NAO;1;0886fa33603efa1edd92;2026-08-21T18:39:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;NAO;NAO;SIM
+twitch;Sombra2204;gaules;318699242102;6aca0f1bf0f507c95bff;3;06:46:21;06:45;"Oi
+";texto;NAO;1;SIM;2;NAO;1;cef286faef2fc06e85b5;2026-08-21T18:39:22+00:00;;display_only;partial_or_unverified;Prime;;7;NAO;NAO;SIM
+twitch;Gaules;gaules;318699242102;3606ab1199c250bf7b6a;4;06:46:22;06:45;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;SIM;37;f839425730e6c5585e8b;2026-08-21T18:39:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;NAO;NAO;SIM
+twitch;fherdinando;gaules;318699242102;ba62b7ce1de65a251866;5;06:46:23;06:45;"'@shadow0000022 Saalve, bom dia
+";texto;NAO;1;NAO;1;NAO;1;588ad3753892dd9f673d;2026-08-21T18:39:22+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;5;NAO;NAO;SIM
+twitch;Gaules;gaules;318699242102;b58eb42ff037a1ee6d95;6;06:46:38;06:45;"USE O CÓDIGO ""FREEZETIME"" - para ganhar FREE $0.7 e +10% de REFIL! https://hellca.se/4jDeCln
+";texto;NAO;1;NAO;1;SIM;2;fc0be99bfb87780bb277;2026-08-21T18:39:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;4;NAO;NAO;SIM
+twitch;Gaules;gaules;318699242102;3413de082663a8d9959b;7;06:46:38;06:45;"Todos subs ganham um capacete da Tribo ao lado do nick, 2x mais Gaupoints, não pega ads e não é afetado pelo modo lento do chat! Vire um sub em: https://www.twitch.tv/products/gaules
+";texto;NAO;1;NAO;1;SIM;8;5f0f27b39016cd213735;2026-08-21T18:39:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;NAO;NAO;SIM
+twitch;knox_x_;gaules;318699242102;a1f8438f383ae18e4df8;8;06:57:29;06:55;"!jogos
+";comando;NAO;1;NAO;1;NAO;1;e117ef2c146af38075d7;2026-08-21T18:39:22+00:00;;display_only;partial_or_unverified;;;2;NAO;NAO;SIM
+twitch;StreamElements;gaules;318699242102;c5116b6476a798a8802c;9;06:57:29;06:55;"'@knox_x_ knox_x_ JOGOS 22/08 -> Esports World Cup 2026 || MD3 || FURIA x FUT às 11h00 || Legacy x Spirit às 13h55 || OS HORÁRIOS/JOGOS PODEM SOFRER ALTERAÇÕES! MAIS INFOS EM -> https://www.hltv.org/matches
+";texto;NAO;1;NAO;1;NAO;1;b823af42d384e9496101;2026-08-21T18:39:22+00:00;;display_only;partial_or_unverified;Moderator;;1;NAO;NAO;SIM
+twitch;Gaules;gaules;318699242102;8a7e3fb223a6fb1ef0ef;10;06:57:38;06:55;"Confira os periféricos da Corsair https://corsairbr.short.gy/GaulesK70pro
+";texto;NAO;1;NAO;1;SIM;11;ff380a82858e1c3fc7e1;2026-08-21T18:39:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;NAO;NAO;SIM
+twitch;Gaules;gaules;318699124982;3ba2b5a1297a29c5bf10;1;14:22:43;14:20;"Obrigado @SWEET_HEART00 por fazer parte da tribo por 65 meses! [emote:<3]
+";texto;NAO;1;NAO;1;NAO;1;c9e95b7e2d21fa8f31d8;2026-08-21T18:19:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;<3;9;NAO;NAO;SIM
+twitch;dudscomebosta;gaules;318699124982;529e13f0d91f4dc3fa32;2;14:22:44;14:20;"oia ai
+";texto;NAO;1;NAO;1;NAO;1;d428596d0ac38da6c08e;2026-08-21T18:19:22+00:00;;display_only;partial_or_unverified;;;8;NAO;NAO;SIM
+twitch;Gaules;gaules;318699124982;bcf60322a13f93a906e4;3;14:23:12;14:20;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;NAO;1;NAO;1;SIM;18;c2c284de4ffdf7bd8e70;2026-08-21T18:19:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;NAO;NAO;SIM
+twitch;Gaules;gaules;318699124982;a9efa1a443d17043834b;4;14:23:12;14:20;"Todos subs ganham um capacete da Tribo ao lado do nick, 2x mais Gaupoints, não pega ads e não é afetado pelo modo lento do chat! Vire um sub em: https://www.twitch.tv/products/gaules
+";texto;NAO;1;NAO;1;SIM;8;5f0f27b39016cd213735;2026-08-21T18:19:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;NAO;NAO;SIM
+twitch;Lanxaa;gaules;318699124982;b4fcf9392cf3142e3b12;5;14:28:33;14:25;"gudi de mais
+";texto;NAO;1;NAO;1;NAO;1;d6548befed5ad3a68bfc;2026-08-21T18:19:22+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;5;NAO;NAO;SIM
+twitch;Gaules;gaules;318699124982;269794ef47eb8a07ddd1;6;14:28:33;14:25;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;NAO;1;NAO;1;SIM;23;7be08941a3d02b4b6363;2026-08-21T18:19:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;4;NAO;NAO;SIM
+twitch;Lanxaa;gaules;318699124982;a2c1128dbba3bb11cd72;7;14:28:45;14:25;"!casters
+";comando;NAO;1;NAO;1;NAO;1;cf070b1aed0ab806943e;2026-08-21T18:19:22+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;3;NAO;NAO;SIM
+twitch;StreamElements;gaules;318699124982;217cb08bc70e0d3942e1;8;14:28:45;14:25;"'@Lanxaa Lanxaa Siga e acompanhe a GaulesTV e nossos Casters nas redes sociais! -> linktr.ee/GaulesTV
+";texto;NAO;1;NAO;1;NAO;1;f985430ad810436b3383;2026-08-21T18:19:22+00:00;;display_only;partial_or_unverified;Moderator;;2;NAO;NAO;SIM
+twitch;Gaules;gaules;318699124982;d1d4076cc0d5a25672b5;9;14:29:12;14:25;"Vem pro alambrado com a torcida organizada! https://www.instagram.com/topahg3x
+";texto;NAO;1;NAO;1;SIM;7;edb05785b513bccb71fd;2026-08-21T18:19:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;NAO;NAO;SIM
+twitch;mathzk1;gaules;318699124982;d049e4dd2516e2dba7c6;10;14:29:19;14:25;"[emote:PogChamp]
+";emotes;NAO;1;NAO;1;NAO;1;570c4144d282aa702764;2026-08-21T18:19:22+00:00;;display_only;partial_or_unverified;;PogChamp;0;NAO;NAO;SIM
+twitch;Gaules;gaules;318833725300;abd9318160a2226a3dd7;1;14:03:36;14:00;"Agora você é um guerreiro gaules e está livre dos ads e ainda ganhou 1000 gaupoints! Use os emotes sem moderação, @ITALOBRAGIONI! 👊🏻
+";texto;NAO;1;NAO;1;NAO;1;0df18740969bb575fb35;2026-08-21T11:12:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;9;NAO;NAO;SIM
+twitch;Gaules;gaules;318833725300;f64e753c162dda080788;2;14:03:36;14:00;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-08-21T11:12:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;NAO;NAO;SIM
+twitch;thiagocfc_;gaules;318833725300;8c80ce10eb9fa55488d5;3;14:11:57;14:10;"!followage
+";comando;NAO;1;NAO;1;NAO;1;08b994ccba0a34cfcd26;2026-08-21T11:12:21+00:00;;display_only;partial_or_unverified;Subscriber;;7;NAO;NAO;SIM
+twitch;Gaules;gaules;318833725300;4a9aac627437febaa419;4;14:11:57;14:10;"'@thiagocfc_ segue o canal há 6 anos 5 meses 2 dias 2 horas 13 minutos !
+";texto;NAO;1;NAO;1;NAO;1;0ee17dd7bf74b26116fe;2026-08-21T11:12:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;NAO;NAO;SIM
+twitch;Gaules;gaules;318833725300;cf9b190b3cf765f77538;5;14:11:57;14:10;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;SIM;37;f839425730e6c5585e8b;2026-08-21T11:12:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;NAO;NAO;SIM
+twitch;RikeFernandes;gaules;318833725300;68f7c4b7c6edb77b214d;6;14:12:05;14:10;"F
+";texto;NAO;1;SIM;2;NAO;1;4744d8fa7ed04f67d330;2026-08-21T11:12:21+00:00;;display_only;partial_or_unverified;;;4;NAO;NAO;SIM
+twitch;Gaules;gaules;318833725300;090926d5257e4460053c;7;14:12:12;14:10;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;NAO;1;NAO;1;SIM;18;c2c284de4ffdf7bd8e70;2026-08-21T11:12:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;NAO;NAO;SIM
+twitch;Gaules;gaules;318833725300;750b0d90cbcf7f809e52;8;14:12:12;14:10;"https://www.g3x.gg -> Se torne Sócio Fundador do G3X, participe da criação do Centro de Treinamento do nosso time e garanta seu kit exclusivo! [emote:gaulesG3XFC]
+";texto;NAO;1;NAO;1;SIM;13;fbf91fb0531825a2153b;2026-08-21T11:12:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;gaulesG3XFC;2;NAO;NAO;SIM
+twitch;mls_fps1;gaules;318833725300;7a396ac01ef40fad2bd7;9;14:14:08;14:10;"f
+";texto;NAO;1;SIM;2;NAO;1;e1eec61e08f42bc69850;2026-08-21T11:12:21+00:00;;display_only;partial_or_unverified;;;1;NAO;NAO;SIM
+twitch;Gaules;gaules;318833725300;98975cd6a3f4203b29c8;10;14:14:08;14:10;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;NAO;1;NAO;1;SIM;21;9dbeef4c89a1dfad0478;2026-08-21T11:12:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;NAO;NAO;SIM
+twitch;pvproxy;gaules;318833695988;be16a9dfa2f94279d90b;1;07:02:07;07:00;"Crosfire (o)ld
+";texto;NAO;1;NAO;1;NAO;1;1a26a9c9e8e9d9dd625b;2026-08-21T10:59:53+00:00;;display_only;complete_reported_total;Prime;;9;NAO;NAO;SIM
+twitch;Gaules;gaules;318833695988;97c968b8be3ced3d0143;2;07:02:07;07:00;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;NAO;1;NAO;1;SIM;23;7be08941a3d02b4b6363;2026-08-21T10:59:53+00:00;;display_only;complete_reported_total;Broadcaster | Subscriber;;8;NAO;NAO;SIM
+twitch;p1ratabr;gaules;318833695988;17b6a05fc12199c399d3;3;07:02:10;07:00;"Tenho uma rtx 5080, será que aguenta a rodar esse game ?
+";texto;NAO;1;NAO;1;NAO;1;1e03209c62e6852449ff;2026-08-21T10:59:53+00:00;;display_only;complete_reported_total;;;7;NAO;NAO;SIM
+twitch;Gaules;gaules;318833695988;543564a6cc66c70c9dfb;4;07:02:28;07:00;"COMUNIDADE OFICIAL AGON BY AOC! Entre no Discord: https://discord.gg/agon
+";texto;NAO;1;NAO;1;SIM;18;37edcc9ee01d79af0c85;2026-08-21T10:59:53+00:00;;display_only;complete_reported_total;Broadcaster | Subscriber;;6;NAO;NAO;SIM
+twitch;pvproxy;gaules;318833695988;521cfca88f67bcd2e911;5;07:02:40;07:00;"'@p1ratabr roda até em uma calculadora
+";texto;NAO;1;NAO;1;NAO;1;42ba7c6392dac9b5e414;2026-08-21T10:59:53+00:00;;display_only;complete_reported_total;Prime;;5;NAO;NAO;SIM
+twitch;Gaules;gaules;318833695988;cd419f28b292b84b3e56;6;07:02:40;07:00;"Este canal é um canal que está ON 24 horas por dia com conteúdos ao vivo e on demand. Lembrando que isso não quebra nem infringe nenhuma regra da plataforma e é permitido pela mesma. Se desejar saber mais sobre isso criei um vídeo explicativo: http://bit.ly/3ZPIimQ
+";texto;NAO;1;NAO;1;SIM;5;2d620397e590afb764f6;2026-08-21T10:59:53+00:00;;display_only;complete_reported_total;Broadcaster | Subscriber;;4;NAO;NAO;SIM
+twitch;mumiaagiota;gaules;318833695988;c2387104bb00020b34a2;7;07:04:41;07:00;"cs3?
+";texto;NAO;1;NAO;1;NAO;1;66188296bd16bf198968;2026-08-21T10:59:53+00:00;;display_only;complete_reported_total;Subscriber;;3;NAO;NAO;SIM
+twitch;Gaules;gaules;318833695988;eb6af54a8f8cbce8ba02;8;07:04:41;07:00;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-08-21T10:59:53+00:00;;display_only;complete_reported_total;Broadcaster | Subscriber;;2;NAO;NAO;SIM
+twitch;Gaules;gaules;318833695988;e5312ab536937b309dc7;9;07:04:59;07:00;"Vem pro alambrado com a torcida organizada! https://www.instagram.com/topahg3x
+";texto;NAO;1;NAO;1;SIM;7;edb05785b513bccb71fd;2026-08-21T10:59:53+00:00;;display_only;complete_reported_total;Broadcaster | Subscriber;;1;NAO;NAO;SIM
+twitch;Gaules;gaules;318833695988;341719a87315491c6d2d;10;07:04:59;07:00;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;NAO;1;NAO;1;SIM;21;9dbeef4c89a1dfad0478;2026-08-21T10:59:53+00:00;;display_only;complete_reported_total;Broadcaster | Subscriber;;0;NAO;NAO;SIM
+twitch;Gaules;gaules;318754791029;890654b2e1153fcbe082;1;17:16:30;17:15;"OneBlade. Feito para cortar o pelo, não a pele! https://link.amazon/B06qLXLip
+";texto;NAO;1;NAO;1;SIM;7;7dbd2214ad78a16b85fe;2026-08-20T09:07:48+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;9;NAO;NAO;SIM
+twitch;luankklein;gaules;318754791029;2109bba3881d7428e703;2;17:19:45;17:15;"F ?
+";texto;NAO;1;NAO;1;NAO;1;417ddaff6120e94c30e9;2026-08-20T09:07:48+00:00;;display_only;partial_or_unverified;;;8;NAO;NAO;SIM
+twitch;Gaules;gaules;318754791029;5145aa07f6ff2e68d9a3;3;17:19:45;17:15;"https://www.g3x.gg -> Se torne Sócio Fundador do G3X, participe da criação do Centro de Treinamento do nosso time e garanta seu kit exclusivo! [emote:gaulesG3XFC]
+";texto;NAO;1;NAO;1;SIM;13;fbf91fb0531825a2153b;2026-08-20T09:07:48+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;gaulesG3XFC;7;NAO;NAO;SIM
+twitch;Therm1te_;gaules;318754791029;5b509653a27adfde68c8;4;17:23:00;17:20;"Net foi de Vasco
+";texto;NAO;1;NAO;1;NAO;1;ad8fc9e472db6c44386e;2026-08-20T09:07:48+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;6;NAO;NAO;SIM
+twitch;Gaules;gaules;318754791029;55138fc442c5c2bdb53a;5;17:23:01;17:20;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;SIM;37;f839425730e6c5585e8b;2026-08-20T09:07:48+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;NAO;NAO;SIM
+twitch;Gaules;gaules;318754791029;960fbe189378cc60cc68;6;17:23:01;17:20;"Quer dar a god para sua coluna? Acesse Flexform e confira: https://bit.ly/gaules-flexform
+";texto;NAO;1;NAO;1;SIM;2;03f999470cb2291f01cd;2026-08-20T09:07:48+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;4;NAO;NAO;SIM
+twitch;Therm1te_;gaules;318754791029;b74e4875cbb70627f0ff;7;17:31:25;17:30;"Novo Uniforme Oficial G3X --> https://storebrasil.kingsleague.pro/p/camisa-g3x-kings-league-adidas-masculina-FBA-833C-030
+";texto;NAO;1;NAO;1;SIM;3;54070e7e7c7ac5abe507;2026-08-20T09:07:48+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;3;NAO;NAO;SIM
+twitch;Gaules;gaules;318754791029;b25d85a5aef7aebea41e;8;17:31:25;17:30;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-08-20T09:07:48+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;NAO;NAO;SIM
+twitch;Therm1te_;gaules;318754791029;a03ee522638ccb486130;9;17:31:58;17:30;"https://sociosofredor.com Conheça a nossa Rede Social e torça junto com a Tribo!
+";texto;NAO;1;NAO;1;NAO;1;a2d37ea9fabbc583fbb2;2026-08-20T09:07:48+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;1;NAO;NAO;SIM
+twitch;Gaules;gaules;318754791029;f99ae0dd6c2c06ac38b9;10;17:32:00;17:30;"Vem pro alambrado com a torcida organizada! https://www.instagram.com/topahg3x
+";texto;NAO;1;NAO;1;SIM;7;edb05785b513bccb71fd;2026-08-20T09:07:48+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;NAO;NAO;SIM
+twitch;Gaules;gaules;318747069301;44fa848bfb431082a1af;1;03:23:05;03:20;"Obrigado @CSGO_W1LL por fazer parte da tribo por 20 meses! [emote:<3]
+";texto;NAO;1;NAO;1;NAO;1;2ace83eb63a649602bcc;2026-08-19T08:58:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;<3;9;NAO;NAO;SIM
+twitch;Gaules;gaules;318747069301;1ecf1f7e4936d4cf38f0;2;03:23:06;03:20;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-08-19T08:58:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;NAO;NAO;SIM
+twitch;TioRafaaa;gaules;318747069301;10dc58278073a31f9796;3;03:30:21;03:30;"w!pog
+";texto;NAO;1;NAO;1;NAO;1;65dc789cadead196b0e5;2026-08-19T08:58:51+00:00;;display_only;partial_or_unverified;;;7;NAO;NAO;SIM
+twitch;Gaules;gaules;318747069301;fb4b28d6a11f6ac48151;4;03:30:22;03:30;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;NAO;1;NAO;1;SIM;23;7be08941a3d02b4b6363;2026-08-19T08:58:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;NAO;NAO;SIM
+twitch;Gaules;gaules;318747069301;1863464237caa3481b43;5;03:30:39;03:30;"COMUNIDADE OFICIAL AGON BY AOC! Entre no Discord: https://discord.gg/agon
+";texto;SIM;2;SIM;1;SIM;18;37edcc9ee01d79af0c85;2026-08-19T08:58:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;NAO;NAO;SIM
+twitch;Gaules;gaules;318747069301;e7ce8325f6c67de418e8;6;03:30:39;03:30;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;NAO;1;NAO;1;SIM;21;9dbeef4c89a1dfad0478;2026-08-19T08:58:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;4;NAO;NAO;SIM
+twitch;WILLZMx;gaules;318747069301;28992bd739ba6163fdc6;7;04:14:31;04:10;"!points
+";comando;NAO;1;SIM;2;NAO;1;ef00507d423461aa9665;2026-08-19T08:58:51+00:00;;display_only;partial_or_unverified;;;3;NAO;NAO;SIM
+twitch;JoaoFachinelli;gaules;318747069301;146813bf26fcebabfe1c;8;04:31:01;04:30;"!points
+";comando;NAO;1;SIM;2;NAO;1;160c0624c07979373a8d;2026-08-19T08:58:51+00:00;;display_only;partial_or_unverified;Subscriber;;2;NAO;NAO;SIM
+twitch;Gaules;gaules;318747069301;5c637558d2fa734bd88d;9;04:31:09;04:30;"COMUNIDADE OFICIAL AGON BY AOC! Entre no Discord: https://discord.gg/agon
+";texto;SIM;2;SIM;1;SIM;18;37edcc9ee01d79af0c85;2026-08-19T08:58:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;NAO;NAO;SIM
+twitch;Gaules;gaules;318747069301;2d6e99a1c3ace224a075;10;04:31:09;04:30;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;SIM;37;f839425730e6c5585e8b;2026-08-19T08:58:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;NAO;NAO;SIM
+twitch;Dall4sFPS;gaules;318738523765;caf87995971f21fc475c;1;03:23:42;03:20;"!pioints
+";comando;NAO;1;NAO;1;NAO;1;aa0ac2a84c027e8d5319;2026-08-18T19:25:53+00:00;;display_only;partial_or_unverified;;;9;NAO;NAO;SIM
+twitch;Gaules;gaules;318738523765;7596a9afde28c13523d4;2;03:23:42;03:20;"Conheça os novos planos do Sócio Fundador do G3X e ajude a construir nosso CT: https://g3x.gg
+";texto;NAO;1;NAO;1;SIM;3;a33e7f06116327058f26;2026-08-18T19:25:53+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;NAO;NAO;SIM
+twitch;Gaules;gaules;318738523765;90eeee3434d39d59430b;3;03:23:43;03:20;"Todos subs ganham um capacete da Tribo ao lado do nick, 2x mais Gaupoints, não pega ads e não é afetado pelo modo lento do chat! Vire um sub em: https://www.twitch.tv/products/gaules
+";texto;NAO;1;NAO;1;SIM;8;5f0f27b39016cd213735;2026-08-18T19:25:53+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;NAO;NAO;SIM
+twitch;Dall4sFPS;gaules;318738523765;ab447efbc3711363a100;4;03:23:49;03:20;"!points
+";comando;NAO;1;SIM;2;SIM;2;e35a967094e06b36ce0f;2026-08-18T19:25:53+00:00;;display_only;partial_or_unverified;;;6;NAO;NAO;SIM
+twitch;ThePandinhaH;gaules;318738523765;6872323b0cf580f3e38c;5;03:36:25;03:35;"!points
+";comando;NAO;1;SIM;2;NAO;1;27dcb21fcb95e2a48d3e;2026-08-18T19:25:53+00:00;;display_only;partial_or_unverified;;;5;NAO;NAO;SIM
+twitch;Gaules;gaules;318738523765;5553e8c02a9607d3b39d;6;03:36:39;03:35;"COMUNIDADE OFICIAL AGON BY AOC! Entre no Discord: https://discord.gg/agon
+";texto;NAO;1;NAO;1;SIM;18;37edcc9ee01d79af0c85;2026-08-18T19:25:53+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;4;NAO;NAO;SIM
+twitch;Gaules;gaules;318738523765;0b8d046640e5c0f61eec;7;03:36:39;03:35;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-08-18T19:25:53+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;NAO;NAO;SIM
+twitch;ThePandinhaH;gaules;318738523765;49514dfa4df4494ad026;8;03:36:54;03:35;"!loja
+";comando;NAO;1;NAO;1;NAO;1;a5fa99914bcde61a0dee;2026-08-18T19:25:53+00:00;;display_only;partial_or_unverified;;;2;NAO;NAO;SIM
+twitch;StreamElements;gaules;318738523765;14e50f3f601b84bc4894;9;03:36:54;03:35;"'@ThePandinhaH ThePandinhaH https://streamelements.com/gaules/store Redes Sociais da Loja, fique por dentro de tudo!
+";texto;NAO;1;NAO;1;NAO;1;96bf2ec04399b0b6896e;2026-08-18T19:25:53+00:00;;display_only;partial_or_unverified;Moderator;;1;NAO;NAO;SIM
+twitch;Gaules;gaules;318738523765;8c82ab0ff0945d4e0f06;10;03:37:09;03:35;"Vem pro alambrado com a torcida organizada! https://www.instagram.com/topahg3x
+";texto;NAO;1;NAO;1;SIM;7;edb05785b513bccb71fd;2026-08-18T19:25:53+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;NAO;NAO;SIM
+twitch;Gaules;gaules;318721150965;dde9811d9b469c0fea3d;1;00:49:09;00:45;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;SIM;2;SIM;1;SIM;18;c2c284de4ffdf7bd8e70;2026-08-16T12:08:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;9;NAO;NAO;SIM
+twitch;nicard;gaules;318721150965;5b34e6a7e8927927649e;2;01:02:21;01:00;"Slayzada?
+";texto;NAO;1;NAO;1;NAO;1;ea7cf8601e757178e060;2026-08-16T12:08:21+00:00;;display_only;partial_or_unverified;;;8;NAO;NAO;SIM
+twitch;Gaules;gaules;318721150965;98a5dc0ebd0b467463a8;3;01:02:21;01:00;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-08-16T12:08:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;NAO;NAO;SIM
+twitch;felkssxd;gaules;318721150965;0dfda2a1201fe6aaa7b2;4;01:37:24;01:35;"salve gau ja jogou warface ?
+";texto;NAO;1;NAO;1;NAO;1;1ade5508ce37708ab3a6;2026-08-16T12:08:21+00:00;;display_only;partial_or_unverified;;;6;NAO;NAO;SIM
+twitch;Gaules;gaules;318721150965;727123c6e61bf3e293e7;5;01:37:24;01:35;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;SIM;37;f839425730e6c5585e8b;2026-08-16T12:08:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;NAO;NAO;SIM
+twitch;Gaules;gaules;318721150965;533c9ba4c6d48de63922;6;01:37:39;01:35;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;SIM;2;SIM;1;SIM;18;c2c284de4ffdf7bd8e70;2026-08-16T12:08:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;4;NAO;NAO;SIM
+twitch;zkttz_1337;gaules;318721150965;b63fa4f8c54c5a8491c8;7;01:40:32;01:40;"'@felkssxd Olá boa madrugada. estamos em RERUN no momento.
+";texto;NAO;1;NAO;1;NAO;1;7f602081a78352cc3948;2026-08-16T12:08:21+00:00;;display_only;partial_or_unverified;Moderator;;3;NAO;NAO;SIM
+twitch;Gaules;gaules;318721150965;b4894b12536fdf47979d;8;01:40:33;01:40;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;NAO;1;NAO;1;SIM;23;7be08941a3d02b4b6363;2026-08-16T12:08:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;NAO;NAO;SIM
+twitch;Gaules;gaules;318721150965;9e648e62db92a2af5e60;9;02:33:19;02:30;"Agora você é um guerreiro gaules e está livre dos ads e ainda ganhou 1000 gaupoints! Use os emotes sem moderação, @OKALANNOMAKA! 👊🏻
+";texto;NAO;1;NAO;1;NAO;1;c4d524fd361bdf0514fe;2026-08-16T12:08:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;NAO;NAO;SIM
+twitch;Gaules;gaules;318721150965;877f04720732a3b9f306;10;02:33:20;02:30;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;NAO;1;NAO;1;SIM;21;9dbeef4c89a1dfad0478;2026-08-16T12:08:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;NAO;NAO;SIM
+twitch;Gaules;gaules;318644557942;fa6975128a7b8bd619d5;1;07:29:39;07:25;"COMUNIDADE OFICIAL AGON BY AOC! Entre no Discord: https://discord.gg/agon
+";texto;NAO;1;NAO;1;SIM;18;37edcc9ee01d79af0c85;2026-08-15T03:51:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;9;NAO;NAO;SIM
+twitch;Gaules;gaules;318644557942;791754c0ad5014a1db57;2;07:29:39;07:25;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;NAO;1;NAO;1;SIM;21;9dbeef4c89a1dfad0478;2026-08-15T03:51:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;NAO;NAO;SIM
+twitch;AdlerZito;gaules;318644557942;cd6b0b58c6afa6686ec0;3;07:49:46;07:45;"aulas já cedo, bom dia
+";texto;NAO;1;NAO;1;NAO;1;eb475dcead8bf8d72044;2026-08-15T03:51:22+00:00;;display_only;partial_or_unverified;;;7;NAO;NAO;SIM
+twitch;Gaules;gaules;318644557942;865e87d77aaddd462159;4;07:49:46;07:45;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;SIM;2;SIM;1;SIM;37;f839425730e6c5585e8b;2026-08-15T03:51:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;NAO;NAO;SIM
+twitch;Lucas_Barbosa1o;gaules;318644557942;2f1db4d79e7c9dfe0317;5;08:02:12;08:00;"!livepix
+";comando;NAO;1;NAO;1;NAO;1;66045cbf3cc1f414a540;2026-08-15T03:51:22+00:00;;display_only;partial_or_unverified;;;5;NAO;NAO;SIM
+twitch;Gaules;gaules;318644557942;b5e3733c9cb38cd0e1ed;6;08:02:12;08:00;"'@Lucas_Barbosa1o No momento o LivePix/Pix está desativado! Caso queira enviar uma mensagem de voz para o Gau temos as seguintes opções: Mensagem de voz pela !loja | Renovação de Sub (Apenas renovação de sub, a partir de 2 meses!) | !Donate | Através dos Bits (necessário ser um valor maior que 100 bits!) | Caso as mensagens de voz estejam desligadas na live ou passando RERUN, sua mensagem não irá tocar!
+";texto;NAO;1;NAO;1;NAO;1;77c3505259e451764969;2026-08-15T03:51:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;4;NAO;NAO;SIM
+twitch;Gaules;gaules;318644557942;a06c2bd4fac13db51634;7;08:02:14;08:00;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;SIM;2;SIM;1;SIM;37;f839425730e6c5585e8b;2026-08-15T03:51:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;NAO;NAO;SIM
+twitch;rzl_demon;gaules;318644557942;c36622fe48900d8a9abe;8;08:03:37;08:00;"Cheer100 Gau, como você sabe o plano maléfico do Dark fróg é pedir no match point do major, mas ele tem um plano B, o Pedido da remontada lendária que ele tentou no último major, dá um jeito de parar ele Gau, ele vai ficar irritando todo o povo
+";texto;NAO;1;NAO;1;NAO;1;e166a1263574a85c2559;2026-08-15T03:51:22+00:00;;display_only;partial_or_unverified;Subscriber;;2;NAO;NAO;SIM
+twitch;Gaules;gaules;318644557942;ee95eb5a79804191a422;9;08:03:38;08:00;"https://www.g3x.gg -> Se torne Sócio Fundador do G3X, participe da criação do Centro de Treinamento do nosso time e garanta seu kit exclusivo! [emote:gaulesG3XFC]
+";texto;NAO;1;NAO;1;SIM;13;fbf91fb0531825a2153b;2026-08-15T03:51:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;gaulesG3XFC;1;NAO;NAO;SIM
+twitch;Gaules;gaules;318644557942;e77d9e5e10cda41a76df;10;08:03:38;08:00;"Obrigado pela ajuda guerreiro @RZL_DEMON [emote:<3]
+";texto;NAO;1;NAO;1;NAO;1;54f5f85689467b89e680;2026-08-15T03:51:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;<3;0;NAO;NAO;SIM
+twitch;Gaules;gaules;318627060726;29b5ea6c7656783cced3;1;23:11:28;23:10;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;SIM;37;f839425730e6c5585e8b;2026-08-13T04:18:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;9;NAO;NAO;SIM
+twitch;Gaules;gaules;318627060726;a851cf19736450c47aa7;2;23:11:39;23:10;"Confira os periféricos da Corsair https://corsairbr.short.gy/GaulesK70pro
+";texto;NAO;1;NAO;1;SIM;11;ff380a82858e1c3fc7e1;2026-08-13T04:18:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;NAO;NAO;SIM
+twitch;Gaules;gaules;318627060726;b4034f730125be885e74;3;23:11:39;23:10;"Todos subs ganham um capacete da Tribo ao lado do nick, 2x mais Gaupoints, não pega ads e não é afetado pelo modo lento do chat! Vire um sub em: https://www.twitch.tv/products/gaules
+";texto;NAO;1;NAO;1;SIM;8;5f0f27b39016cd213735;2026-08-13T04:18:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;NAO;NAO;SIM
+twitch;Gaules;gaules;318627060726;b95ca6f4ad1ebaa9b830;4;23:22:31;23:20;"Agora você é um guerreiro gaules e está livre dos ads e ainda ganhou 1000 gaupoints! Use os emotes sem moderação, @LUHFIG! 👊🏻
+";texto;NAO;1;NAO;1;NAO;1;6dda1243a0a7dac36e7b;2026-08-13T04:18:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;NAO;NAO;SIM
+twitch;Gaules;gaules;318627060726;aa5b3956af30785d08a3;5;23:22:32;23:20;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-08-13T04:18:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;NAO;NAO;SIM
+twitch;gajotw;gaules;318627060726;b99e63c49379c79349ae;6;23:28:21;23:25;"!loja
+";comando;NAO;1;NAO;1;NAO;1;d6878c8e3471c0365edd;2026-08-13T04:18:22+00:00;;display_only;partial_or_unverified;Prime;;4;NAO;NAO;SIM
+twitch;StreamElements;gaules;318627060726;52c2a77cddae6a58baa6;7;23:28:22;23:25;"'@gajotw gajotw https://streamelements.com/gaules/store Redes Sociais da Loja, fique por dentro de tudo!
+";texto;NAO;1;NAO;1;NAO;1;23e2642991051ca25254;2026-08-13T04:18:22+00:00;;display_only;partial_or_unverified;Moderator;;3;NAO;NAO;SIM
+twitch;Gaules;gaules;318627060726;259f5207e01430c3034d;8;23:28:39;23:25;"COMUNIDADE OFICIAL AGON BY AOC! Entre no Discord: https://discord.gg/agon
+";texto;NAO;1;NAO;1;SIM;18;37edcc9ee01d79af0c85;2026-08-13T04:18:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;NAO;NAO;SIM
+twitch;Gaules;gaules;318627060726;acf328ed72ca8deb8036;9;23:42:16;23:40;"Agora você é um guerreiro gaules e está livre dos ads e ainda ganhou 1000 gaupoints! Use os emotes sem moderação, @VINIICIUS98! 👊🏻
+";texto;NAO;1;NAO;1;NAO;1;e38f2e7e5fef9fb20b89;2026-08-13T04:18:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;NAO;NAO;SIM
+twitch;Gaules;gaules;318627060726;8e94973f4309c7640dd7;10;23:42:17;23:40;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;NAO;1;NAO;1;SIM;23;7be08941a3d02b4b6363;2026-08-13T04:18:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;NAO;NAO;SIM
+twitch;dszaa0;gaules;318677786229;5384104ec817b972eb7d;1;23:13:25;23:10;"!loja
+";comando;NAO;1;NAO;1;NAO;1;5477d10a940937a50da9;2026-08-11T04:17:51+00:00;;display_only;partial_or_unverified;;;9;NAO;NAO;SIM
+twitch;StreamElements;gaules;318677786229;5ccb606fbdd37a5db966;2;23:13:26;23:10;"'@dszaa0 dszaa0 https://streamelements.com/gaules/store Redes Sociais da Loja, fique por dentro de tudo!
+";texto;NAO;1;NAO;1;NAO;1;ec3568c39ae1a7feacb2;2026-08-11T04:17:51+00:00;;display_only;partial_or_unverified;Moderator;;8;NAO;NAO;SIM
+twitch;Gaules;gaules;318677786229;1d5a5a7c5fd4a01ad6c2;3;23:13:45;23:10;"COMUNIDADE OFICIAL AGON BY AOC! Entre no Discord: https://discord.gg/agon
+";texto;NAO;1;NAO;1;SIM;18;37edcc9ee01d79af0c85;2026-08-11T04:17:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;NAO;NAO;SIM
+twitch;gamesedooo;gaules;318677786229;9fd9f95c17c028a0cc5a;4;23:27:12;23:25;"[emote:VoHiYo]
+";emotes;NAO;1;NAO;1;NAO;1;68d45589a17af6d580e7;2026-08-11T04:17:51+00:00;;display_only;partial_or_unverified;;VoHiYo;6;NAO;NAO;SIM
+twitch;Gaules;gaules;318677786229;dcb50473100f2403c284;5;23:27:12;23:25;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-08-11T04:17:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;NAO;NAO;SIM
+twitch;gamesedooo;gaules;318677786229;c4e45f76c46d3f041671;6;23:28:04;23:25;"[emote:HeyGuys]
+";emotes;NAO;1;NAO;1;NAO;1;99e35225ce5088d6d589;2026-08-11T04:17:51+00:00;;display_only;partial_or_unverified;;HeyGuys;4;NAO;NAO;SIM
+twitch;Gaules;gaules;318677786229;787f504f3f2a1d5604f9;7;23:28:04;23:25;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;NAO;1;NAO;1;SIM;23;7be08941a3d02b4b6363;2026-08-11T04:17:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;NAO;NAO;SIM
+twitch;Rowzigrus;gaules;318677786229;125aeec005708b97f558;8;23:28:15;23:25;"'@gamesedooo [emote:mynluvsxHi]
+";texto;NAO;1;NAO;1;NAO;1;b3a355c286ed645093f7;2026-08-11T04:17:51+00:00;;display_only;partial_or_unverified;Moderator;mynluvsxHi;2;NAO;NAO;SIM
+twitch;Gaules;gaules;318677786229;8e3d1eb72b97ff07b99f;9;23:28:15;23:25;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;NAO;1;NAO;1;SIM;21;9dbeef4c89a1dfad0478;2026-08-11T04:17:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;NAO;NAO;SIM
+twitch;Gaules;gaules;318677786229;93ac35c8881c245770a1;10;23:28:15;23:25;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;NAO;1;NAO;1;SIM;18;c2c284de4ffdf7bd8e70;2026-08-11T04:17:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;NAO;NAO;SIM
+twitch;Rowzigrus;gaules;318672231029;f86ace2014293d6b326d;1;00:16:18;00:15;"No Gau
+";texto;NAO;1;NAO;1;NAO;1;ffaba7caa281f3dd715c;2026-08-10T18:08:22+00:00;;display_only;partial_or_unverified;Moderator;;9;NAO;NAO;SIM
+twitch;euSophii_;gaules;318672231029;a32a2eda57f301776e93;2;00:16:40;00:15;"É f energia
+";texto;NAO;1;NAO;1;NAO;1;8fd95eb12b193896679d;2026-08-10T18:08:22+00:00;;display_only;partial_or_unverified;;;8;NAO;NAO;SIM
+twitch;Rowzigrus;gaules;318672231029;098d433412fb821b0dd6;3;00:16:50;00:15;"Provavelmente
+";texto;NAO;1;NAO;1;NAO;1;1d70723a2aa96a676004;2026-08-10T18:08:22+00:00;;display_only;partial_or_unverified;Moderator;;7;NAO;NAO;SIM
+twitch;Rowzigrus;gaules;318672231029;93175f35b753478cf039;4;00:16:52;00:15;"Caiu tudo
+";texto;NAO;1;NAO;1;NAO;1;fadd1c9c6186bee0d77e;2026-08-10T18:08:22+00:00;;display_only;partial_or_unverified;Moderator;;6;NAO;NAO;SIM
+twitch;Rowzigrus;gaules;318672231029;aceee37392b65b805194;5;00:16:56;00:15;"Todas as plataformas
+";texto;NAO;1;NAO;1;NAO;1;9eab6d3eec24b7bc7af5;2026-08-10T18:08:22+00:00;;display_only;partial_or_unverified;Moderator;;5;NAO;NAO;SIM
+twitch;euSophii_;gaules;318672231029;4aba724ee4f772656179;6;00:17:28;00:15;"Turno encerrado vamo pro marvel
+";texto;NAO;1;NAO;1;NAO;1;65de7b2a5aa60ebd6a75;2026-08-10T18:08:22+00:00;;display_only;partial_or_unverified;;;4;NAO;NAO;SIM
+twitch;Gaules;gaules;318672231029;0a2a10f6e703dcdd9471;7;00:17:29;00:15;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;NAO;1;NAO;1;SIM;21;9dbeef4c89a1dfad0478;2026-08-10T18:08:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;NAO;NAO;SIM
+twitch;euSophii_;gaules;318672231029;97daff721a5c96c5b6e8;8;00:17:34;00:15;"[emote:eusoph1Happy]
+";emotes;NAO;1;NAO;1;NAO;1;8bf14eeb91e639bc5d51;2026-08-10T18:08:22+00:00;;display_only;partial_or_unverified;;eusoph1Happy;2;NAO;NAO;SIM
+twitch;Rowzigrus;gaules;318672231029;73b1f1358eeef6d2ccbb;9;00:17:35;00:15;"KKKKKKKKKK
+";texto;NAO;1;NAO;1;NAO;1;6913271ba0d6642b48e5;2026-08-10T18:08:22+00:00;;display_only;partial_or_unverified;Moderator;;1;NAO;NAO;SIM
+twitch;Rowzigrus;gaules;318672231029;340cc3befd45aa0d6f4c;10;00:17:36;00:15;"Nada
+";texto;NAO;1;NAO;1;NAO;1;779b2fba6d40e67de337;2026-08-10T18:08:22+00:00;;display_only;partial_or_unverified;Moderator;;0;NAO;NAO;SIM
+twitch;dadayyaaaaaa;gaules;318653862645;c6b501ea9eeae2cd3609;1;04:21:04;04:20;"[emote:HeyGuys]
+";emotes;NAO;1;NAO;1;NAO;1;dea1874fa93cca511bf2;2026-08-08T09:02:50+00:00;;display_only;partial_or_unverified;;HeyGuys;9;NAO;NAO;SIM
+twitch;Cyberhawk182;gaules;318653862645;e4e80e11f7b84ba4e1af;2;04:23:51;04:20;"[emote:HenloThere]
+";emotes;NAO;1;NAO;1;NAO;1;64cca199bf4050c5aeb4;2026-08-08T09:02:50+00:00;;display_only;partial_or_unverified;;HenloThere;8;NAO;NAO;SIM
+twitch;Gaules;gaules;318653862645;92dba9c536da04c7feb3;3;04:23:51;04:20;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;NAO;1;NAO;1;SIM;23;7be08941a3d02b4b6363;2026-08-08T09:02:50+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;NAO;NAO;SIM
+twitch;Gaules;gaules;318653862645;9f391fc69f70d7697a7c;4;04:24:04;04:20;"OneBlade. Feito para cortar o pelo, não a pele! https://link.amazon/B06qLXLip
+";texto;SIM;2;SIM;1;SIM;7;7dbd2214ad78a16b85fe;2026-08-08T09:02:50+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;NAO;NAO;SIM
+twitch;Gaules;gaules;318653862645;613ed980250ef2a62708;5;04:24:04;04:20;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;SIM;37;f839425730e6c5585e8b;2026-08-08T09:02:50+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;NAO;NAO;SIM
+twitch;Gaules;gaules;318653862645;a04613056619d32e549f;6;04:50:28;04:50;"Agora você é um guerreiro gaules e está livre dos ads e ainda ganhou 1000 gaupoints! Use os emotes sem moderação, @GAMUNDED! 👊🏻
+";texto;NAO;1;NAO;1;NAO;1;6e34e52f27589ee81705;2026-08-08T09:02:50+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;4;NAO;NAO;SIM
+twitch;zkttz_1337;gaules;318653862645;97ce187597032009fae7;7;04:51:59;04:50;"[emote:gaulesKkkk]
+";emotes;NAO;1;NAO;1;NAO;1;d3b9e269b49613c7da8f;2026-08-08T09:02:50+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;gaulesKkkk;3;NAO;NAO;SIM
+twitch;dadayyaaaaaa;gaules;318653862645;0f37ea7822503d6b313d;8;05:00:01;05:00;"[emote:WutFace] kkkkk
+";texto;NAO;1;NAO;1;NAO;1;ada7e542376c11c3ebba;2026-08-08T09:02:50+00:00;;display_only;partial_or_unverified;;WutFace;2;NAO;NAO;SIM
+twitch;Gaules;gaules;318653862645;e219775d145a7b253288;9;05:00:01;05:00;"Este canal é um canal que está ON 24 horas por dia com conteúdos ao vivo e on demand. Lembrando que isso não quebra nem infringe nenhuma regra da plataforma e é permitido pela mesma. Se desejar saber mais sobre isso criei um vídeo explicativo: http://bit.ly/3ZPIimQ
+";texto;NAO;1;NAO;1;SIM;5;2d620397e590afb764f6;2026-08-08T09:02:50+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;NAO;NAO;SIM
+twitch;Gaules;gaules;318653862645;15790e1fd74c8027db6b;10;05:00:04;05:00;"OneBlade. Feito para cortar o pelo, não a pele! https://link.amazon/B06qLXLip
+";texto;SIM;2;SIM;1;SIM;7;7dbd2214ad78a16b85fe;2026-08-08T09:02:50+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;NAO;NAO;SIM
+twitch;Gaules;gaules;318648494453;03cb4eb86376f1d777f3;1;04:46:33;04:45;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;NAO;1;NAO;1;SIM;21;9dbeef4c89a1dfad0478;2026-08-07T20:55:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;9;NAO;NAO;SIM
+twitch;fherdinando;gaules;318648494453;7623b7e578a1aec53461;2;05:00:28;05:00;"https://sociosofredor.com/ Conheça a nossa Rede Social e torça junto com a Tribo!
+";texto;NAO;1;NAO;1;SIM;4;611b90053c95c7ec1113;2026-08-07T20:55:52+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;8;NAO;NAO;SIM
+twitch;fherdinando;gaules;318648494453;79a9ed1f08bddb4ace44;3;05:00:38;05:00;"'@zkttz_1337 bom dia e bom turno [emote:ModLove]
+";texto;NAO;1;NAO;1;NAO;1;059a516e4a6fc2b1faba;2026-08-07T20:55:52+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;ModLove;7;NAO;NAO;SIM
+twitch;Gaules;gaules;318648494453;e00e97304ca327f71151;4;05:00:39;05:00;"OneBlade. Feito para cortar o pelo, não a pele! https://link.amazon/B06qLXLip
+";texto;NAO;1;NAO;1;SIM;7;7dbd2214ad78a16b85fe;2026-08-07T20:55:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;NAO;NAO;SIM
+twitch;zkttz_1337;gaules;318648494453;f7cce928b55a335f62eb;5;05:00:53;05:00;"'@fherdinando Vou é mimir kkkk
+";texto;NAO;1;NAO;1;NAO;1;e956a24093d2ab38ca90;2026-08-07T20:55:52+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;5;NAO;NAO;SIM
+twitch;Gaules;gaules;318648494453;533bc2ca6cdd37164197;6;05:00:53;05:00;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;NAO;1;NAO;1;SIM;23;7be08941a3d02b4b6363;2026-08-07T20:55:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;4;NAO;NAO;SIM
+twitch;zkttz_1337;gaules;318648494453;03abc2c4ffe4fdc46331;7;05:01:03;05:00;"'@fherdinando Bom turno lenda [emote:<3]
+";texto;NAO;1;NAO;1;NAO;1;719c67bda56123461936;2026-08-07T20:55:52+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;<3;3;NAO;NAO;SIM
+twitch;Gaules;gaules;318648494453;519a571e820a4b3d9e8b;8;05:01:04;05:00;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;SIM;37;f839425730e6c5585e8b;2026-08-07T20:55:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;NAO;NAO;SIM
+twitch;Gaules;gaules;318648494453;b7d0bd8d6e15ad401f7f;9;05:01:04;05:00;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-08-07T20:55:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;NAO;NAO;SIM
+twitch;viniciussera;gaules;318648494453;8b851ceadf8edfe8f8a8;10;05:02:11;05:00;"F
+";texto;NAO;1;NAO;1;NAO;1;08d4491afb4ac8afb4b9;2026-08-07T20:55:52+00:00;;display_only;partial_or_unverified;;;0;NAO;NAO;SIM
+twitch;Gaules;gaules;318631591413;f48b5cc7d42089d1e32c;1;16:53:04;16:50;"COMUNIDADE OFICIAL AGON BY AOC! Entre no Discord: https://discord.gg/agon
+";texto;NAO;1;NAO;1;SIM;18;37edcc9ee01d79af0c85;2026-08-05T21:02:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;9;NAO;NAO;SIM
+twitch;Gaules;gaules;318631591413;b78321aa27e14c955f7d;2;16:53:04;16:50;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;NAO;1;NAO;1;SIM;21;9dbeef4c89a1dfad0478;2026-08-05T21:02:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;NAO;NAO;SIM
+twitch;Lanxaa;gaules;318631591413;506d1a5902f23491c784;3;16:53:07;16:50;"'@Cyberhawk182 EITA
+";texto;NAO;1;NAO;1;NAO;1;90e042f721c7df5fe080;2026-08-05T21:02:52+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;7;NAO;NAO;SIM
+twitch;Gaules;gaules;318631591413;42577a27bce15adb4774;4;16:54:12;16:50;"Obrigado @JOAOVALLOT por fazer parte da tribo por 59 meses! [emote:<3]
+";texto;NAO;1;NAO;1;NAO;1;87e57eaa98916d0db94f;2026-08-05T21:02:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;<3;6;NAO;NAO;SIM
+twitch;Gaules;gaules;318631591413;d26d3d1a007e78db04bc;5;16:54:12;16:50;"https://www.g3x.gg -> Se torne Sócio Fundador do G3X, participe da criação do Centro de Treinamento do nosso time e garanta seu kit exclusivo! [emote:gaulesG3XFC]
+";texto;NAO;1;NAO;1;SIM;13;fbf91fb0531825a2153b;2026-08-05T21:02:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;gaulesG3XFC;5;NAO;NAO;SIM
+twitch;dntx98;gaules;318631591413;5c2b0d690b47b532dccd;6;16:55:03;16:55;"[emote:gaulesF] [emote:gaulesF] [emote:gaulesF] [emote:gaulesF] [emote:gaulesF] [emote:gaulesF]
+";emotes;NAO;1;NAO;1;NAO;1;f55b13f3415580682740;2026-08-05T21:02:52+00:00;;display_only;partial_or_unverified;;gaulesF | gaulesF | gaulesF | gaulesF | gaulesF | gaulesF;4;NAO;NAO;SIM
+twitch;Gaules;gaules;318631591413;1fbea8d84a50ff9aa850;7;16:55:04;16:55;"Confira os periféricos da Corsair https://corsairbr.short.gy/k70protklGaules
+";texto;NAO;1;NAO;1;SIM;2;2a3c89948301ebee803c;2026-08-05T21:02:52+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;NAO;NAO;SIM
+twitch;murkyception;gaules;318631591413;587bda64ec377108732c;8;16:55:28;16:55;"momento triste! tava quase falando pro Gau não voltar lá xD
+";texto;NAO;1;NAO;1;NAO;1;b0ee0e5a32aeb2e0ee05;2026-08-05T21:02:52+00:00;;display_only;partial_or_unverified;;;2;NAO;NAO;SIM
+twitch;The_Reaper_BR;gaules;318631591413;4d2476eef4962aa1b1dc;9;16:55:34;16:55;"F
+";texto;NAO;1;NAO;1;NAO;1;a94550b929ac15a35794;2026-08-05T21:02:52+00:00;;display_only;partial_or_unverified;Subscriber;;1;NAO;NAO;SIM
+twitch;The_Reaper_BR;gaules;318631591413;eeaa1ad733d3098e6b61;10;16:55:39;16:55;"voltou
+";texto;NAO;1;NAO;1;NAO;1;4bd35301791d30d15ae8;2026-08-05T21:02:52+00:00;;display_only;partial_or_unverified;Subscriber;;0;NAO;NAO;SIM
+twitch;joaozik04;gaules;318615666549;e72d704609d7205ac4f3;1;16:11:30;16:10;"!subs
+";comando;NAO;1;NAO;1;NAO;1;9bff92e945dc699b28a8;2026-08-03T21:23:56+00:00;;display_only;partial_or_unverified;;;9;NAO;NAO;SIM
+twitch;Gaules;gaules;318615666549;781e8b048a016671a65f;2;16:11:30;16:10;"'@joaozik04 Todos subs ganham um capacete da Tribo ao lado do nick, 2x mais Gaupoints, não pega ads e não é afetado pelo modo lento do chat! Vire um sub em: https://www.twitch.tv/products/gaules
+";texto;NAO;1;NAO;1;NAO;1;025e7243fa3ff7dfc384;2026-08-03T21:23:56+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;NAO;NAO;SIM
+twitch;Gaules;gaules;318615666549;97a4bf0aa7fbeaa54781;3;16:11:30;16:10;"Este canal é um canal que está ON 24 horas por dia com conteúdos ao vivo e on demand. Lembrando que isso não quebra nem infringe nenhuma regra da plataforma e é permitido pela mesma. Se desejar saber mais sobre isso criei um vídeo explicativo: http://bit.ly/3ZPIimQ
+";texto;NAO;1;NAO;1;SIM;5;2d620397e590afb764f6;2026-08-03T21:23:56+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;NAO;NAO;SIM
+twitch;Gaules;gaules;318615666549;f2ac0f9f6cfb6322da16;4;16:16:03;16:15;"Agora você é um guerreiro gaules e está livre dos ads e ainda ganhou 1000 gaupoints! Use os emotes sem moderação, @MARCUSMALTA! 👊🏻
+";texto;NAO;1;NAO;1;NAO;1;6056110fc856aac7fd4e;2026-08-03T21:23:56+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;NAO;NAO;SIM
+twitch;ricardosp_k;gaules;318615666549;deeb9465faa4fb4b53ec;5;16:28:03;16:25;"[emote:FootGoal]
+";emotes;NAO;1;NAO;1;NAO;1;647dd58a35bf739c80ad;2026-08-03T21:23:56+00:00;;display_only;partial_or_unverified;Subscriber | Prime;FootGoal;5;NAO;NAO;SIM
+twitch;Gaules;gaules;318615666549;ce2697a6a22ad04a79da;6;16:28:04;16:25;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;SIM;37;f839425730e6c5585e8b;2026-08-03T21:23:56+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;4;NAO;NAO;SIM
+twitch;Gaules;gaules;318615666549;3710ed2728ba1e70bf19;7;16:28:26;16:25;"Confira os periféricos da Corsair https://corsairbr.short.gy/GaulesK70pro
+";texto;NAO;1;NAO;1;SIM;11;ff380a82858e1c3fc7e1;2026-08-03T21:23:56+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;NAO;NAO;SIM
+twitch;Gaules;gaules;318615666549;bb0fbd6d66cc0d8d3910;8;16:28:26;16:25;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;NAO;1;NAO;1;SIM;21;9dbeef4c89a1dfad0478;2026-08-03T21:23:56+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;NAO;NAO;SIM
+twitch;HuGoXy_;gaules;318615666549;7967511d34ed40c27c65;9;16:28:46;16:25;"[emote:SeemsGood]
+";emotes;NAO;1;NAO;1;NAO;1;b52c9782c7dfa6988b63;2026-08-03T21:23:56+00:00;;display_only;partial_or_unverified;Prime;SeemsGood;1;NAO;NAO;SIM
+twitch;Gaules;gaules;318615666549;29fbe00b466a1e558f3e;10;16:28:46;16:25;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;SIM;33;557401aef1b42bdfa8f0;2026-08-03T21:23:56+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;NAO;NAO;SIM
+twitch;guutocps;gaules;318603090421;018fde11d718d37723ee;1;17:22:51;17:20;"'@0xCarva deve voltar com pz [emote::)]
+";texto;NAO;1;NAO;1;NAO;1;817e48dde70e5461598f;2026-08-02T03:20:58+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;:);9;NAO;NAO;SIM
+twitch;Gaules;gaules;318603090421;992e611cbb9330514a1d;2;17:22:51;17:20;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;SIM;3;SIM;1;SIM;23;7be08941a3d02b4b6363;2026-08-02T03:20:58+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;NAO;NAO;SIM
+twitch;Gaules;gaules;318603090421;0566b6ed037b045dfb90;3;17:22:51;17:20;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;SIM;3;SIM;1;SIM;23;7be08941a3d02b4b6363;2026-08-02T03:20:58+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;NAO;NAO;SIM
+twitch;Gaules;gaules;318603090421;9c30d55b597b3a60c092;4;17:22:51;17:20;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;SIM;3;SIM;1;SIM;23;7be08941a3d02b4b6363;2026-08-02T03:20:58+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;NAO;NAO;SIM
+twitch;0xCarva;gaules;318603090421;e6151084f5deedefe804;5;17:23:44;17:20;"voltou [emote:gaulesGod]
+";texto;SIM;2;SIM;1;NAO;2;a3171bbdc3d9993b34f4;2026-08-02T03:20:58+00:00;;display_only;partial_or_unverified;;gaulesGod;5;NAO;NAO;SIM
+twitch;0xCarva;gaules;318603090421;30ebb2f71ff0f0b81271;6;17:23:44;17:20;"voltou [emote:gaulesGod]
+";texto;SIM;2;SIM;1;NAO;2;a3171bbdc3d9993b34f4;2026-08-02T03:20:58+00:00;;display_only;partial_or_unverified;;gaulesGod;4;NAO;NAO;SIM
+twitch;Gaules;gaules;318603090421;de65657abe915ea32dfe;7;17:23:58;17:20;"COMUNIDADE OFICIAL AGON BY AOC! Entre no Discord: https://discord.gg/agon
+";texto;SIM;2;SIM;1;SIM;18;37edcc9ee01d79af0c85;2026-08-02T03:20:58+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;NAO;NAO;SIM
+twitch;Gaules;gaules;318603090421;308e5e3c2ad39477b320;8;17:23:58;17:20;"COMUNIDADE OFICIAL AGON BY AOC! Entre no Discord: https://discord.gg/agon
+";texto;SIM;2;SIM;1;SIM;18;37edcc9ee01d79af0c85;2026-08-02T03:20:58+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;NAO;NAO;SIM
+twitch;Gaules;gaules;318603090421;a24a4c2f3bf0fb0ac13b;9;17:23:58;17:20;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;SIM;2;SIM;1;SIM;37;f839425730e6c5585e8b;2026-08-02T03:20:58+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;NAO;NAO;SIM
+twitch;Gaules;gaules;318603090421;74cc1b5afffc40788001;10;17:23:58;17:20;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;SIM;2;SIM;1;SIM;37;f839425730e6c5585e8b;2026-08-02T03:20:58+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;NAO;NAO;SIM
+twitch;zkttz_1337;gaules;318586356853;64f60cd95b7b36db38eb;1;23:06:08;23:05;"'@annefaely [emote:gaulesKkkk]
+";texto;NAO;1;NAO;1;NAO;1;328bb8783e89d2aa32be;2026-07-31T03:20:57+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;gaulesKkkk;9;NAO;NAO;SIM
+twitch;zkttz_1337;gaules;318586356853;b6f6a7c962803247b66e;2;23:07:08;23:05;"'@annefaely Obg, bom descanso! [emote:<3]
+";texto;NAO;1;NAO;1;NAO;1;52d568fb20d2555f475a;2026-07-31T03:20:57+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;<3;8;NAO;NAO;SIM
+twitch;zkttz_1337;gaules;318586356853;d243e972b81f09869f22;3;23:10:15;23:10;"!g3x
+";comando;NAO;1;NAO;1;NAO;1;c4d3abccfb483034422d;2026-07-31T03:20:57+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;7;NAO;NAO;SIM
+twitch;StreamElements;gaules;318586356853;48a69d726803727ecc79;4;23:10:15;23:10;"'@zkttz_1337 zkttz_1337 O g3x FC jogou contra o Ultimate Mostoles e venceu (8x2)! Joga a FINAL no dia 01/08 (hoje) contra o Alpak FC às 16h30! O jogo pode ter o horario alterado. Mais infos em -> https://kingsleague.pro/pt/world-cup/jogos
+";texto;NAO;1;NAO;1;NAO;1;757cc2a151c4359582ed;2026-07-31T03:20:57+00:00;;display_only;partial_or_unverified;Moderator;;6;NAO;NAO;SIM
+twitch;annefaely;gaules;318586356853;07669d122a0a35149788;5;23:14:12;23:10;"!cmd edit !g3x $(touser) O G3X venceu de 9x5 e foi o grande Campeão do Mundial da Kings World Cup Clubs 2026! [emote:<3]
+";comando;NAO;1;NAO;1;NAO;1;7ebd08b822d8ba6fc697;2026-07-31T03:20:57+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;<3;5;NAO;NAO;SIM
+twitch;StreamElements;gaules;318586356853;b3fec5b1ed6564ec29c8;6;23:14:12;23:10;"'@annefaely, comando g3x atualizado com sucesso.
+";texto;NAO;1;NAO;1;NAO;1;617f7518672de6fb40a0;2026-07-31T03:20:57+00:00;;display_only;partial_or_unverified;Moderator;;4;NAO;NAO;SIM
+twitch;annefaely;gaules;318586356853;333d14b2016268f01371;7;23:14:29;23:10;"!cmd edit !kl $(touser) O G3X venceu de 9x5 e foi o grande Campeão do Mundial da Kings World Cup Clubs 2026! [emote:<3]
+";comando;NAO;1;NAO;1;NAO;1;f4a8444af8187792cca1;2026-07-31T03:20:57+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;<3;3;NAO;NAO;SIM
+twitch;StreamElements;gaules;318586356853;d3d3a8abf9fa22bc5649;8;23:14:29;23:10;"'@annefaely, comando kl atualizado com sucesso.
+";texto;NAO;1;NAO;1;NAO;1;5d53385803670b0cba93;2026-07-31T03:20:57+00:00;;display_only;partial_or_unverified;Moderator;;2;NAO;NAO;SIM
+twitch;annefaely;gaules;318586356853;f5e440d5e858407d7f2b;9;23:15:33;23:15;"!tabela
+";comando;NAO;1;NAO;1;NAO;1;6c83ed24bbd73e2efc8c;2026-07-31T03:20:57+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;1;NAO;NAO;SIM
+twitch;StreamElements;gaules;318586356853;a29abebcb093c2a01af7;10;23:15:33;23:15;"'@annefaely annefaely TABELA || Categorias EWC 2026 -> https://bit.ly/4vX6Xo8 || BLAST Bounty 2026 Season 2 -> https://bit.ly/4yyEA1y
+";texto;NAO;1;NAO;1;NAO;1;67d62b5a9f6f3b8e2aa5;2026-07-31T03:20:57+00:00;;display_only;partial_or_unverified;Moderator;;0;NAO;NAO;SIM

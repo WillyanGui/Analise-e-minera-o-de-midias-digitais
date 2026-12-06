@@ -1,0 +1,8 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;BielConnn;yoda;129566791;2026-09-28T15:57:30+00:00;2026-09-28T23:56:30+00:00;1;19:52:06;19:52:06;1;1;1;NAO;partial_or_unverified
+kick;brayvb;yoda;129566791;2026-09-28T15:57:30+00:00;2026-09-28T23:56:30+00:00;1;19:52:14;19:52:14;2;2;1;NAO;partial_or_unverified
+kick;Vinnycaffe;yoda;129566791;2026-09-28T15:57:30+00:00;2026-09-28T23:56:30+00:00;2;19:52:15;19:52:58;3;5;1;NAO;partial_or_unverified
+kick;Brazmais18;yoda;129566791;2026-09-28T15:57:30+00:00;2026-09-28T23:56:30+00:00;1;19:52:20;19:52:20;4;4;1;NAO;partial_or_unverified
+kick;guwski;yoda;129566791;2026-09-28T15:57:30+00:00;2026-09-28T23:56:30+00:00;1;19:53:00;19:53:00;6;6;1;NAO;partial_or_unverified
+kick;Fossabot;yoda;129566791;2026-09-28T15:57:30+00:00;2026-09-28T23:56:30+00:00;3;19:54:20;19:55:24;7;10;2;NAO;partial_or_unverified
+kick;tiekmasniee;yoda;129566791;2026-09-28T15:57:30+00:00;2026-09-28T23:56:30+00:00;1;19:54:20;19:54:20;8;8;1;NAO;partial_or_unverified

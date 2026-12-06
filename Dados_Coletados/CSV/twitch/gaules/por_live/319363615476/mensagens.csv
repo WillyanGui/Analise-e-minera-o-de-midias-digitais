@@ -1,0 +1,21 @@
+﻿plataforma;usuario;canal;id_live;id_mensagem;ordem_cronologica;horario_exibido;janela_5min;conteudo;tipo_mensagem;repetiu_na_mesma_live;ocorrencias_usuario_na_live;texto_repetido_no_chat_da_live;usuarios_com_mesmo_texto_na_live;repetiu_em_outras_lives;ocorrencias_usuario_total;id_frase;inicio_live_utc;data_completa_mensagem_utc;timestamp_status;cobertura_chat;badges;emotes;ordem_fonte;periodo_7d;periodo_30d;periodo_90d
+twitch;princeso26;gaules;319363615476;84e65f5ddcefcbfffea7;1;11:12:24;11:10;"uai estou jogando csgo
+";texto;NAO;1;NAO;1;;;1f90c94f3cdf41288026;2026-10-21T15:25:21+00:00;;display_only;partial_or_unverified;;;9;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319363615476;be77c085b0144ca023fd;2;11:12:24;11:10;"Confira os periféricos da Corsair https://corsairbr.short.gy/GaulesK70pro
+";texto;NAO;1;NAO;1;;;ff380a82858e1c3fc7e1;2026-10-21T15:25:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319363615476;e9e7587bd0b937c14489;3;11:12:25;11:10;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;;;557401aef1b42bdfa8f0;2026-10-21T15:25:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Lanxaa;gaules;319363615476;01b26b7c72acb920e5e8;4;11:13:55;11:10;"'@princeso26 salve rei
+";texto;NAO;1;NAO;1;;;751f736c81602075aa9b;2026-10-21T15:25:21+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;6;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319363615476;e2d9b8835ed3998ef136;5;11:13:55;11:10;"https://www.g3x.gg -> Se torne Sócio Fundador do G3X, participe da criação do Centro de Treinamento do nosso time e garanta seu kit exclusivo! [emote:gaulesG3XFC]
+";texto;NAO;1;NAO;1;;;fbf91fb0531825a2153b;2026-10-21T15:25:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;gaulesG3XFC;5;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Lanxaa;gaules;319363615476;a4c025f9c347df8b459e;6;11:13:57;11:10;"aqui é reprise
+";texto;NAO;1;NAO;1;;;4198f52c2453e83f7cd2;2026-10-21T15:25:21+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;4;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319363615476;ad4e46a929a8399a25c7;7;11:14:24;11:10;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;NAO;1;NAO;1;;;c2c284de4ffdf7bd8e70;2026-10-21T15:25:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319363615476;9dae9a22bb7c759af57c;8;11:14:25;11:10;"Todos subs ganham um capacete da Tribo ao lado do nick, 2x mais Gaupoints, não pega ads e não é afetado pelo modo lento do chat! Vire um sub em: https://www.twitch.tv/products/gaules
+";texto;NAO;1;NAO;1;;;5f0f27b39016cd213735;2026-10-21T15:25:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;princeso26;gaules;319363615476;32c4b785525d58ae7147;9;11:17:43;11:15;"salve
+";texto;NAO;1;NAO;1;;;192855368581766fc00a;2026-10-21T15:25:21+00:00;;display_only;partial_or_unverified;;;1;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319363615476;8587ac6e1b3f3b2b9f1d;10;11:17:43;11:15;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;;;f839425730e6c5585e8b;2026-10-21T15:25:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;INDEFINIDO;INDEFINIDO;INDEFINIDO

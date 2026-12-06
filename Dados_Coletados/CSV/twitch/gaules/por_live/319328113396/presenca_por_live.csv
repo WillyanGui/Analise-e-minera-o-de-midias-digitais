@@ -1,0 +1,7 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+twitch;nad0mingues;gaules;319328113396;2026-10-17T15:06:52+00:00;2026-10-19T15:02:51+00:00;1;10:43:36;10:43:36;1;1;1;NAO;partial_or_unverified
+twitch;Gaules;gaules;319328113396;2026-10-17T15:06:52+00:00;2026-10-19T15:02:51+00:00;5;10:43:36;11:01:39;2;10;3;NAO;partial_or_unverified
+twitch;carloshr_alves;gaules;319328113396;2026-10-17T15:06:52+00:00;2026-10-19T15:02:51+00:00;1;10:51:14;10:51:14;3;3;1;NAO;partial_or_unverified
+twitch;StreamElements;gaules;319328113396;2026-10-17T15:06:52+00:00;2026-10-19T15:02:51+00:00;1;10:51:14;10:51:14;4;4;1;NAO;partial_or_unverified
+twitch;Lanxaa;gaules;319328113396;2026-10-17T15:06:52+00:00;2026-10-19T15:02:51+00:00;1;11:00:17;11:00:17;6;6;1;NAO;partial_or_unverified
+twitch;rdgrodrigues;gaules;319328113396;2026-10-17T15:06:52+00:00;2026-10-19T15:02:51+00:00;1;11:01:18;11:01:18;8;8;1;NAO;partial_or_unverified

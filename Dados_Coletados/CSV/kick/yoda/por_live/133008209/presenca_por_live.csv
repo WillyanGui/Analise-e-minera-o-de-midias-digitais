@@ -1,0 +1,9 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;eokevao;yoda;133008209;2026-10-18T14:49:00+00:00;2026-10-18T18:58:30+00:00;2;14:57:59;14:58:25;1;10;1;NAO;partial_or_unverified
+kick;MobLevy;yoda;133008209;2026-10-18T14:49:00+00:00;2026-10-18T18:58:30+00:00;1;14:58:00;14:58:00;2;2;1;NAO;partial_or_unverified
+kick;leigar155;yoda;133008209;2026-10-18T14:49:00+00:00;2026-10-18T18:58:30+00:00;1;14:58:01;14:58:01;3;3;1;NAO;partial_or_unverified
+kick;BielzeraGames1;yoda;133008209;2026-10-18T14:49:00+00:00;2026-10-18T18:58:30+00:00;1;14:58:02;14:58:02;4;4;1;NAO;partial_or_unverified
+kick;YamikuNeatsu;yoda;133008209;2026-10-18T14:49:00+00:00;2026-10-18T18:58:30+00:00;2;14:58:03;14:58:09;5;7;1;NAO;partial_or_unverified
+kick;zlion1;yoda;133008209;2026-10-18T14:49:00+00:00;2026-10-18T18:58:30+00:00;1;14:58:08;14:58:08;6;6;1;NAO;partial_or_unverified
+kick;PedroNoChat;yoda;133008209;2026-10-18T14:49:00+00:00;2026-10-18T18:58:30+00:00;1;14:58:12;14:58:12;8;8;1;NAO;partial_or_unverified
+kick;off_kaosz;yoda;133008209;2026-10-18T14:49:00+00:00;2026-10-18T18:58:30+00:00;1;14:58:17;14:58:17;9;9;1;NAO;partial_or_unverified

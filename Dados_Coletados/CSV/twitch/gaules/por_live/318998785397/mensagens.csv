@@ -1,0 +1,21 @@
+﻿plataforma;usuario;canal;id_live;id_mensagem;ordem_cronologica;horario_exibido;janela_5min;conteudo;tipo_mensagem;repetiu_na_mesma_live;ocorrencias_usuario_na_live;texto_repetido_no_chat_da_live;usuarios_com_mesmo_texto_na_live;repetiu_em_outras_lives;ocorrencias_usuario_total;id_frase;inicio_live_utc;data_completa_mensagem_utc;timestamp_status;cobertura_chat;badges;emotes;ordem_fonte;periodo_7d;periodo_30d;periodo_90d
+twitch;wallacebkenpachi;gaules;318998785397;9dafa8b748937a646bd1;1;00:12:19;00:10;"foi de arrasta
+";texto;NAO;1;NAO;1;;;4a207b0a4dbc16e4bf95;2026-09-18T05:15:21+00:00;;display_only;partial_or_unverified;;;9;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318998785397;4008d57df2a5fdb92cba;2;00:12:19;00:10;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;;;f839425730e6c5585e8b;2026-09-18T05:15:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;jesusdebikee;gaules;318998785397;b1271811f6bd1087954e;3;00:26:05;00:25;"já faz uma semana Gau não aparece
+";texto;NAO;1;NAO;1;;;5165539df038b6144984;2026-09-18T05:15:21+00:00;;display_only;partial_or_unverified;;;7;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318998785397;a169697d5812a8db7f3e;4;00:26:13;00:25;"OneBlade. Feito para cortar o pelo, não a pele! https://link.amazon/B06qLXLip
+";texto;SIM;2;SIM;1;;;7dbd2214ad78a16b85fe;2026-09-18T05:15:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Rowzigrus;gaules;318998785397;e07079c0a0af8a935c5a;5;00:30:13;00:30;"'@jesusdebikee Ta tendo Stream nas outras plataformas rei, aqui não
+";texto;NAO;1;NAO;1;;;28fc5945959e967c4ca5;2026-09-18T05:15:21+00:00;;display_only;partial_or_unverified;Moderator;;5;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;jesusdebikee;gaules;318998785397;91c8d3c39bacd1d86055;6;00:31:24;00:30;"vlw mestre
+";texto;NAO;1;NAO;1;;;5e70f36f0a2b250d95dc;2026-09-18T05:15:21+00:00;;display_only;partial_or_unverified;;;4;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318998785397;5308806fea6343bda48e;7;00:31:24;00:30;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;;;557401aef1b42bdfa8f0;2026-09-18T05:15:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318998785397;3e38d3e76dbc0a4794c1;8;00:31:30;00:30;"OneBlade. Feito para cortar o pelo, não a pele! https://link.amazon/B06qLXLip
+";texto;SIM;2;SIM;1;;;7dbd2214ad78a16b85fe;2026-09-18T05:15:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;kininho;gaules;318998785397;c9fbf60db93bd1d754ed;9;00:44:08;00:40;"!followage
+";comando;NAO;1;NAO;1;;;6cf9e011a7643304583c;2026-09-18T05:15:21+00:00;;display_only;partial_or_unverified;;;1;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318998785397;a2e690ef99c5bd66c00f;10;00:44:09;00:40;"'@kininho segue o canal há 8 anos 5 meses 9 dias 13 horas 16 minutos !
+";texto;NAO;1;NAO;1;;;632837d9cd8f860e24d1;2026-09-18T05:15:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;INDEFINIDO;INDEFINIDO;INDEFINIDO

@@ -1,0 +1,21 @@
+﻿plataforma;usuario;canal;id_live;id_mensagem;ordem_cronologica;horario_exibido;janela_5min;conteudo;tipo_mensagem;repetiu_na_mesma_live;ocorrencias_usuario_na_live;texto_repetido_no_chat_da_live;usuarios_com_mesmo_texto_na_live;repetiu_em_outras_lives;ocorrencias_usuario_total;id_frase;inicio_live_utc;data_completa_mensagem_utc;timestamp_status;cobertura_chat;badges;emotes;ordem_fonte;periodo_7d;periodo_30d;periodo_90d
+twitch;Gaules;gaules;319364976757;44ba482b26c06d60d37f;1;08:37:17;08:35;"Vem pro alambrado com a torcida organizada! https://www.instagram.com/topahg3x
+";texto;NAO;1;NAO;1;;;edb05785b513bccb71fd;2026-10-29T16:20:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;9;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;tiff_011;gaules;319364976757;283b9f7e237f68ad5d8d;2;09:05:30;09:05;"!jogos
+";comando;NAO;1;NAO;1;;;8ce29bd69bf063562df2;2026-10-29T16:20:22+00:00;;display_only;partial_or_unverified;;;8;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;StreamElements;gaules;319364976757;e3c896d198be89a36700;3;09:05:30;09:05;"'@tiff_011 tiff_011 JOGOS 30/10 -> PGL Masters Bucharest 2026 || MD3 || Vitality x Nemiga às 09h00 || MOUZ x FURIA às 12h00 || OS HORÁRIOS/JOGOS PODEM SOFRER ALTERAÇÕES! MAIS INFO EM -> https://www.hltv.org/matches
+";texto;NAO;1;NAO;1;;;802a34d82534375d5f93;2026-10-29T16:20:22+00:00;;display_only;partial_or_unverified;Moderator;;7;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319364976757;19df2af4ad375e732945;4;09:05:47;09:05;"TRIBO, LANÇOU! AGON QD-OLED 27” com 240Hz e 0,03ms. Confira: https://www.mercadolivre.com.br/aoc-gaming-q27g4zdr-27-preto/p/MLB78832321
+";texto;SIM;2;SIM;1;;;17e03ff78628039e7acd;2026-10-29T16:20:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319364976757;9490e68ffbdf5ff1b93d;5;09:05:47;09:05;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;;;557401aef1b42bdfa8f0;2026-10-29T16:20:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Arthurzera1903;gaules;319364976757;959e420818ea7328fded;6;09:47:16;09:45;"opa
+";texto;NAO;1;NAO;1;;;c297e614189c2436c87a;2026-10-29T16:20:22+00:00;;display_only;partial_or_unverified;Prime;;4;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319364976757;0b272c25a3fa4ced79ff;7;09:47:17;09:45;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;NAO;1;NAO;1;;;7be08941a3d02b4b6363;2026-10-29T16:20:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;tataesfota;gaules;319364976757;910a72492ec4591a6c55;8;10:11:13;10:10;"aoooba
+";texto;NAO;1;NAO;1;;;f2186c7ba675f8f42990;2026-10-29T16:20:22+00:00;;display_only;partial_or_unverified;;;2;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319364976757;1694ba390a92d1410f65;9;10:11:13;10:10;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;;;f839425730e6c5585e8b;2026-10-29T16:20:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319364976757;4c9afb5597f66ea1db47;10;10:11:17;10:10;"TRIBO, LANÇOU! AGON QD-OLED 27” com 240Hz e 0,03ms. Confira: https://www.mercadolivre.com.br/aoc-gaming-q27g4zdr-27-preto/p/MLB78832321
+";texto;SIM;2;SIM;1;;;17e03ff78628039e7acd;2026-10-29T16:20:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;INDEFINIDO;INDEFINIDO;INDEFINIDO

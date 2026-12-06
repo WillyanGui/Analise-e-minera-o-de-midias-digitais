@@ -1,0 +1,4 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+twitch;Gaules;gaules;318936004468;2026-09-02T11:31:37+00:00;2026-09-03T14:03:04+00:00;5;09:58:16;10:00:36;1;9;2;NAO;partial_or_unverified
+twitch;malanndrex;gaules;318936004468;2026-09-02T11:31:37+00:00;2026-09-03T14:03:04+00:00;3;09:58:21;10:00:25;2;8;2;NAO;partial_or_unverified
+twitch;fherdinando;gaules;318936004468;2026-09-02T11:31:37+00:00;2026-09-03T14:03:04+00:00;2;10:00:07;10:01:55;7;10;1;NAO;partial_or_unverified

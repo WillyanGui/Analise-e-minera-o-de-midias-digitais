@@ -1,0 +1,21 @@
+﻿plataforma;usuario;canal;id_live;id_mensagem;ordem_cronologica;horario_exibido;janela_5min;conteudo;tipo_mensagem;repetiu_na_mesma_live;ocorrencias_usuario_na_live;texto_repetido_no_chat_da_live;usuarios_com_mesmo_texto_na_live;repetiu_em_outras_lives;ocorrencias_usuario_total;id_frase;inicio_live_utc;data_completa_mensagem_utc;timestamp_status;cobertura_chat;badges;emotes;ordem_fonte;periodo_7d;periodo_30d;periodo_90d
+twitch;annefaely;gaules;318708698614;b0f3425a4c599dff0ff0;1;17:01:03;17:00;"salveee triboo
+";texto;NAO;1;NAO;1;;;faefdae7a98a9b843b12;2026-08-22T16:43:22+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;9;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318708698614;92fe494400a0b096b213;2;17:01:03;17:00;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;;;f839425730e6c5585e8b;2026-08-22T16:43:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;annefaely;gaules;318708698614;414a0b464172885d12ba;3;17:01:05;17:00;"boa noite [emote:<3]
+";texto;NAO;1;NAO;1;;;cc86c99ec39b8557d9ec;2026-08-22T16:43:22+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;<3;7;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318708698614;ffc560f866864d4467df;4;17:01:23;17:00;"COMUNIDADE OFICIAL AGON BY AOC! Entre no Discord: https://discord.gg/agon
+";texto;NAO;1;NAO;1;;;37edcc9ee01d79af0c85;2026-08-22T16:43:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318708698614;363b266928631f6a9da3;5;17:01:24;17:00;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;NAO;1;NAO;1;;;9dbeef4c89a1dfad0478;2026-08-22T16:43:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318708698614;2fcc49325b6da95102ba;6;17:05:37;17:05;"Agora você é um guerreiro gaules e está livre dos ads e ainda ganhou 1000 gaupoints! Use os emotes sem moderação, @SAULPDR! 👊🏻
+";texto;NAO;1;NAO;1;;;ae6831df9d689daf702c;2026-08-22T16:43:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;4;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318708698614;3a16c7599064ec2105d4;7;17:05:37;17:05;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;;;557401aef1b42bdfa8f0;2026-08-22T16:43:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;JuniiorOliveira;gaules;318708698614;faedcdd862b67ca994a5;8;17:12:26;17:10;"!jogos
+";comando;NAO;1;NAO;1;;;89032aeb612b900de939;2026-08-22T16:43:22+00:00;;display_only;partial_or_unverified;;;2;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;StreamElements;gaules;318708698614;07f42cb189a1c91ec60b;9;17:12:27;17:10;"'@JuniiorOliveira JuniiorOliveira JOGOS 23/08 -> Esports World Cup 2026 || 3º lugar MD3 || FURIA x Legacy às 05h00 || Grande Final MD5 || FUT x Spirit às 08h30 || OS HORÁRIOS/JOGOS PODEM SOFRER ALTERAÇÕES! MAIS INFOS EM ->
+";texto;NAO;1;NAO;1;;;cd59919fbbaf79cd56c8;2026-08-22T16:43:22+00:00;;display_only;partial_or_unverified;Moderator;;1;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318708698614;9655126ee9b8b978e815;10;17:12:53;17:10;"Confira os periféricos da Corsair https://corsairbr.short.gy/GaulesK70pro
+";texto;NAO;1;NAO;1;;;ff380a82858e1c3fc7e1;2026-08-22T16:43:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;INDEFINIDO;INDEFINIDO;INDEFINIDO

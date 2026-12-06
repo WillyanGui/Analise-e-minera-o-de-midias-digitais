@@ -1,0 +1,7 @@
+﻿plataforma;usuario;canal;id_live;id_ancora;id_seguinte;tipo_comparacao;similaridade;distancia_mensagens_usuario;mensagens_intercaladas_chat;horario_ancora;horario_seguinte;frase_ancora;frase_seguinte;cobertura_chat
+kick;Dwzera07;kolerowz;129392560;54981dbdf988a7c5e625;22990a89e67327739a43;igual;1.0;1;0;10:53:58;10:53:58;[emote:5748110:collectiblesdanse];[emote:5748110:collectiblesdanse];complete_reported_total
+kick;Dwzera07;kolerowz;129392560;54981dbdf988a7c5e625;a7313abb455ba68aeda4;igual;1.0;2;1;10:53:58;10:53:58;[emote:5748110:collectiblesdanse];[emote:5748110:collectiblesdanse];complete_reported_total
+kick;Dwzera07;kolerowz;129392560;54981dbdf988a7c5e625;708efc8f759b3b0b6634;igual;1.0;3;2;10:53:58;10:53:58;[emote:5748110:collectiblesdanse];[emote:5748110:collectiblesdanse];complete_reported_total
+kick;Dwzera07;kolerowz;129392560;22990a89e67327739a43;a7313abb455ba68aeda4;igual;1.0;1;0;10:53:58;10:53:58;[emote:5748110:collectiblesdanse];[emote:5748110:collectiblesdanse];complete_reported_total
+kick;Dwzera07;kolerowz;129392560;22990a89e67327739a43;708efc8f759b3b0b6634;igual;1.0;2;1;10:53:58;10:53:58;[emote:5748110:collectiblesdanse];[emote:5748110:collectiblesdanse];complete_reported_total
+kick;Dwzera07;kolerowz;129392560;a7313abb455ba68aeda4;708efc8f759b3b0b6634;igual;1.0;1;0;10:53:58;10:53:58;[emote:5748110:collectiblesdanse];[emote:5748110:collectiblesdanse];complete_reported_total

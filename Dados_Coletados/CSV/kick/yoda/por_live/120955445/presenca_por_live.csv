@@ -1,0 +1,6 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;Ribzera;yoda;120955445;2026-08-06T17:11:30+00:00;2026-08-06T22:39:30+00:00;3;18:35:34;18:36:06;1;5;1;NAO;partial_or_unverified
+kick;Psibocotom;yoda;120955445;2026-08-06T17:11:30+00:00;2026-08-06T22:39:30+00:00;4;18:35:38;18:36:42;2;10;1;NAO;partial_or_unverified
+kick;GuhCassador;yoda;120955445;2026-08-06T17:11:30+00:00;2026-08-06T22:39:30+00:00;1;18:36:07;18:36:07;6;6;1;NAO;partial_or_unverified
+kick;Fossabot;yoda;120955445;2026-08-06T17:11:30+00:00;2026-08-06T22:39:30+00:00;1;18:36:15;18:36:15;8;8;1;NAO;partial_or_unverified
+kick;Mod_Check;yoda;120955445;2026-08-06T17:11:30+00:00;2026-08-06T22:39:30+00:00;1;18:36:33;18:36:33;9;9;1;NAO;partial_or_unverified

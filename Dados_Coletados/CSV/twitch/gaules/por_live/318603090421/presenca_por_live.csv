@@ -1,0 +1,4 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+twitch;guutocps;gaules;318603090421;2026-08-02T03:20:58+00:00;2026-08-03T21:23:56+00:00;1;17:22:51;17:22:51;1;1;1;NAO;partial_or_unverified
+twitch;Gaules;gaules;318603090421;2026-08-02T03:20:58+00:00;2026-08-03T21:23:56+00:00;7;17:22:51;17:23:58;2;10;1;SIM;partial_or_unverified
+twitch;0xCarva;gaules;318603090421;2026-08-02T03:20:58+00:00;2026-08-03T21:23:56+00:00;2;17:23:44;17:23:44;5;6;1;SIM;partial_or_unverified

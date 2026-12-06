@@ -1,0 +1,21 @@
+﻿plataforma;usuario;canal;id_live;id_mensagem;ordem_cronologica;horario_exibido;janela_5min;conteudo;tipo_mensagem;repetiu_na_mesma_live;ocorrencias_usuario_na_live;texto_repetido_no_chat_da_live;usuarios_com_mesmo_texto_na_live;repetiu_em_outras_lives;ocorrencias_usuario_total;id_frase;inicio_live_utc;data_completa_mensagem_utc;timestamp_status;cobertura_chat;badges;emotes;ordem_fonte;periodo_7d;periodo_30d;periodo_90d
+twitch;Gaules;gaules;319291954548;5f9fb4d85079fd58e8e6;1;10:42:37;10:40;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;NAO;1;NAO;1;;;7be08941a3d02b4b6363;2026-10-13T15:30:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;9;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319291954548;640e1f556cbe61822f94;2;10:48:43;10:45;"Obrigado @LYONNBR por fazer parte da tribo por 59 meses! [emote:<3]
+";texto;NAO;1;NAO;1;;;dc6825f841775f8c3487;2026-10-13T15:30:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;<3;8;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319291954548;4d7209c1411f2694053c;3;10:48:43;10:45;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;;;f839425730e6c5585e8b;2026-10-13T15:30:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Therm1te_;gaules;319291954548;ddce624e14d074871edd;4;10:56:15;10:55;"[emote:DinoDance]
+";emotes;NAO;1;NAO;1;;;8393148e0acb473d9805;2026-10-13T15:30:51+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;DinoDance;6;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Renatosx6;gaules;319291954548;4eed51fdb9b21b962de4;5;10:57:54;10:55;"[emote:badges2Bom] [emote:gaulesGelado]
+";emotes;NAO;1;NAO;1;;;55086ae8dc269707254b;2026-10-13T15:30:51+00:00;;display_only;partial_or_unverified;Subscriber;badges2Bom | gaulesGelado;5;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319291954548;ee2227f1f424047537d9;6;10:58:05;10:55;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;NAO;1;NAO;1;;;c2c284de4ffdf7bd8e70;2026-10-13T15:30:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;4;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;AirtonSilvaHD;gaules;319291954548;f4aff5b7f19230bc2792;7;11:00:01;11:00;"vish caiu até o rerun, foi tenso a parada
+";texto;NAO;1;NAO;1;;;875f73c33d2209055f20;2026-10-13T15:30:51+00:00;;display_only;partial_or_unverified;;;3;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319291954548;3c5729893be83fb582ab;8;11:00:01;11:00;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;;;557401aef1b42bdfa8f0;2026-10-13T15:30:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;rdgrodrigues;gaules;319291954548;9cd2d63df305dd525a34;9;11:01:18;11:00;"!points
+";comando;NAO;1;NAO;1;;;724c293e8fddd634db47;2026-10-13T15:30:51+00:00;;display_only;partial_or_unverified;Subscriber | Prime;;1;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319291954548;8eb240ad2149880da7f3;10;11:01:37;11:00;"TRIBO, LANÇOU! AGON QD-OLED 27” com 240Hz e 0,03ms. Confira: https://www.mercadolivre.com.br/aoc-gaming-q27g4zdr-27-preto/p/MLB78832321
+";texto;NAO;1;NAO;1;;;17e03ff78628039e7acd;2026-10-13T15:30:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;INDEFINIDO;INDEFINIDO;INDEFINIDO

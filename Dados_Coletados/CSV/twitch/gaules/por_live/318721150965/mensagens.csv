@@ -1,0 +1,21 @@
+﻿plataforma;usuario;canal;id_live;id_mensagem;ordem_cronologica;horario_exibido;janela_5min;conteudo;tipo_mensagem;repetiu_na_mesma_live;ocorrencias_usuario_na_live;texto_repetido_no_chat_da_live;usuarios_com_mesmo_texto_na_live;repetiu_em_outras_lives;ocorrencias_usuario_total;id_frase;inicio_live_utc;data_completa_mensagem_utc;timestamp_status;cobertura_chat;badges;emotes;ordem_fonte;periodo_7d;periodo_30d;periodo_90d
+twitch;Gaules;gaules;318721150965;dde9811d9b469c0fea3d;1;00:49:09;00:45;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;SIM;2;SIM;1;;;c2c284de4ffdf7bd8e70;2026-08-16T12:08:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;9;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;nicard;gaules;318721150965;5b34e6a7e8927927649e;2;01:02:21;01:00;"Slayzada?
+";texto;NAO;1;NAO;1;;;ea7cf8601e757178e060;2026-08-16T12:08:21+00:00;;display_only;partial_or_unverified;;;8;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318721150965;98a5dc0ebd0b467463a8;3;01:02:21;01:00;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;;;557401aef1b42bdfa8f0;2026-08-16T12:08:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;felkssxd;gaules;318721150965;0dfda2a1201fe6aaa7b2;4;01:37:24;01:35;"salve gau ja jogou warface ?
+";texto;NAO;1;NAO;1;;;1ade5508ce37708ab3a6;2026-08-16T12:08:21+00:00;;display_only;partial_or_unverified;;;6;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318721150965;727123c6e61bf3e293e7;5;01:37:24;01:35;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;;;f839425730e6c5585e8b;2026-08-16T12:08:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318721150965;533c9ba4c6d48de63922;6;01:37:39;01:35;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;SIM;2;SIM;1;;;c2c284de4ffdf7bd8e70;2026-08-16T12:08:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;4;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;zkttz_1337;gaules;318721150965;b63fa4f8c54c5a8491c8;7;01:40:32;01:40;"'@felkssxd Olá boa madrugada. estamos em RERUN no momento.
+";texto;NAO;1;NAO;1;;;7f602081a78352cc3948;2026-08-16T12:08:21+00:00;;display_only;partial_or_unverified;Moderator;;3;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318721150965;b4894b12536fdf47979d;8;01:40:33;01:40;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;NAO;1;NAO;1;;;7be08941a3d02b4b6363;2026-08-16T12:08:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318721150965;9e648e62db92a2af5e60;9;02:33:19;02:30;"Agora você é um guerreiro gaules e está livre dos ads e ainda ganhou 1000 gaupoints! Use os emotes sem moderação, @OKALANNOMAKA! 👊🏻
+";texto;NAO;1;NAO;1;;;c4d524fd361bdf0514fe;2026-08-16T12:08:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318721150965;877f04720732a3b9f306;10;02:33:20;02:30;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;NAO;1;NAO;1;;;9dbeef4c89a1dfad0478;2026-08-16T12:08:21+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;INDEFINIDO;INDEFINIDO;INDEFINIDO

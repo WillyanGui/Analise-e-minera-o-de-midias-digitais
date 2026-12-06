@@ -1,0 +1,60 @@
+﻿plataforma;usuario;canal;id_live;id_ancora;id_seguinte;tipo_comparacao;similaridade;distancia_mensagens_usuario;mensagens_intercaladas_chat;horario_ancora;horario_seguinte;frase_ancora;frase_seguinte;cobertura_chat
+kick;Fagames;vovo_smith;120998177;6596a5c4a16844b23f72;044b2c4deb80836a8d04;igual;1.0;1;2;17:52:09;18:07:11;Bora pra cima, que live maravilhosa!;Bora pra cima, que live maravilhosa!;complete_reported_total
+kick;Fagames;vovo_smith;120998177;6596a5c4a16844b23f72;8f405486bc268e7e983b;igual;1.0;2;18;17:52:09;18:22:14;Bora pra cima, que live maravilhosa!;Bora pra cima, que live maravilhosa!;complete_reported_total
+kick;Fagames;vovo_smith;120998177;6596a5c4a16844b23f72;49c958cd29babd15ec3b;igual;1.0;3;33;17:52:09;18:37:09;Bora pra cima, que live maravilhosa!;Bora pra cima, que live maravilhosa!;complete_reported_total
+kick;Fagames;vovo_smith;120998177;6596a5c4a16844b23f72;011b538d3eb44509d07c;igual;1.0;4;47;17:52:09;18:52:12;Bora pra cima, que live maravilhosa!;Bora pra cima, que live maravilhosa!;complete_reported_total
+kick;Fagames;vovo_smith;120998177;6596a5c4a16844b23f72;75752abf8037668b2218;igual;1.0;5;66;17:52:09;19:07:08;Bora pra cima, que live maravilhosa!;Bora pra cima, que live maravilhosa!;complete_reported_total
+kick;Fagames;vovo_smith;120998177;044b2c4deb80836a8d04;8f405486bc268e7e983b;igual;1.0;1;15;18:07:11;18:22:14;Bora pra cima, que live maravilhosa!;Bora pra cima, que live maravilhosa!;complete_reported_total
+kick;Fagames;vovo_smith;120998177;044b2c4deb80836a8d04;49c958cd29babd15ec3b;igual;1.0;2;30;18:07:11;18:37:09;Bora pra cima, que live maravilhosa!;Bora pra cima, que live maravilhosa!;complete_reported_total
+kick;Fagames;vovo_smith;120998177;044b2c4deb80836a8d04;011b538d3eb44509d07c;igual;1.0;3;44;18:07:11;18:52:12;Bora pra cima, que live maravilhosa!;Bora pra cima, que live maravilhosa!;complete_reported_total
+kick;Fagames;vovo_smith;120998177;044b2c4deb80836a8d04;75752abf8037668b2218;igual;1.0;4;63;18:07:11;19:07:08;Bora pra cima, que live maravilhosa!;Bora pra cima, que live maravilhosa!;complete_reported_total
+kick;Fagames;vovo_smith;120998177;044b2c4deb80836a8d04;f375149babbdd7b2e629;igual;1.0;5;68;18:07:11;19:22:14;Bora pra cima, que live maravilhosa!;Bora pra cima, que live maravilhosa!;complete_reported_total
+kick;Fagames;vovo_smith;120998177;8f405486bc268e7e983b;49c958cd29babd15ec3b;igual;1.0;1;14;18:22:14;18:37:09;Bora pra cima, que live maravilhosa!;Bora pra cima, que live maravilhosa!;complete_reported_total
+kick;Fagames;vovo_smith;120998177;8f405486bc268e7e983b;011b538d3eb44509d07c;igual;1.0;2;28;18:22:14;18:52:12;Bora pra cima, que live maravilhosa!;Bora pra cima, que live maravilhosa!;complete_reported_total
+kick;Fagames;vovo_smith;120998177;8f405486bc268e7e983b;75752abf8037668b2218;igual;1.0;3;47;18:22:14;19:07:08;Bora pra cima, que live maravilhosa!;Bora pra cima, que live maravilhosa!;complete_reported_total
+kick;Fagames;vovo_smith;120998177;8f405486bc268e7e983b;f375149babbdd7b2e629;igual;1.0;4;52;18:22:14;19:22:14;Bora pra cima, que live maravilhosa!;Bora pra cima, que live maravilhosa!;complete_reported_total
+kick;Fagames;vovo_smith;120998177;8f405486bc268e7e983b;8944e7612b66920d1588;igual;1.0;5;54;18:22:14;19:37:08;Bora pra cima, que live maravilhosa!;Bora pra cima, que live maravilhosa!;complete_reported_total
+kick;Fagames;vovo_smith;120998177;49c958cd29babd15ec3b;011b538d3eb44509d07c;igual;1.0;1;13;18:37:09;18:52:12;Bora pra cima, que live maravilhosa!;Bora pra cima, que live maravilhosa!;complete_reported_total
+kick;Fagames;vovo_smith;120998177;49c958cd29babd15ec3b;75752abf8037668b2218;igual;1.0;2;32;18:37:09;19:07:08;Bora pra cima, que live maravilhosa!;Bora pra cima, que live maravilhosa!;complete_reported_total
+kick;Fagames;vovo_smith;120998177;49c958cd29babd15ec3b;f375149babbdd7b2e629;igual;1.0;3;37;18:37:09;19:22:14;Bora pra cima, que live maravilhosa!;Bora pra cima, que live maravilhosa!;complete_reported_total
+kick;Fagames;vovo_smith;120998177;49c958cd29babd15ec3b;8944e7612b66920d1588;igual;1.0;4;39;18:37:09;19:37:08;Bora pra cima, que live maravilhosa!;Bora pra cima, que live maravilhosa!;complete_reported_total
+kick;Fagames;vovo_smith;120998177;011b538d3eb44509d07c;75752abf8037668b2218;igual;1.0;1;18;18:52:12;19:07:08;Bora pra cima, que live maravilhosa!;Bora pra cima, que live maravilhosa!;complete_reported_total
+kick;Fagames;vovo_smith;120998177;011b538d3eb44509d07c;f375149babbdd7b2e629;igual;1.0;2;23;18:52:12;19:22:14;Bora pra cima, que live maravilhosa!;Bora pra cima, que live maravilhosa!;complete_reported_total
+kick;Fagames;vovo_smith;120998177;011b538d3eb44509d07c;8944e7612b66920d1588;igual;1.0;3;25;18:52:12;19:37:08;Bora pra cima, que live maravilhosa!;Bora pra cima, que live maravilhosa!;complete_reported_total
+kick;Fagames;vovo_smith;120998177;75752abf8037668b2218;f375149babbdd7b2e629;igual;1.0;1;4;19:07:08;19:22:14;Bora pra cima, que live maravilhosa!;Bora pra cima, que live maravilhosa!;complete_reported_total
+kick;Fagames;vovo_smith;120998177;75752abf8037668b2218;8944e7612b66920d1588;igual;1.0;2;6;19:07:08;19:37:08;Bora pra cima, que live maravilhosa!;Bora pra cima, que live maravilhosa!;complete_reported_total
+kick;Fagames;vovo_smith;120998177;f375149babbdd7b2e629;8944e7612b66920d1588;igual;1.0;1;1;19:22:14;19:37:08;Bora pra cima, que live maravilhosa!;Bora pra cima, que live maravilhosa!;complete_reported_total
+kick;vovo_smith;vovo_smith;120998177;df37d2803314687fc3ea;8b8b4e353c611d3f8e50;igual;1.0;5;39;18:20:16;18:57:48;"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";complete_reported_total
+kick;vovo_smith;vovo_smith;120998177;25170bfb9fcfb7bf2d8e;2d6d80795bb71e3e3a23;igual;1.0;1;6;18:51:19;18:56:45;'@FeshowFelipe  Chegou Kikando;'@FeshowFelipe  Chegou Kikando;complete_reported_total
+kick;vovo_smith;vovo_smith;120998177;8b8b4e353c611d3f8e50;3b63e62b6e8845872290;igual;1.0;3;40;18:57:48;20:19:19;"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";"Ajuda o Velho com aquele PIX
+
+https://livepix.gg/vovosmith";complete_reported_total
+kick;Atixlive;vovo_smith;120998177;825e0f89fd1df5de3ca8;0c014de5a7ac1ca04fc8;igual;1.0;1;0;18:16:06;18:16:06;[emote:5748110:collectiblesdanse];[emote:5748110:collectiblesdanse];complete_reported_total
+kick;Atixlive;vovo_smith;120998177;825e0f89fd1df5de3ca8;f859a70434d4a23ebbd8;igual;1.0;2;18;18:16:06;18:34:15;[emote:5748110:collectiblesdanse];[emote:5748110:collectiblesdanse];complete_reported_total
+kick;Atixlive;vovo_smith;120998177;825e0f89fd1df5de3ca8;572224e90d58bb22449f;igual;1.0;3;19;18:16:06;18:34:16;[emote:5748110:collectiblesdanse];[emote:5748110:collectiblesdanse];complete_reported_total
+kick;Atixlive;vovo_smith;120998177;825e0f89fd1df5de3ca8;e5792e7926ce70755d2a;igual;1.0;4;76;18:16:06;20:06:42;[emote:5748110:collectiblesdanse];[emote:5748110:collectiblesdanse];complete_reported_total
+kick;Atixlive;vovo_smith;120998177;825e0f89fd1df5de3ca8;a80c3f8d36369ebc079c;igual;1.0;5;77;18:16:06;20:06:42;[emote:5748110:collectiblesdanse];[emote:5748110:collectiblesdanse];complete_reported_total
+kick;Atixlive;vovo_smith;120998177;0c014de5a7ac1ca04fc8;f859a70434d4a23ebbd8;igual;1.0;1;17;18:16:06;18:34:15;[emote:5748110:collectiblesdanse];[emote:5748110:collectiblesdanse];complete_reported_total
+kick;Atixlive;vovo_smith;120998177;0c014de5a7ac1ca04fc8;572224e90d58bb22449f;igual;1.0;2;18;18:16:06;18:34:16;[emote:5748110:collectiblesdanse];[emote:5748110:collectiblesdanse];complete_reported_total
+kick;Atixlive;vovo_smith;120998177;0c014de5a7ac1ca04fc8;e5792e7926ce70755d2a;igual;1.0;3;75;18:16:06;20:06:42;[emote:5748110:collectiblesdanse];[emote:5748110:collectiblesdanse];complete_reported_total
+kick;Atixlive;vovo_smith;120998177;0c014de5a7ac1ca04fc8;a80c3f8d36369ebc079c;igual;1.0;4;76;18:16:06;20:06:42;[emote:5748110:collectiblesdanse];[emote:5748110:collectiblesdanse];complete_reported_total
+kick;Atixlive;vovo_smith;120998177;f859a70434d4a23ebbd8;572224e90d58bb22449f;igual;1.0;1;0;18:34:15;18:34:16;[emote:5748110:collectiblesdanse];[emote:5748110:collectiblesdanse];complete_reported_total
+kick;Atixlive;vovo_smith;120998177;f859a70434d4a23ebbd8;e5792e7926ce70755d2a;igual;1.0;2;57;18:34:15;20:06:42;[emote:5748110:collectiblesdanse];[emote:5748110:collectiblesdanse];complete_reported_total
+kick;Atixlive;vovo_smith;120998177;f859a70434d4a23ebbd8;a80c3f8d36369ebc079c;igual;1.0;3;58;18:34:15;20:06:42;[emote:5748110:collectiblesdanse];[emote:5748110:collectiblesdanse];complete_reported_total
+kick;Atixlive;vovo_smith;120998177;572224e90d58bb22449f;e5792e7926ce70755d2a;igual;1.0;1;56;18:34:16;20:06:42;[emote:5748110:collectiblesdanse];[emote:5748110:collectiblesdanse];complete_reported_total
+kick;Atixlive;vovo_smith;120998177;572224e90d58bb22449f;a80c3f8d36369ebc079c;igual;1.0;2;57;18:34:16;20:06:42;[emote:5748110:collectiblesdanse];[emote:5748110:collectiblesdanse];complete_reported_total
+kick;Atixlive;vovo_smith;120998177;e5792e7926ce70755d2a;a80c3f8d36369ebc079c;igual;1.0;1;0;20:06:42;20:06:42;[emote:5748110:collectiblesdanse];[emote:5748110:collectiblesdanse];complete_reported_total
+kick;BRUNAO1;vovo_smith;120998177;1d6cafe02301c39bf096;d15d7ffc3c234feec4fe;igual;1.0;1;0;18:37:06;18:37:06;[emote:5827201:pixzinhawaggle];[emote:5827201:pixzinhawaggle];complete_reported_total
+kick;WyzeLives;vovo_smith;120998177;eab3a98acf5475cb83e1;d3e65f80533cbaa4b778;igual;1.0;1;0;18:37:23;18:37:23;[emote:39402:Flowie];[emote:39402:Flowie];complete_reported_total
+kick;BigBerg23;vovo_smith;120998177;df38d0e5608e1bb93acd;61ec6d79cd635d4993af;igual;1.0;1;17;18:44:18;18:57:45;boa tarde,  passando pra  dar aquela fortalecida;boa tarde,  passando pra  dar aquela fortalecida;complete_reported_total
+kick;Alekkjkk;vovo_smith;120998177;75f9a2d086ca9b6c1998;30eabdd94e45ccc3b75d;igual;1.0;1;0;18:50:51;18:50:51;[emote:5747988:collectiblespeepoPoint];[emote:5747988:collectiblespeepoPoint];complete_reported_total
+kick;Alekkjkk;vovo_smith;120998177;75f9a2d086ca9b6c1998;dc2859cd5855d8a5248e;igual;1.0;2;25;18:50:51;19:12:34;[emote:5747988:collectiblespeepoPoint];[emote:5747988:collectiblespeepoPoint];complete_reported_total
+kick;Alekkjkk;vovo_smith;120998177;30eabdd94e45ccc3b75d;dc2859cd5855d8a5248e;igual;1.0;1;24;18:50:51;19:12:34;[emote:5747988:collectiblespeepoPoint];[emote:5747988:collectiblespeepoPoint];complete_reported_total
+kick;RezendeWithZ;vovo_smith;120998177;0e13fe548264dc233e19;6def4c308a7e7ad7775f;igual;1.0;2;12;19:57:04;20:09:44;[emote:4300011:rezendewithzbutlerfly];[emote:4300011:rezendewithzbutlerfly];complete_reported_total
+kick;Aggeo;vovo_smith;120998177;9ca00f99d9bc4ea2a07c;f785a50d3ca5db7fbc16;igual;1.0;1;0;20:16:28;20:16:28;[emote:4147900:catKISS];[emote:4147900:catKISS];complete_reported_total

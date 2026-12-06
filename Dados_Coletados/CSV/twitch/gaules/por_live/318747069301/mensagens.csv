@@ -1,0 +1,21 @@
+﻿plataforma;usuario;canal;id_live;id_mensagem;ordem_cronologica;horario_exibido;janela_5min;conteudo;tipo_mensagem;repetiu_na_mesma_live;ocorrencias_usuario_na_live;texto_repetido_no_chat_da_live;usuarios_com_mesmo_texto_na_live;repetiu_em_outras_lives;ocorrencias_usuario_total;id_frase;inicio_live_utc;data_completa_mensagem_utc;timestamp_status;cobertura_chat;badges;emotes;ordem_fonte;periodo_7d;periodo_30d;periodo_90d
+twitch;Gaules;gaules;318747069301;44fa848bfb431082a1af;1;03:23:05;03:20;"Obrigado @CSGO_W1LL por fazer parte da tribo por 20 meses! [emote:<3]
+";texto;NAO;1;NAO;1;;;2ace83eb63a649602bcc;2026-08-19T08:58:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;<3;9;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318747069301;1ecf1f7e4936d4cf38f0;2;03:23:06;03:20;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;;;557401aef1b42bdfa8f0;2026-08-19T08:58:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;TioRafaaa;gaules;318747069301;10dc58278073a31f9796;3;03:30:21;03:30;"w!pog
+";texto;NAO;1;NAO;1;;;65dc789cadead196b0e5;2026-08-19T08:58:51+00:00;;display_only;partial_or_unverified;;;7;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318747069301;fb4b28d6a11f6ac48151;4;03:30:22;03:30;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;NAO;1;NAO;1;;;7be08941a3d02b4b6363;2026-08-19T08:58:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318747069301;1863464237caa3481b43;5;03:30:39;03:30;"COMUNIDADE OFICIAL AGON BY AOC! Entre no Discord: https://discord.gg/agon
+";texto;SIM;2;SIM;1;;;37edcc9ee01d79af0c85;2026-08-19T08:58:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318747069301;e7ce8325f6c67de418e8;6;03:30:39;03:30;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;NAO;1;NAO;1;;;9dbeef4c89a1dfad0478;2026-08-19T08:58:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;4;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;WILLZMx;gaules;318747069301;28992bd739ba6163fdc6;7;04:14:31;04:10;"!points
+";comando;NAO;1;SIM;2;;;ef00507d423461aa9665;2026-08-19T08:58:51+00:00;;display_only;partial_or_unverified;;;3;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;JoaoFachinelli;gaules;318747069301;146813bf26fcebabfe1c;8;04:31:01;04:30;"!points
+";comando;NAO;1;SIM;2;;;160c0624c07979373a8d;2026-08-19T08:58:51+00:00;;display_only;partial_or_unverified;Subscriber;;2;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318747069301;5c637558d2fa734bd88d;9;04:31:09;04:30;"COMUNIDADE OFICIAL AGON BY AOC! Entre no Discord: https://discord.gg/agon
+";texto;SIM;2;SIM;1;;;37edcc9ee01d79af0c85;2026-08-19T08:58:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318747069301;2d6e99a1c3ace224a075;10;04:31:09;04:30;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;;;f839425730e6c5585e8b;2026-08-19T08:58:51+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;INDEFINIDO;INDEFINIDO;INDEFINIDO

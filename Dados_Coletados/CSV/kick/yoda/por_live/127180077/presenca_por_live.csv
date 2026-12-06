@@ -1,0 +1,6 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;Feefk;yoda;127180077;2026-09-13T22:13:00+00:00;2026-09-14T00:07:30+00:00;1;20:01:28;20:01:28;1;1;1;NAO;partial_or_unverified
+kick;SoBrocada;yoda;127180077;2026-09-13T22:13:00+00:00;2026-09-14T00:07:30+00:00;3;20:01:32;20:02:38;2;7;1;NAO;partial_or_unverified
+kick;PaturiSmurfs;yoda;127180077;2026-09-13T22:13:00+00:00;2026-09-14T00:07:30+00:00;2;20:01:58;20:04:22;4;9;1;NAO;partial_or_unverified
+kick;Fossabot;yoda;127180077;2026-09-13T22:13:00+00:00;2026-09-14T00:07:30+00:00;3;20:02:17;20:04:14;5;8;1;NAO;partial_or_unverified
+kick;SL_Ventos;yoda;127180077;2026-09-13T22:13:00+00:00;2026-09-14T00:07:30+00:00;1;20:05:41;20:05:41;10;10;1;NAO;partial_or_unverified

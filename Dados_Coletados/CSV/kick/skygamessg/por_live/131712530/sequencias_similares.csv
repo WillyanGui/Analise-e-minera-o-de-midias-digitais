@@ -1,0 +1,7 @@
+﻿plataforma;usuario;canal;id_live;id_ancora;id_seguinte;tipo_comparacao;similaridade;distancia_mensagens_usuario;mensagens_intercaladas_chat;horario_ancora;horario_seguinte;frase_ancora;frase_seguinte;cobertura_chat
+kick;maikin10;skygamessg;131712530;a8158d61ad6115f8a7d5;2194b5d80d4bfafbcc02;igual;1.0;1;0;23:30:03;23:30:03;[emote:1730756:emojiCheerful];[emote:1730756:emojiCheerful];complete_reported_total
+kick;maikin10;skygamessg;131712530;a8158d61ad6115f8a7d5;d411c13b4037c1a1e5c0;igual;1.0;2;1;23:30:03;23:30:03;[emote:1730756:emojiCheerful];[emote:1730756:emojiCheerful];complete_reported_total
+kick;maikin10;skygamessg;131712530;a8158d61ad6115f8a7d5;ea6d56e2a70ddcc27311;igual;1.0;3;2;23:30:03;23:30:03;[emote:1730756:emojiCheerful];[emote:1730756:emojiCheerful];complete_reported_total
+kick;maikin10;skygamessg;131712530;2194b5d80d4bfafbcc02;d411c13b4037c1a1e5c0;igual;1.0;1;0;23:30:03;23:30:03;[emote:1730756:emojiCheerful];[emote:1730756:emojiCheerful];complete_reported_total
+kick;maikin10;skygamessg;131712530;2194b5d80d4bfafbcc02;ea6d56e2a70ddcc27311;igual;1.0;2;1;23:30:03;23:30:03;[emote:1730756:emojiCheerful];[emote:1730756:emojiCheerful];complete_reported_total
+kick;maikin10;skygamessg;131712530;d411c13b4037c1a1e5c0;ea6d56e2a70ddcc27311;igual;1.0;1;0;23:30:03;23:30:03;[emote:1730756:emojiCheerful];[emote:1730756:emojiCheerful];complete_reported_total

@@ -1,0 +1,21 @@
+﻿plataforma;usuario;canal;id_live;id_mensagem;ordem_cronologica;horario_exibido;janela_5min;conteudo;tipo_mensagem;repetiu_na_mesma_live;ocorrencias_usuario_na_live;texto_repetido_no_chat_da_live;usuarios_com_mesmo_texto_na_live;repetiu_em_outras_lives;ocorrencias_usuario_total;id_frase;inicio_live_utc;data_completa_mensagem_utc;timestamp_status;cobertura_chat;badges;emotes;ordem_fonte;periodo_7d;periodo_30d;periodo_90d
+twitch;zkttz_1337;gaules;318586356853;64f60cd95b7b36db38eb;1;23:06:08;23:05;"'@annefaely [emote:gaulesKkkk]
+";texto;NAO;1;NAO;1;;;328bb8783e89d2aa32be;2026-07-31T03:20:57+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;gaulesKkkk;9;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;zkttz_1337;gaules;318586356853;b6f6a7c962803247b66e;2;23:07:08;23:05;"'@annefaely Obg, bom descanso! [emote:<3]
+";texto;NAO;1;NAO;1;;;52d568fb20d2555f475a;2026-07-31T03:20:57+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;<3;8;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;zkttz_1337;gaules;318586356853;d243e972b81f09869f22;3;23:10:15;23:10;"!g3x
+";comando;NAO;1;NAO;1;;;c4d3abccfb483034422d;2026-07-31T03:20:57+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;7;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;StreamElements;gaules;318586356853;48a69d726803727ecc79;4;23:10:15;23:10;"'@zkttz_1337 zkttz_1337 O g3x FC jogou contra o Ultimate Mostoles e venceu (8x2)! Joga a FINAL no dia 01/08 (hoje) contra o Alpak FC às 16h30! O jogo pode ter o horario alterado. Mais infos em -> https://kingsleague.pro/pt/world-cup/jogos
+";texto;NAO;1;NAO;1;;;757cc2a151c4359582ed;2026-07-31T03:20:57+00:00;;display_only;partial_or_unverified;Moderator;;6;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;annefaely;gaules;318586356853;07669d122a0a35149788;5;23:14:12;23:10;"!cmd edit !g3x $(touser) O G3X venceu de 9x5 e foi o grande Campeão do Mundial da Kings World Cup Clubs 2026! [emote:<3]
+";comando;NAO;1;NAO;1;;;7ebd08b822d8ba6fc697;2026-07-31T03:20:57+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;<3;5;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;StreamElements;gaules;318586356853;b3fec5b1ed6564ec29c8;6;23:14:12;23:10;"'@annefaely, comando g3x atualizado com sucesso.
+";texto;NAO;1;NAO;1;;;617f7518672de6fb40a0;2026-07-31T03:20:57+00:00;;display_only;partial_or_unverified;Moderator;;4;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;annefaely;gaules;318586356853;333d14b2016268f01371;7;23:14:29;23:10;"!cmd edit !kl $(touser) O G3X venceu de 9x5 e foi o grande Campeão do Mundial da Kings World Cup Clubs 2026! [emote:<3]
+";comando;NAO;1;NAO;1;;;f4a8444af8187792cca1;2026-07-31T03:20:57+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;<3;3;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;StreamElements;gaules;318586356853;d3d3a8abf9fa22bc5649;8;23:14:29;23:10;"'@annefaely, comando kl atualizado com sucesso.
+";texto;NAO;1;NAO;1;;;5d53385803670b0cba93;2026-07-31T03:20:57+00:00;;display_only;partial_or_unverified;Moderator;;2;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;annefaely;gaules;318586356853;f5e440d5e858407d7f2b;9;23:15:33;23:15;"!tabela
+";comando;NAO;1;NAO;1;;;6c83ed24bbd73e2efc8c;2026-07-31T03:20:57+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;1;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;StreamElements;gaules;318586356853;a29abebcb093c2a01af7;10;23:15:33;23:15;"'@annefaely annefaely TABELA || Categorias EWC 2026 -> https://bit.ly/4vX6Xo8 || BLAST Bounty 2026 Season 2 -> https://bit.ly/4yyEA1y
+";texto;NAO;1;NAO;1;;;67d62b5a9f6f3b8e2aa5;2026-07-31T03:20:57+00:00;;display_only;partial_or_unverified;Moderator;;0;INDEFINIDO;INDEFINIDO;INDEFINIDO

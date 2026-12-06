@@ -1,0 +1,4 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+twitch;Gaules;gaules;318754791029;2026-08-20T09:07:48+00:00;2026-08-20T21:32:19+00:00;6;17:16:30;17:32:00;1;10;3;NAO;partial_or_unverified
+twitch;luankklein;gaules;318754791029;2026-08-20T09:07:48+00:00;2026-08-20T21:32:19+00:00;1;17:19:45;17:19:45;2;2;1;NAO;partial_or_unverified
+twitch;Therm1te_;gaules;318754791029;2026-08-20T09:07:48+00:00;2026-08-20T21:32:19+00:00;3;17:23:00;17:31:58;4;9;2;NAO;partial_or_unverified

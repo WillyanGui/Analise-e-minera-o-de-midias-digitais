@@ -1,0 +1,21 @@
+﻿plataforma;usuario;canal;id_live;id_mensagem;ordem_cronologica;horario_exibido;janela_5min;conteudo;tipo_mensagem;repetiu_na_mesma_live;ocorrencias_usuario_na_live;texto_repetido_no_chat_da_live;usuarios_com_mesmo_texto_na_live;repetiu_em_outras_lives;ocorrencias_usuario_total;id_frase;inicio_live_utc;data_completa_mensagem_utc;timestamp_status;cobertura_chat;badges;emotes;ordem_fonte;periodo_7d;periodo_30d;periodo_90d
+twitch;Rowzigrus;gaules;318672231029;f86ace2014293d6b326d;1;00:16:18;00:15;"No Gau
+";texto;NAO;1;NAO;1;;;ffaba7caa281f3dd715c;2026-08-10T18:08:22+00:00;;display_only;partial_or_unverified;Moderator;;9;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;euSophii_;gaules;318672231029;a32a2eda57f301776e93;2;00:16:40;00:15;"É f energia
+";texto;NAO;1;NAO;1;;;8fd95eb12b193896679d;2026-08-10T18:08:22+00:00;;display_only;partial_or_unverified;;;8;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Rowzigrus;gaules;318672231029;098d433412fb821b0dd6;3;00:16:50;00:15;"Provavelmente
+";texto;NAO;1;NAO;1;;;1d70723a2aa96a676004;2026-08-10T18:08:22+00:00;;display_only;partial_or_unverified;Moderator;;7;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Rowzigrus;gaules;318672231029;93175f35b753478cf039;4;00:16:52;00:15;"Caiu tudo
+";texto;NAO;1;NAO;1;;;fadd1c9c6186bee0d77e;2026-08-10T18:08:22+00:00;;display_only;partial_or_unverified;Moderator;;6;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Rowzigrus;gaules;318672231029;aceee37392b65b805194;5;00:16:56;00:15;"Todas as plataformas
+";texto;NAO;1;NAO;1;;;9eab6d3eec24b7bc7af5;2026-08-10T18:08:22+00:00;;display_only;partial_or_unverified;Moderator;;5;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;euSophii_;gaules;318672231029;4aba724ee4f772656179;6;00:17:28;00:15;"Turno encerrado vamo pro marvel
+";texto;NAO;1;NAO;1;;;65de7b2a5aa60ebd6a75;2026-08-10T18:08:22+00:00;;display_only;partial_or_unverified;;;4;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318672231029;0a2a10f6e703dcdd9471;7;00:17:29;00:15;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;NAO;1;NAO;1;;;9dbeef4c89a1dfad0478;2026-08-10T18:08:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;euSophii_;gaules;318672231029;97daff721a5c96c5b6e8;8;00:17:34;00:15;"[emote:eusoph1Happy]
+";emotes;NAO;1;NAO;1;;;8bf14eeb91e639bc5d51;2026-08-10T18:08:22+00:00;;display_only;partial_or_unverified;;eusoph1Happy;2;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Rowzigrus;gaules;318672231029;73b1f1358eeef6d2ccbb;9;00:17:35;00:15;"KKKKKKKKKK
+";texto;NAO;1;NAO;1;;;6913271ba0d6642b48e5;2026-08-10T18:08:22+00:00;;display_only;partial_or_unverified;Moderator;;1;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Rowzigrus;gaules;318672231029;340cc3befd45aa0d6f4c;10;00:17:36;00:15;"Nada
+";texto;NAO;1;NAO;1;;;779b2fba6d40e67de337;2026-08-10T18:08:22+00:00;;display_only;partial_or_unverified;Moderator;;0;INDEFINIDO;INDEFINIDO;INDEFINIDO

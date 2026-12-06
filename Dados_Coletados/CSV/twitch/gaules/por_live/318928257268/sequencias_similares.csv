@@ -1,0 +1,10 @@
+﻿plataforma;usuario;canal;id_live;id_ancora;id_seguinte;tipo_comparacao;similaridade;distancia_mensagens_usuario;mensagens_intercaladas_chat;horario_ancora;horario_seguinte;frase_ancora;frase_seguinte;cobertura_chat
+twitch;Gaules;gaules;318928257268;9b6abeabda33f9e06a19;06715a3f8279b48b61aa;parecida;0.8814;1;1;12:29:55;12:33:55;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";"'@luaangarciaa Troque skins com o Gaules! https://cs.money/r/gaul25
+";partial_or_unverified
+twitch;Gaules;gaules;318928257268;9b6abeabda33f9e06a19;8025028100ee06b3f50b;igual;1.0;2;2;12:29:55;12:33:55;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";"Troque skins com o Gaules! https://cs.money/r/gaul25
+";partial_or_unverified
+twitch;Gaules;gaules;318928257268;06715a3f8279b48b61aa;8025028100ee06b3f50b;parecida;0.8814;1;0;12:33:55;12:33:55;"'@luaangarciaa Troque skins com o Gaules! https://cs.money/r/gaul25
+";"Troque skins com o Gaules! https://cs.money/r/gaul25
+";partial_or_unverified

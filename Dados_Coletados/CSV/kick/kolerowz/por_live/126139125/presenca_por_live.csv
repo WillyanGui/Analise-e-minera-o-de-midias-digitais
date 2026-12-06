@@ -1,0 +1,5 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;JoyXc1usive;kolerowz;126139125;2026-09-07T17:45:30+00:00;2026-09-08T05:47:30+00:00;1;16:17:49;16:17:49;1;1;1;NAO;complete_reported_total
+kick;KoleroWZ;kolerowz;126139125;2026-09-07T17:45:30+00:00;2026-09-08T05:47:30+00:00;2;16:30:44;16:30:54;2;3;1;NAO;complete_reported_total
+kick;islam40bA;kolerowz;126139125;2026-09-07T17:45:30+00:00;2026-09-08T05:47:30+00:00;1;21:23:32;21:23:32;4;4;1;NAO;complete_reported_total
+kick;DjMusicaChile;kolerowz;126139125;2026-09-07T17:45:30+00:00;2026-09-08T05:47:30+00:00;1;01:09:32;01:09:32;5;5;1;NAO;complete_reported_total

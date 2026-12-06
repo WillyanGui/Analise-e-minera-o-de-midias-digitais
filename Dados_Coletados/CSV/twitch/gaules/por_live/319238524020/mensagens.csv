@@ -1,0 +1,21 @@
+﻿plataforma;usuario;canal;id_live;id_mensagem;ordem_cronologica;horario_exibido;janela_5min;conteudo;tipo_mensagem;repetiu_na_mesma_live;ocorrencias_usuario_na_live;texto_repetido_no_chat_da_live;usuarios_com_mesmo_texto_na_live;repetiu_em_outras_lives;ocorrencias_usuario_total;id_frase;inicio_live_utc;data_completa_mensagem_utc;timestamp_status;cobertura_chat;badges;emotes;ordem_fonte;periodo_7d;periodo_30d;periodo_90d
+twitch;Therm1te_;gaules;319238524020;308e9710f213f0aa936d;1;14:07:28;14:05;"https://www.g3x.gg → Se torne Sócio Fundador do G3X, participe da criação do Centro de Treinamento do nosso time e garanta seu kit exclusivo!
+";texto;NAO;1;NAO;1;;;464ca04954bb2919e218;2026-10-07T19:22:22+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;9;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;mlkr0;gaules;319238524020;13290681910923727f9b;2;14:08:48;14:05;"!loja
+";comando;NAO;1;NAO;1;;;2aac0b16cd1ddd4b15ec;2026-10-07T19:22:22+00:00;;display_only;partial_or_unverified;;;8;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;StreamElements;gaules;319238524020;3507d9c5540b38cd4bae;3;14:08:48;14:05;"'@mlkr0 mlkr0 https://streamelements.com/gaules/store Redes Sociais da Loja, fique por dentro de tudo!
+";texto;NAO;1;NAO;1;;;d075131d0b27ea1741ae;2026-10-07T19:22:22+00:00;;display_only;partial_or_unverified;Moderator;;7;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319238524020;c619f8a7bacbec52f505;4;14:08:57;14:05;"TRIBO, LANÇOU! AGON QD-OLED 27” com 240Hz e 0,03ms. Confira: https://www.mercadolivre.com.br/aoc-gaming-q27g4zdr-27-preto/p/MLB78832321
+";texto;SIM;2;SIM;1;;;17e03ff78628039e7acd;2026-10-07T19:22:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319238524020;6d12ffd13b03e199af4f;5;14:08:57;14:05;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;;;f839425730e6c5585e8b;2026-10-07T19:22:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;5;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;imSushi;gaules;319238524020;9ce964cec542d4691384;6;14:24:32;14:20;"e o kiko
+";texto;NAO;1;NAO;1;;;1e6ffc72213793a8b3b6;2026-10-07T19:22:22+00:00;;display_only;partial_or_unverified;;;4;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319238524020;e8a06e8c1ab4a2696974;7;14:24:32;14:20;"Este canal é um canal que está ON 24 horas por dia com conteúdos ao vivo e on demand. Lembrando que isso não quebra nem infringe nenhuma regra da plataforma e é permitido pela mesma. Se desejar saber mais sobre isso criei um vídeo explicativo: http://bit.ly/3ZPIimQ
+";texto;NAO;1;NAO;1;;;2d620397e590afb764f6;2026-10-07T19:22:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Therm1te_;gaules;319238524020;28a70af2dac5bb5d24f1;8;14:39:09;14:35;"Novo Uniforme Oficial G3X --> https://storebrasil.kingsleague.pro/p/camisa-g3x-kings-league-adidas-masculina-FBA-833C-030
+";texto;NAO;1;NAO;1;;;54070e7e7c7ac5abe507;2026-10-07T19:22:22+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;2;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319238524020;201eb43ad28901de813f;9;14:39:26;14:35;"TRIBO, LANÇOU! AGON QD-OLED 27” com 240Hz e 0,03ms. Confira: https://www.mercadolivre.com.br/aoc-gaming-q27g4zdr-27-preto/p/MLB78832321
+";texto;SIM;2;SIM;1;;;17e03ff78628039e7acd;2026-10-07T19:22:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319238524020;cacbf969592cd9788984;10;14:39:27;14:35;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;;;557401aef1b42bdfa8f0;2026-10-07T19:22:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;INDEFINIDO;INDEFINIDO;INDEFINIDO

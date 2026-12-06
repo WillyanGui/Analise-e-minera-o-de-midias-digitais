@@ -1,0 +1,6 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;vizao1506;jukes;134043000;2026-10-24T16:33:00+00:00;2026-10-25T01:29:00+00:00;4;21:26:57;21:26:59;1;6;1;SIM;partial_or_unverified
+kick;TegoGpy;jukes;134043000;2026-10-24T16:33:00+00:00;2026-10-25T01:29:00+00:00;3;21:26:58;21:27:11;3;9;1;SIM;partial_or_unverified
+kick;yeluwz;jukes;134043000;2026-10-24T16:33:00+00:00;2026-10-25T01:29:00+00:00;1;21:27:00;21:27:00;7;7;1;NAO;partial_or_unverified
+kick;Ximenes124;jukes;134043000;2026-10-24T16:33:00+00:00;2026-10-25T01:29:00+00:00;1;21:27:05;21:27:05;8;8;1;NAO;partial_or_unverified
+kick;Gazito123;jukes;134043000;2026-10-24T16:33:00+00:00;2026-10-25T01:29:00+00:00;1;21:27:26;21:27:26;10;10;1;NAO;partial_or_unverified

@@ -1,0 +1,5 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+twitch;Gaules;gaules;318644557942;2026-08-15T03:51:22+00:00;2026-08-16T12:07:23+00:00;7;07:29:39;08:03:38;1;10;3;SIM;partial_or_unverified
+twitch;AdlerZito;gaules;318644557942;2026-08-15T03:51:22+00:00;2026-08-16T12:07:23+00:00;1;07:49:46;07:49:46;3;3;1;NAO;partial_or_unverified
+twitch;Lucas_Barbosa1o;gaules;318644557942;2026-08-15T03:51:22+00:00;2026-08-16T12:07:23+00:00;1;08:02:12;08:02:12;5;5;1;NAO;partial_or_unverified
+twitch;rzl_demon;gaules;318644557942;2026-08-15T03:51:22+00:00;2026-08-16T12:07:23+00:00;1;08:03:37;08:03:37;8;8;1;NAO;partial_or_unverified

@@ -1,0 +1,4 @@
+﻿plataforma;usuario;canal;id_live;id_ancora;id_seguinte;tipo_comparacao;similaridade;distancia_mensagens_usuario;mensagens_intercaladas_chat;horario_ancora;horario_seguinte;frase_ancora;frase_seguinte;cobertura_chat
+kick;simonte;kolerowz;128433238;cbe117cd37f89a1f7254;c96e9bd6b7b57b5de126;parecida;0.878;3;59;14:19:09;14:22:39;entrevista no joguinho? Já quero ver o roteiro;Entrevista no joguinho? já quero ver;complete_reported_total
+kick;Mehul127;kolerowz;128433238;07ed48e4accc9d98c757;99282ac9d40345644d87;parecida;0.9474;2;47;14:13:21;14:15:46;fiat no duelista é receita pra derrota;fiat de Duelista é receita pra derrota;complete_reported_total
+kick;Mehul127;kolerowz;128433238;99282ac9d40345644d87;c12564f8acfe8a004bd1;parecida;0.8571;4;60;14:15:46;14:19:16;fiat de Duelista é receita pra derrota;Fiat no duelista é receita pra desgraça;complete_reported_total

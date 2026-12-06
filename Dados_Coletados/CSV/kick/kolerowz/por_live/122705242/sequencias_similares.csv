@@ -1,0 +1,4 @@
+﻿plataforma;usuario;canal;id_live;id_ancora;id_seguinte;tipo_comparacao;similaridade;distancia_mensagens_usuario;mensagens_intercaladas_chat;horario_ancora;horario_seguinte;frase_ancora;frase_seguinte;cobertura_chat
+kick;Cheesee6969;kolerowz;122705242;8b7bd68a323463a3fe1a;42a1cd2c62fd877847b2;parecida;0.9048;1;0;11:51:43;11:51:50;RETARDED NIGGEEEEEER;Retarded niggeeeeeeeee;complete_reported_total
+kick;Cheesee6969;kolerowz;122705242;8b7bd68a323463a3fe1a;967df0add368d737b110;igual;1.0;2;1;11:51:43;11:51:55;RETARDED NIGGEEEEEER;RETARDED NIGGEEEEEER;complete_reported_total
+kick;Cheesee6969;kolerowz;122705242;42a1cd2c62fd877847b2;967df0add368d737b110;parecida;0.9048;1;0;11:51:50;11:51:55;Retarded niggeeeeeeeee;RETARDED NIGGEEEEEER;complete_reported_total

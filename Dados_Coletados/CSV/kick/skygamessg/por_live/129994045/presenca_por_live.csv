@@ -1,0 +1,8 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;skygamessg;skygamessg;129994045;2026-10-01T03:24:30+00:00;2026-10-01T04:09:30+00:00;2;23:24:34;23:37:41;1;8;2;NAO;complete_reported_total
+kick;dicasdodico;skygamessg;129994045;2026-10-01T03:24:30+00:00;2026-10-01T04:09:30+00:00;6;23:36:26;23:37:26;2;7;1;NAO;complete_reported_total
+kick;LouiseVillany;skygamessg;129994045;2026-10-01T03:24:30+00:00;2026-10-01T04:09:30+00:00;2;23:37:41;23:37:42;9;10;1;NAO;complete_reported_total
+kick;'@Kicklet;skygamessg;129994045;2026-10-01T03:24:30+00:00;2026-10-01T04:09:30+00:00;1;23:38:15;23:38:15;11;11;1;NAO;complete_reported_total
+kick;Diguynhobm;skygamessg;129994045;2026-10-01T03:24:30+00:00;2026-10-01T04:09:30+00:00;11;23:39:25;23:42:10;12;23;2;NAO;complete_reported_total
+kick;BotRix;skygamessg;129994045;2026-10-01T03:24:30+00:00;2026-10-01T04:09:30+00:00;2;23:39:25;23:47:06;13;26;2;NAO;complete_reported_total
+kick;Chiviitz;skygamessg;129994045;2026-10-01T03:24:30+00:00;2026-10-01T04:09:30+00:00;13;23:46:28;00:06:56;24;37;4;NAO;complete_reported_total

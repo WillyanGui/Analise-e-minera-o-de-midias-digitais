@@ -1,0 +1,6 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+twitch;Gaules;gaules;318699124982;2026-08-21T18:19:22+00:00;2026-08-21T18:38:53+00:00;5;14:22:43;14:29:12;1;9;2;NAO;partial_or_unverified
+twitch;dudscomebosta;gaules;318699124982;2026-08-21T18:19:22+00:00;2026-08-21T18:38:53+00:00;1;14:22:44;14:22:44;2;2;1;NAO;partial_or_unverified
+twitch;Lanxaa;gaules;318699124982;2026-08-21T18:19:22+00:00;2026-08-21T18:38:53+00:00;2;14:28:33;14:28:45;5;7;1;NAO;partial_or_unverified
+twitch;StreamElements;gaules;318699124982;2026-08-21T18:19:22+00:00;2026-08-21T18:38:53+00:00;1;14:28:45;14:28:45;8;8;1;NAO;partial_or_unverified
+twitch;mathzk1;gaules;318699124982;2026-08-21T18:19:22+00:00;2026-08-21T18:38:53+00:00;1;14:29:19;14:29:19;10;10;1;NAO;partial_or_unverified

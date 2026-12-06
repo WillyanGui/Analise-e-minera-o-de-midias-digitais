@@ -1,0 +1,21 @@
+﻿plataforma;usuario;canal;id_live;id_mensagem;ordem_cronologica;horario_exibido;janela_5min;conteudo;tipo_mensagem;repetiu_na_mesma_live;ocorrencias_usuario_na_live;texto_repetido_no_chat_da_live;usuarios_com_mesmo_texto_na_live;repetiu_em_outras_lives;ocorrencias_usuario_total;id_frase;inicio_live_utc;data_completa_mensagem_utc;timestamp_status;cobertura_chat;badges;emotes;ordem_fonte;periodo_7d;periodo_30d;periodo_90d
+twitch;Gaules;gaules;318849434997;aacdff8193b3b76e1094;1;08:06:29;08:05;"USE O CÓDIGO ""FREEZETIME"" - para ganhar FREE $0.7 e +10% de REFIL! https://hellca.se/4jDeCln
+";texto;NAO;1;NAO;1;;;fc0be99bfb87780bb277;2026-08-31T17:47:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;9;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318849434997;e92eb396a5af7bdf21d6;2;08:06:29;08:05;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;;;557401aef1b42bdfa8f0;2026-08-31T17:47:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318849434997;82f64e58db06aa2bce72;3;08:22:58;08:20;"Obrigado @VICTOR_VALIM por fazer parte da tribo por 17 meses! [emote:<3]
+";texto;NAO;1;NAO;1;;;843677769cc706f92c01;2026-08-31T17:47:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;<3;7;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318849434997;67c162ffd6e3c8d9dc38;4;08:22:59;08:20;"Se você ou alguém próximo estiver passando por uma depressão, esse vídeo pode te ajudar: bit.ly/4eSrPne
+";texto;NAO;1;NAO;1;;;9dbeef4c89a1dfad0478;2026-08-31T17:47:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;LuigyLive;gaules;318849434997;1a1a9973b5aca80e35c0;5;08:23:40;08:20;"[emote:NotLikeThis]
+";emotes;NAO;1;NAO;1;;;ad30e830fe555a259094;2026-08-31T17:47:22+00:00;;display_only;partial_or_unverified;;NotLikeThis;5;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318849434997;575ec3b98d9b29c22f12;6;08:23:41;08:20;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;NAO;1;NAO;1;;;7be08941a3d02b4b6363;2026-08-31T17:47:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;4;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;fherdinando;gaules;318849434997;e96945a82b3a49ed8e76;7;08:25:11;08:25;"https://sociosofredor.com/ Conheça a nossa Rede Social e torça junto com a Tribo!
+";texto;NAO;1;NAO;1;;;611b90053c95c7ec1113;2026-08-31T17:47:22+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;3;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318849434997;894d3ae938ce884e7ae2;8;08:25:25;08:25;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;NAO;1;NAO;1;;;c2c284de4ffdf7bd8e70;2026-08-31T17:47:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318849434997;b10c5737e3a3b9cdbd7e;9;08:25:25;08:25;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;;;f839425730e6c5585e8b;2026-08-31T17:47:22+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;victor_valim;gaules;318849434997;56d6644cb61bc5ab5af9;10;08:28:43;08:25;"!points
+";comando;NAO;1;NAO;1;;;f0d62c0bf2b5d08541c3;2026-08-31T17:47:22+00:00;;display_only;partial_or_unverified;Subscriber | Prime;;0;INDEFINIDO;INDEFINIDO;INDEFINIDO

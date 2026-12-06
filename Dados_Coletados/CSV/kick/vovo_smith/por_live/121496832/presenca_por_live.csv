@@ -1,0 +1,16 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;rjmaxrj21;vovo_smith;121496832;2026-08-09T21:55:00+00:00;2026-08-09T23:14:00+00:00;3;17:59:49;17:59:53;1;3;1;SIM;complete_reported_total
+kick;ErenLore;vovo_smith;121496832;2026-08-09T21:55:00+00:00;2026-08-09T23:14:00+00:00;3;18:03:31;18:03:32;4;6;1;SIM;complete_reported_total
+kick;vovo_smith;vovo_smith;121496832;2026-08-09T21:55:00+00:00;2026-08-09T23:14:00+00:00;3;18:03:54;19:06:26;7;27;3;SIM;complete_reported_total
+kick;valpink;vovo_smith;121496832;2026-08-09T21:55:00+00:00;2026-08-09T23:14:00+00:00;3;18:07:40;18:07:42;8;10;1;SIM;complete_reported_total
+kick;Barrigaaa;vovo_smith;121496832;2026-08-09T21:55:00+00:00;2026-08-09T23:14:00+00:00;2;18:30:01;18:30:17;11;12;1;NAO;complete_reported_total
+kick;Mathalvesb;vovo_smith;121496832;2026-08-09T21:55:00+00:00;2026-08-09T23:14:00+00:00;1;18:30:53;18:30:53;13;13;1;NAO;complete_reported_total
+kick;CrisResidentEvil;vovo_smith;121496832;2026-08-09T21:55:00+00:00;2026-08-09T23:14:00+00:00;1;18:38:18;18:38:18;14;14;1;NAO;complete_reported_total
+kick;elyzao000;vovo_smith;121496832;2026-08-09T21:55:00+00:00;2026-08-09T23:14:00+00:00;2;18:40:41;18:40:42;16;17;1;NAO;complete_reported_total
+kick;Trovinho;vovo_smith;121496832;2026-08-09T21:55:00+00:00;2026-08-09T23:14:00+00:00;3;18:41:01;18:41:29;18;20;1;NAO;complete_reported_total
+kick;DonnieeB00;vovo_smith;121496832;2026-08-09T21:55:00+00:00;2026-08-09T23:14:00+00:00;2;18:54:09;18:54:09;21;22;1;SIM;complete_reported_total
+kick;Mugao12;vovo_smith;121496832;2026-08-09T21:55:00+00:00;2026-08-09T23:14:00+00:00;2;18:55:24;18:55:26;23;24;1;NAO;complete_reported_total
+kick;Banzouru;vovo_smith;121496832;2026-08-09T21:55:00+00:00;2026-08-09T23:14:00+00:00;1;18:59:58;18:59:58;25;25;1;NAO;complete_reported_total
+kick;EchoSpike;vovo_smith;121496832;2026-08-09T21:55:00+00:00;2026-08-09T23:14:00+00:00;1;19:06:07;19:06:07;26;26;1;NAO;complete_reported_total
+kick;SraDori;vovo_smith;121496832;2026-08-09T21:55:00+00:00;2026-08-09T23:14:00+00:00;1;19:08:39;19:08:39;28;28;1;NAO;complete_reported_total
+kick;janehtw;vovo_smith;121496832;2026-08-09T21:55:00+00:00;2026-08-09T23:14:00+00:00;1;19:10:18;19:10:18;29;29;1;NAO;complete_reported_total

@@ -1,0 +1,15 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;skygamessg;skygamessg;130344314;2026-10-03T04:44:00+00:00;2026-10-03T10:43:00+00:00;5;00:57:23;04:12:22;1;40;4;NAO;complete_reported_total
+kick;KudlacechPS5Gaming;skygamessg;130344314;2026-10-03T04:44:00+00:00;2026-10-03T10:43:00+00:00;3;02:55:43;02:55:44;4;6;1;NAO;complete_reported_total
+kick;Dollface_Amordepessoa;skygamessg;130344314;2026-10-03T04:44:00+00:00;2026-10-03T10:43:00+00:00;39;03:17:21;06:09:54;7;121;6;SIM;complete_reported_total
+kick;BotRix;skygamessg;130344314;2026-10-03T04:44:00+00:00;2026-10-03T10:43:00+00:00;8;03:17:52;06:01:53;9;112;7;SIM;complete_reported_total
+kick;'@MissXss;skygamessg;130344314;2026-10-03T04:44:00+00:00;2026-10-03T10:43:00+00:00;5;03:34:51;04:30:08;10;44;4;NAO;complete_reported_total
+kick;DUDAO_CUEIZY;skygamessg;130344314;2026-10-03T04:44:00+00:00;2026-10-03T10:43:00+00:00;20;03:35:59;05:24:45;11;62;6;SIM;complete_reported_total
+kick;'@Kicklet;skygamessg;130344314;2026-10-03T04:44:00+00:00;2026-10-03T10:43:00+00:00;1;03:38:25;03:38:25;17;17;1;NAO;complete_reported_total
+kick;Jonnyquestsupreme;skygamessg;130344314;2026-10-03T04:44:00+00:00;2026-10-03T10:43:00+00:00;22;03:42:19;06:14:47;21;126;10;NAO;complete_reported_total
+kick;SirMib;skygamessg;130344314;2026-10-03T04:44:00+00:00;2026-10-03T10:43:00+00:00;5;03:49:23;03:50:50;27;32;2;NAO;complete_reported_total
+kick;MinaNoNihon;skygamessg;130344314;2026-10-03T04:44:00+00:00;2026-10-03T10:43:00+00:00;6;04:04:22;05:54:29;38;82;5;SIM;complete_reported_total
+kick;CaramelaR4;skygamessg;130344314;2026-10-03T04:44:00+00:00;2026-10-03T10:43:00+00:00;3;04:46:21;04:46:26;46;48;1;NAO;complete_reported_total
+kick;UrsoRubroTV;skygamessg;130344314;2026-10-03T04:44:00+00:00;2026-10-03T10:43:00+00:00;3;05:51:42;05:51:47;73;75;1;NAO;complete_reported_total
+kick;Tia_R4;skygamessg;130344314;2026-10-03T04:44:00+00:00;2026-10-03T10:43:00+00:00;4;05:59:40;06:00:07;98;102;2;SIM;complete_reported_total
+kick;Kel_Cyber;skygamessg;130344314;2026-10-03T04:44:00+00:00;2026-10-03T10:43:00+00:00;2;06:01:47;06:01:49;110;111;1;SIM;complete_reported_total

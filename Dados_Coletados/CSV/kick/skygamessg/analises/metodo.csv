@@ -1,0 +1,16 @@
+﻿item;regra;limitacao
+Filtrar uma pessoa;Na aba Mensagens, abra a seta de filtro da coluna Usuário e marque o nome.;Use também Plataforma para evitar misturar contas de sites diferentes.
+Repetição na mesma live;Filtre Repetiu na mesma live? = SIM. Ocorrências do usuário nesta live conta todos os envios iguais dele.;"Flag considera o mesmo autor; há outro filtro para texto repetido por qualquer pessoa no chat."
+Repetição entre lives;Mesmo usuário e mesmo texto normalizado presentes em duas lives ou mais.;Lives que aparecem em vários filtros não são contadas novamente.
+Normalização;Remove envelope IRC ACTION, uniformiza espaços e compara sem diferença entre maiúsculas/minúsculas.;Texto original, URLs, números e emotes são preservados nas mensagens.
+Sequências;Compara cada mensagem com as próximas 5 mensagens do mesmo usuário na mesma live.;"Pode haver mensagens de outras pessoas entre elas; a quantidade está indicada."
+Similaridade textual;SequenceMatcher sobre caracteres normalizados, limiar 85%. Textos diferentes com menos de 20 caracteres, comandos e emotes não entram na comparação aproximada.;Semelhança de texto não é semelhança de significado nem prova de bot.
+Contexto;Mostra até 3 mensagens seguintes do chat após uma frase repetida.;"São mensagens coletadas; lacunas podem esconder intervenções."
+Horários;Agrupa HH:MM:SS exibido em janelas de cinco minutos.;Sem data completa, horários de dias diferentes podem cair na mesma janela, inclusive dentro de uma live longa.
+Presença;Registra o usuário que enviou mensagens em cada live e sua posição/horário observados.;Primeiro e último envio não representam entrada, saída ou permanência assistindo.
+Simultaneidade;Horários recorrentes significam apenas o mesmo horário de relógio em lives diferentes.;A data UTC da mensagem continua vazia quando a fonte não a fornece.
+Índice de participação estimado;Participantes únicos do chat extraído divididos pela audiência simultânea média. Formato percentual no Excel.;Não é o percentual de espectadores únicos que comentaram. Pode ultrapassar 100%, sem limitar artificialmente o valor.
+Intervalo da coleta;As análises consolidam todos os registros salvos, inclusive lives fora de 90 dias quando presentes no banco.;"A coluna Filtros na aba Lives indica as janelas 7d/30d/90d; metadados revisados usam datas das páginas individuais."
+Comentários por espectador-hora;Mensagens extraídas divididas por audiência média × duração em horas.;"Normaliza a duração; chat parcial produz uma taxa parcial. Audiência média não é total de espectadores únicos."
+Ordem;Inverte a ordem da fonte, que lista mensagens recentes primeiro. Ordem cronológica começa em 1.;"Ordem relativa do conjunto observado; IDs de linha são vinculados à observação exportada."
+Atualização;Arquivos por live são salvos após cada transmissão coletada. Excel consolidado é gerado ao concluir cada filtro e ao parar.;"Uma edição manual na planilha não altera o banco; a exportação seguinte cria uma nova versão."

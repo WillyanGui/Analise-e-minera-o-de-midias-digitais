@@ -1,0 +1,7 @@
+﻿plataforma;usuario;canal;id_live;id_ancora;id_seguinte;tipo_comparacao;similaridade;distancia_mensagens_usuario;mensagens_intercaladas_chat;horario_ancora;horario_seguinte;frase_ancora;frase_seguinte;cobertura_chat
+kick;Psibocotom;yoda;131413940;6d401b2afdc7d503c533;d958ce65392ba4b3ed9b;igual;1.0;1;0;20:01:04;20:01:06;[emote:5747939:collectiblesWokege];[emote:5747939:collectiblesWokege];partial_or_unverified
+kick;Psibocotom;yoda;131413940;6d401b2afdc7d503c533;1e3ee5177f4254ed6ba6;igual;1.0;2;1;20:01:04;20:01:07;[emote:5747939:collectiblesWokege];[emote:5747939:collectiblesWokege];partial_or_unverified
+kick;Psibocotom;yoda;131413940;6d401b2afdc7d503c533;b2e04abf015469b57392;igual;1.0;3;2;20:01:04;20:01:11;[emote:5747939:collectiblesWokege];[emote:5747939:collectiblesWokege];partial_or_unverified
+kick;Psibocotom;yoda;131413940;d958ce65392ba4b3ed9b;1e3ee5177f4254ed6ba6;igual;1.0;1;0;20:01:06;20:01:07;[emote:5747939:collectiblesWokege];[emote:5747939:collectiblesWokege];partial_or_unverified
+kick;Psibocotom;yoda;131413940;d958ce65392ba4b3ed9b;b2e04abf015469b57392;igual;1.0;2;1;20:01:06;20:01:11;[emote:5747939:collectiblesWokege];[emote:5747939:collectiblesWokege];partial_or_unverified
+kick;Psibocotom;yoda;131413940;1e3ee5177f4254ed6ba6;b2e04abf015469b57392;igual;1.0;1;0;20:01:07;20:01:11;[emote:5747939:collectiblesWokege];[emote:5747939:collectiblesWokege];partial_or_unverified

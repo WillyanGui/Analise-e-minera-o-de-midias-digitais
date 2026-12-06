@@ -1,0 +1,12 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;Dr4GON_NOIA;skygamessg;127867730;2026-09-18T06:39:30+00:00;2026-09-18T11:51:30+00:00;4;02:44:09;02:44:47;1;4;1;NAO;complete_reported_total
+kick;BotRix;skygamessg;127867730;2026-09-18T06:39:30+00:00;2026-09-18T11:51:30+00:00;6;02:46:26;07:38:56;5;71;6;SIM;complete_reported_total
+kick;KickBot;skygamessg;127867730;2026-09-18T06:39:30+00:00;2026-09-18T11:51:30+00:00;8;02:48:59;07:37:34;6;65;7;SIM;complete_reported_total
+kick;Jonnyquestsupreme;skygamessg;127867730;2026-09-18T06:39:30+00:00;2026-09-18T11:51:30+00:00;6;03:37:42;07:38:50;7;70;4;SIM;complete_reported_total
+kick;tchesko_ofc;skygamessg;127867730;2026-09-18T06:39:30+00:00;2026-09-18T11:51:30+00:00;12;03:50:45;03:54:54;8;21;1;NAO;complete_reported_total
+kick;'@Kicklet;skygamessg;127867730;2026-09-18T06:39:30+00:00;2026-09-18T11:51:30+00:00;3;03:51:10;07:37:34;11;66;3;NAO;complete_reported_total
+kick;LouiseVillany;skygamessg;127867730;2026-09-18T06:39:30+00:00;2026-09-18T11:51:30+00:00;4;04:18:44;04:18:48;25;28;1;SIM;complete_reported_total
+kick;MadrugaCoins;skygamessg;127867730;2026-09-18T06:39:30+00:00;2026-09-18T11:51:30+00:00;5;04:53:23;04:53:24;29;33;1;SIM;complete_reported_total
+kick;DannyGyn21;skygamessg;127867730;2026-09-18T06:39:30+00:00;2026-09-18T11:51:30+00:00;19;05:54:49;07:29:14;34;64;5;NAO;complete_reported_total
+kick;ProjetoxXx;skygamessg;127867730;2026-09-18T06:39:30+00:00;2026-09-18T11:51:30+00:00;2;07:00:42;07:01:25;49;51;1;NAO;complete_reported_total
+kick;Ninagamerr;skygamessg;127867730;2026-09-18T06:39:30+00:00;2026-09-18T11:51:30+00:00;2;07:37:37;07:37:39;67;68;1;NAO;complete_reported_total

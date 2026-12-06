@@ -1,0 +1,3 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;rhanyra;kolerowz;126375908;2026-09-09T02:05:00+00:00;2026-09-09T07:03:30+00:00;13;23:59:05;00:38:35;1;13;4;NAO;complete_reported_total
+kick;faberstream;kolerowz;126375908;2026-09-09T02:05:00+00:00;2026-09-09T07:03:30+00:00;1;01:45:08;01:45:08;14;14;1;NAO;complete_reported_total

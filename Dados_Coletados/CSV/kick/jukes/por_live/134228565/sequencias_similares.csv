@@ -1,0 +1,4 @@
+﻿plataforma;usuario;canal;id_live;id_ancora;id_seguinte;tipo_comparacao;similaridade;distancia_mensagens_usuario;mensagens_intercaladas_chat;horario_ancora;horario_seguinte;frase_ancora;frase_seguinte;cobertura_chat
+kick;sinxdoyan;jukes;134228565;ac82a1a8b3952c51527c;7b5bb9f53278357d8d5f;igual;1.0;1;0;22:12:46;22:12:47;F TROPA [emote:4148081:Sadge];F TROPA [emote:4148081:Sadge];partial_or_unverified
+kick;sinxdoyan;jukes;134228565;ac82a1a8b3952c51527c;acfaf01ca2b138b3a531;igual;1.0;2;2;22:12:46;22:12:48;F TROPA [emote:4148081:Sadge];F TROPA [emote:4148081:Sadge];partial_or_unverified
+kick;sinxdoyan;jukes;134228565;7b5bb9f53278357d8d5f;acfaf01ca2b138b3a531;igual;1.0;1;1;22:12:47;22:12:48;F TROPA [emote:4148081:Sadge];F TROPA [emote:4148081:Sadge];partial_or_unverified

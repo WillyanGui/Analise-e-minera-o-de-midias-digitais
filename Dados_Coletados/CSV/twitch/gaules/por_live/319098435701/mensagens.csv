@@ -1,0 +1,21 @@
+﻿plataforma;usuario;canal;id_live;id_mensagem;ordem_cronologica;horario_exibido;janela_5min;conteudo;tipo_mensagem;repetiu_na_mesma_live;ocorrencias_usuario_na_live;texto_repetido_no_chat_da_live;usuarios_com_mesmo_texto_na_live;repetiu_em_outras_lives;ocorrencias_usuario_total;id_frase;inicio_live_utc;data_completa_mensagem_utc;timestamp_status;cobertura_chat;badges;emotes;ordem_fonte;periodo_7d;periodo_30d;periodo_90d
+twitch;Gaules;gaules;319098435701;435e3e30723bad910cdb;1;00:17:32;00:15;"Quer dar a god para sua coluna? Acesse Flexform e confira: https://bit.ly/gaules-flexform
+";texto;NAO;1;NAO;1;;;03f999470cb2291f01cd;2026-09-29T20:11:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;9;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319098435701;8837df231d7085c50a53;2;00:17:32;00:15;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;;;f839425730e6c5585e8b;2026-09-29T20:11:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;zkttz_1337;gaules;319098435701;d2fb2f6d127157d55d15;3;00:20:14;00:20;"Sol
+";texto;NAO;1;NAO;1;;;3222736407d30dc703a1;2026-09-29T20:11:23+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;7;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319098435701;06523f6392d3864a2196;4;00:20:14;00:20;"Todos subs ganham um capacete da Tribo ao lado do nick, 2x mais Gaupoints, não pega ads e não é afetado pelo modo lento do chat! Vire um sub em: https://www.twitch.tv/products/gaules
+";texto;NAO;1;NAO;1;;;5f0f27b39016cd213735;2026-09-29T20:11:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;6;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319098435701;2a9d7e66940cfe87bf87;5;01:29:55;01:25;"Obrigado @ZEHCKA por fazer parte da tribo por 67 meses! [emote:<3]
+";texto;NAO;1;NAO;1;;;f9b4fb1861020066033d;2026-09-29T20:11:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;<3;5;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;robertocesarlopes;gaules;319098435701;8b163d207465fe13d131;6;01:47:28;01:45;"[emote:DinoDance] [emote:DinoDance] [emote:DinoDance]
+";emotes;NAO;1;NAO;1;;;9119de5a415de0614bdf;2026-09-29T20:11:23+00:00;;display_only;partial_or_unverified;Subscriber;DinoDance | DinoDance | DinoDance;4;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319098435701;8fabb0f04d6e1cb9d962;7;01:47:28;01:45;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;;;557401aef1b42bdfa8f0;2026-09-29T20:11:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;3;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319098435701;503533226ec56e8f03c5;8;01:47:29;01:45;"TRIBO, LANÇOU! AGON QD-OLED 27” com 240Hz e 0,03ms. Confira: https://www.mercadolivre.com.br/aoc-gaming-q27g4zdr-27-preto/p/MLB78832321
+";texto;NAO;1;NAO;1;;;17e03ff78628039e7acd;2026-09-29T20:11:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;zkttz_1337;gaules;319098435701;4de44bffb3af653a3981;9;02:05:50;02:05;"[emote:gaules777]
+";emotes;NAO;1;NAO;1;;;8dc02af07f043a170126;2026-09-29T20:11:23+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;gaules777;1;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319098435701;2ea8323767c628eede95;10;02:05:51;02:05;"https://www.g3x.gg -> Se torne Sócio Fundador do G3X, participe da criação do Centro de Treinamento do nosso time e garanta seu kit exclusivo! [emote:gaulesG3XFC]
+";texto;NAO;1;NAO;1;;;fbf91fb0531825a2153b;2026-09-29T20:11:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;gaulesG3XFC;0;INDEFINIDO;INDEFINIDO;INDEFINIDO

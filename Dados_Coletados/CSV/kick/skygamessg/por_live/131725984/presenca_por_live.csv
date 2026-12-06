@@ -1,0 +1,5 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;NetinhoSR;skygamessg;131725984;2026-10-11T05:27:30+00:00;2026-10-11T05:46:30+00:00;11;01:38:36;01:41:52;1;12;2;NAO;complete_reported_total
+kick;BotRix;skygamessg;131725984;2026-10-11T05:27:30+00:00;2026-10-11T05:46:30+00:00;1;01:41:51;01:41:51;11;11;1;NAO;complete_reported_total
+kick;skygamessg;skygamessg;131725984;2026-10-11T05:27:30+00:00;2026-10-11T05:46:30+00:00;1;01:42:49;01:42:49;13;13;1;NAO;complete_reported_total
+kick;Jonnyquestsupreme;skygamessg;131725984;2026-10-11T05:27:30+00:00;2026-10-11T05:46:30+00:00;2;01:43:16;01:43:24;14;15;1;NAO;complete_reported_total

@@ -1,0 +1,6 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+twitch;Gaules;gaules;319364976757;2026-10-29T16:20:22+00:00;2026-10-30T14:11:22+00:00;6;08:37:17;10:11:17;1;10;4;SIM;partial_or_unverified
+twitch;tiff_011;gaules;319364976757;2026-10-29T16:20:22+00:00;2026-10-30T14:11:22+00:00;1;09:05:30;09:05:30;2;2;1;NAO;partial_or_unverified
+twitch;StreamElements;gaules;319364976757;2026-10-29T16:20:22+00:00;2026-10-30T14:11:22+00:00;1;09:05:30;09:05:30;3;3;1;NAO;partial_or_unverified
+twitch;Arthurzera1903;gaules;319364976757;2026-10-29T16:20:22+00:00;2026-10-30T14:11:22+00:00;1;09:47:16;09:47:16;6;6;1;NAO;partial_or_unverified
+twitch;tataesfota;gaules;319364976757;2026-10-29T16:20:22+00:00;2026-10-30T14:11:22+00:00;1;10:11:13;10:11:13;8;8;1;NAO;partial_or_unverified

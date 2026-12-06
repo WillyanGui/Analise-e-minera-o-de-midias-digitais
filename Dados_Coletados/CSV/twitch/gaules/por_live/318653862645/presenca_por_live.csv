@@ -1,0 +1,5 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+twitch;dadayyaaaaaa;gaules;318653862645;2026-08-08T09:02:50+00:00;2026-08-10T09:06:22+00:00;2;04:21:04;05:00:01;1;8;2;NAO;partial_or_unverified
+twitch;Cyberhawk182;gaules;318653862645;2026-08-08T09:02:50+00:00;2026-08-10T09:06:22+00:00;1;04:23:51;04:23:51;2;2;1;NAO;partial_or_unverified
+twitch;Gaules;gaules;318653862645;2026-08-08T09:02:50+00:00;2026-08-10T09:06:22+00:00;6;04:23:51;05:00:04;3;10;3;SIM;partial_or_unverified
+twitch;zkttz_1337;gaules;318653862645;2026-08-08T09:02:50+00:00;2026-08-10T09:06:22+00:00;1;04:51:59;04:51:59;7;7;1;NAO;partial_or_unverified

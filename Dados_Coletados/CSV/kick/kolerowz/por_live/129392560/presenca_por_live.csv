@@ -1,0 +1,11 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;72ff16;kolerowz;129392560;2026-09-27T13:55:00+00:00;2026-09-27T19:29:00+00:00;2;10:22:03;10:22:04;1;2;1;NAO;complete_reported_total
+kick;259038;kolerowz;129392560;2026-09-27T13:55:00+00:00;2026-09-27T19:29:00+00:00;2;10:39:34;10:39:36;3;4;1;NAO;complete_reported_total
+kick;Dwzera07;kolerowz;129392560;2026-09-27T13:55:00+00:00;2026-09-27T19:29:00+00:00;4;10:53:58;10:53:58;5;8;1;SIM;complete_reported_total
+kick;c00673;kolerowz;129392560;2026-09-27T13:55:00+00:00;2026-09-27T19:29:00+00:00;2;10:54:05;10:54:08;9;10;1;NAO;complete_reported_total
+kick;lunaneonhaze39648;kolerowz;129392560;2026-09-27T13:55:00+00:00;2026-09-27T19:29:00+00:00;3;12:22:06;12:22:13;11;13;1;NAO;complete_reported_total
+kick;ghostvelvetwarden71804;kolerowz;129392560;2026-09-27T13:55:00+00:00;2026-09-27T19:29:00+00:00;3;13:01:37;13:01:44;14;16;1;NAO;complete_reported_total
+kick;pixelironecho50823;kolerowz;129392560;2026-09-27T13:55:00+00:00;2026-09-27T19:29:00+00:00;3;13:41:49;13:41:56;17;19;1;NAO;complete_reported_total
+kick;echosilverpulse45185;kolerowz;129392560;2026-09-27T13:55:00+00:00;2026-09-27T19:29:00+00:00;3;14:23:15;14:23:22;20;22;1;NAO;complete_reported_total
+kick;02e23c;kolerowz;129392560;2026-09-27T13:55:00+00:00;2026-09-27T19:29:00+00:00;1;15:04:55;15:04:55;23;23;1;NAO;complete_reported_total
+kick;LunaTfekq15414;kolerowz;129392560;2026-09-27T13:55:00+00:00;2026-09-27T19:29:00+00:00;3;15:08:02;15:08:09;24;26;1;NAO;complete_reported_total

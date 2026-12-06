@@ -1,0 +1,10 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;Renna_will;yoda;133350305;2026-10-20T16:22:30+00:00;2026-10-21T00:10:00+00:00;2;20:06:34;20:06:57;1;7;1;NAO;partial_or_unverified
+kick;pabloze123;yoda;133350305;2026-10-20T16:22:30+00:00;2026-10-21T00:10:00+00:00;1;20:06:36;20:06:36;2;2;1;NAO;partial_or_unverified
+kick;The_LittleHair;yoda;133350305;2026-10-20T16:22:30+00:00;2026-10-21T00:10:00+00:00;1;20:06:37;20:06:37;3;3;1;NAO;partial_or_unverified
+kick;jubileu_faisca;yoda;133350305;2026-10-20T16:22:30+00:00;2026-10-21T00:10:00+00:00;1;20:06:39;20:06:39;4;4;1;NAO;partial_or_unverified
+kick;amissap1;yoda;133350305;2026-10-20T16:22:30+00:00;2026-10-21T00:10:00+00:00;1;20:06:40;20:06:40;5;5;1;NAO;partial_or_unverified
+kick;TiuWdi;yoda;133350305;2026-10-20T16:22:30+00:00;2026-10-21T00:10:00+00:00;1;20:06:42;20:06:42;6;6;1;NAO;partial_or_unverified
+kick;leaffyy11;yoda;133350305;2026-10-20T16:22:30+00:00;2026-10-21T00:10:00+00:00;1;20:07:06;20:07:06;8;8;1;NAO;partial_or_unverified
+kick;ODoutrinador;yoda;133350305;2026-10-20T16:22:30+00:00;2026-10-21T00:10:00+00:00;1;20:07:20;20:07:20;9;9;1;NAO;partial_or_unverified
+kick;Fossabot;yoda;133350305;2026-10-20T16:22:30+00:00;2026-10-21T00:10:00+00:00;1;20:09:01;20:09:01;10;10;1;NAO;partial_or_unverified

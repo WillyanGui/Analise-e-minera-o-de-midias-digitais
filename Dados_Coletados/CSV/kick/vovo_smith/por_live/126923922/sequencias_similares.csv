@@ -1,0 +1,366 @@
+﻿plataforma;usuario;canal;id_live;id_ancora;id_seguinte;tipo_comparacao;similaridade;distancia_mensagens_usuario;mensagens_intercaladas_chat;horario_ancora;horario_seguinte;frase_ancora;frase_seguinte;cobertura_chat
+kick;Santino_GDZ;vovo_smith;126923922;e97b089f9e01d4d62b26;0e7a5e91aa23ba7b6983;igual;1.0;1;0;08:41:28;08:41:28;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];partial_or_unverified
+kick;Santino_GDZ;vovo_smith;126923922;e97b089f9e01d4d62b26;f33d6b5b7fecd912be72;igual;1.0;2;1;08:41:28;08:41:29;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];partial_or_unverified
+kick;Santino_GDZ;vovo_smith;126923922;e97b089f9e01d4d62b26;848759ad0811ff8a0eb9;igual;1.0;3;3;08:41:28;08:41:29;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];partial_or_unverified
+kick;Santino_GDZ;vovo_smith;126923922;e97b089f9e01d4d62b26;9bff918fe7d660f8ea07;igual;1.0;4;5;08:41:28;08:41:29;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];partial_or_unverified
+kick;Santino_GDZ;vovo_smith;126923922;0e7a5e91aa23ba7b6983;f33d6b5b7fecd912be72;igual;1.0;1;0;08:41:28;08:41:29;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];partial_or_unverified
+kick;Santino_GDZ;vovo_smith;126923922;0e7a5e91aa23ba7b6983;848759ad0811ff8a0eb9;igual;1.0;2;2;08:41:28;08:41:29;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];partial_or_unverified
+kick;Santino_GDZ;vovo_smith;126923922;0e7a5e91aa23ba7b6983;9bff918fe7d660f8ea07;igual;1.0;3;4;08:41:28;08:41:29;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];partial_or_unverified
+kick;Santino_GDZ;vovo_smith;126923922;0e7a5e91aa23ba7b6983;f2675a7f257283ae4396;igual;1.0;5;328;08:41:28;10:10:15;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];partial_or_unverified
+kick;Santino_GDZ;vovo_smith;126923922;f33d6b5b7fecd912be72;848759ad0811ff8a0eb9;igual;1.0;1;1;08:41:29;08:41:29;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];partial_or_unverified
+kick;Santino_GDZ;vovo_smith;126923922;f33d6b5b7fecd912be72;9bff918fe7d660f8ea07;igual;1.0;2;3;08:41:29;08:41:29;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];partial_or_unverified
+kick;Santino_GDZ;vovo_smith;126923922;f33d6b5b7fecd912be72;f2675a7f257283ae4396;igual;1.0;4;327;08:41:29;10:10:15;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];partial_or_unverified
+kick;Santino_GDZ;vovo_smith;126923922;f33d6b5b7fecd912be72;c3a55c321a0f58ece7e9;igual;1.0;5;328;08:41:29;10:10:16;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];partial_or_unverified
+kick;Santino_GDZ;vovo_smith;126923922;848759ad0811ff8a0eb9;9bff918fe7d660f8ea07;igual;1.0;1;1;08:41:29;08:41:29;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];partial_or_unverified
+kick;Santino_GDZ;vovo_smith;126923922;848759ad0811ff8a0eb9;f2675a7f257283ae4396;igual;1.0;3;325;08:41:29;10:10:15;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];partial_or_unverified
+kick;Santino_GDZ;vovo_smith;126923922;848759ad0811ff8a0eb9;c3a55c321a0f58ece7e9;igual;1.0;4;326;08:41:29;10:10:16;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];partial_or_unverified
+kick;Santino_GDZ;vovo_smith;126923922;848759ad0811ff8a0eb9;6bcd571bf20bb51f18f6;igual;1.0;5;327;08:41:29;10:10:16;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];partial_or_unverified
+kick;Santino_GDZ;vovo_smith;126923922;9bff918fe7d660f8ea07;f2675a7f257283ae4396;igual;1.0;2;323;08:41:29;10:10:15;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];partial_or_unverified
+kick;Santino_GDZ;vovo_smith;126923922;9bff918fe7d660f8ea07;c3a55c321a0f58ece7e9;igual;1.0;3;324;08:41:29;10:10:16;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];partial_or_unverified
+kick;Santino_GDZ;vovo_smith;126923922;9bff918fe7d660f8ea07;6bcd571bf20bb51f18f6;igual;1.0;4;325;08:41:29;10:10:16;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];partial_or_unverified
+kick;Santino_GDZ;vovo_smith;126923922;9bff918fe7d660f8ea07;28d3e83c253d0c326f07;igual;1.0;5;326;08:41:29;10:10:16;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];partial_or_unverified
+kick;Santino_GDZ;vovo_smith;126923922;f2675a7f257283ae4396;c3a55c321a0f58ece7e9;igual;1.0;1;0;10:10:15;10:10:16;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];partial_or_unverified
+kick;Santino_GDZ;vovo_smith;126923922;f2675a7f257283ae4396;6bcd571bf20bb51f18f6;igual;1.0;2;1;10:10:15;10:10:16;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];partial_or_unverified
+kick;Santino_GDZ;vovo_smith;126923922;f2675a7f257283ae4396;28d3e83c253d0c326f07;igual;1.0;3;2;10:10:15;10:10:16;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];partial_or_unverified
+kick;Santino_GDZ;vovo_smith;126923922;f2675a7f257283ae4396;030455ba9a042a09d712;igual;1.0;4;3;10:10:15;10:10:16;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];partial_or_unverified
+kick;Santino_GDZ;vovo_smith;126923922;c3a55c321a0f58ece7e9;6bcd571bf20bb51f18f6;igual;1.0;1;0;10:10:16;10:10:16;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];partial_or_unverified
+kick;Santino_GDZ;vovo_smith;126923922;c3a55c321a0f58ece7e9;28d3e83c253d0c326f07;igual;1.0;2;1;10:10:16;10:10:16;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];partial_or_unverified
+kick;Santino_GDZ;vovo_smith;126923922;c3a55c321a0f58ece7e9;030455ba9a042a09d712;igual;1.0;3;2;10:10:16;10:10:16;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];partial_or_unverified
+kick;Santino_GDZ;vovo_smith;126923922;6bcd571bf20bb51f18f6;28d3e83c253d0c326f07;igual;1.0;1;0;10:10:16;10:10:16;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];partial_or_unverified
+kick;Santino_GDZ;vovo_smith;126923922;6bcd571bf20bb51f18f6;030455ba9a042a09d712;igual;1.0;2;1;10:10:16;10:10:16;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];partial_or_unverified
+kick;Santino_GDZ;vovo_smith;126923922;28d3e83c253d0c326f07;030455ba9a042a09d712;igual;1.0;1;0;10:10:16;10:10:16;[emote:4148074:HYPERCLAP];[emote:4148074:HYPERCLAP];partial_or_unverified
+kick;BotRix;vovo_smith;126923922;1587c061fd3756fbfb72;d7e4d737714ba796cc7f;igual;1.0;5;46;08:41:56;08:55:59;"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";partial_or_unverified
+kick;BotRix;vovo_smith;126923922;3ee0fd374a3e02d1b14d;f135dcc662fce87c93ff;igual;1.0;3;67;09:27:02;09:44:27;Segue o VELHO lá no Instagram @vovo_smith_rp;Segue o VELHO lá no Instagram @vovo_smith_rp;partial_or_unverified
+kick;BotRix;vovo_smith;126923922;706826f7b216d9350b71;716e0c9693397379bd6c;igual;1.0;5;70;09:52:27;10:14:27;"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";partial_or_unverified
+kick;BotRix;vovo_smith;126923922;f5abd84aa99fbc055588;079292e389bcecf78272;igual;1.0;3;69;10:00:27;10:22:57;"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";partial_or_unverified
+kick;BotRix;vovo_smith;126923922;a1613c06028bd4c42a3f;2de7d39cceac7518a4ce;igual;1.0;4;72;10:08:58;10:26:27;"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";partial_or_unverified
+kick;BotRix;vovo_smith;126923922;525def0eae9abe9e03f8;d3a3b9358bedf23fb8de;igual;1.0;5;104;10:37:27;11:08:57;Segue o VELHO lá no Instagram @vovo_smith_rp;Segue o VELHO lá no Instagram @vovo_smith_rp;partial_or_unverified
+kick;BotRix;vovo_smith;126923922;b52611a342c9d38bb05d;0e175813066a783149e1;igual;1.0;5;108;10:53:57;11:19:57;"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";partial_or_unverified
+kick;BotRix;vovo_smith;126923922;0af032a039c824d38edf;c06ad6cc3b9dd123c19e;igual;1.0;5;108;11:00:27;11:29:57;"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";partial_or_unverified
+kick;BotRix;vovo_smith;126923922;9a23a4efc5bae8bf86f1;af513321def35516d7a2;igual;1.0;4;72;11:14:27;11:44:27;"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";partial_or_unverified
+kick;BotRix;vovo_smith;126923922;0e175813066a783149e1;4b60f9ed710831d7a755;igual;1.0;5;73;11:19:57;11:56:58;"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";partial_or_unverified
+kick;BotRix;vovo_smith;126923922;3db56fadcdb0ec1f2fc8;24932f4e214d16af7586;igual;1.0;4;64;12:33:58;12:56:57;"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";partial_or_unverified
+kick;BotRix;vovo_smith;126923922;ed8faa33a3c820eaa285;742025f398350f38db98;igual;1.0;5;65;12:40:59;13:04:27;"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";partial_or_unverified
+kick;BotRix;vovo_smith;126923922;ed3b365097405dce9068;9fca7be98d452b37bade;igual;1.0;5;65;12:50:27;13:14:27;"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";partial_or_unverified
+kick;BotRix;vovo_smith;126923922;7437105d6e0756d6a999;e1669b1d679a906070f7;igual;1.0;3;29;13:10:01;13:27:00;'@GuerreiraFAN  Chegou Kikando;'@GuerreiraFAN  Chegou Kikando;partial_or_unverified
+kick;BotRix;vovo_smith;126923922;e1669b1d679a906070f7;5f73ef7929d19d2b5dc6;igual;1.0;3;42;13:27:00;13:46:35;'@GuerreiraFAN  Chegou Kikando;'@GuerreiraFAN  Chegou Kikando;partial_or_unverified
+kick;BotRix;vovo_smith;126923922;5166ed4bcd153a3a12d1;be8874d7dac2c6c7ec75;igual;1.0;4;64;14:08:58;14:33:59;"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";partial_or_unverified
+kick;BotRix;vovo_smith;126923922;a89d2a046f3738edc170;4c513081b77b5ae894d2;igual;1.0;4;69;14:17:57;14:44:28;"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";partial_or_unverified
+kick;BotRix;vovo_smith;126923922;4eeb21db70fb60e6c452;36c477c7778576709532;igual;1.0;5;47;15:19:27;15:48:57;"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";partial_or_unverified
+kick;BotRix;vovo_smith;126923922;bbda2477b44749edeb61;6329b90d04df129b0ff6;igual;1.0;5;48;15:32:58;16:00:28;"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";partial_or_unverified
+kick;BotRix;vovo_smith;126923922;e3dd069a476996bc0d9b;a0472758aa67ea56c74c;igual;1.0;5;66;17:12:37;17:39:00;"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";partial_or_unverified
+kick;BotRix;vovo_smith;126923922;29154e03d8c18368184f;016e57ab1ff14d8b38d9;igual;1.0;3;64;17:20:28;17:49:28;"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";partial_or_unverified
+kick;BotRix;vovo_smith;126923922;0bd43d904c23a2eeb3e1;8ebb72149efc3eecbbd6;igual;1.0;4;64;17:29:58;17:58:08;"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";partial_or_unverified
+kick;BotRix;vovo_smith;126923922;a0472758aa67ea56c74c;4445eaa498f37c3a912d;igual;1.0;4;64;17:39:00;18:09:09;"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";"🎉 GASTE SEUS PONTOS DO CANAL! 🎉
+
+💥 Não deixe seus pontos parados!
+
+🔊 Resgate ÁUDIOS ENGRAÇADOS e faça a live ficar ainda mais caótica e divertida!
+
+😂 Trole o streamer, faça a galera rir e participe da zoeira!
+
+👉 Use seus Pontos do Canal agora e solte o áudio que você quiser!";partial_or_unverified
+kick;BotRix;vovo_smith;126923922;016e57ab1ff14d8b38d9;1e534bebd5c0a413a5ab;igual;1.0;5;64;17:49:28;18:18:58;"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";"Ajuda o Velho com aquele PIX
+
+https://midpix.com.br/vovo_smith";partial_or_unverified
+kick;BotRix;vovo_smith;126923922;8ebb72149efc3eecbbd6;8a47231c6e9390c92aac;igual;1.0;4;64;17:58:08;18:28:00;"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";"Todos os meses será realizado um sorteio exclusivo para os seguidores do canal, com R$ 500,00 em prêmios, divididos da seguinte forma:
+
+🥇 1º lugar: R$ 250,00
+🥈 2º lugar: R$ 150,00
+🥉 3º lugar: R$ 100,00
+
+Para participar entre no grupo exclusivo para seguindores:
+
+https://chat.whatsapp.com/FZLQIGCTu0W3YP1SXIjo87?s=cl&p=a&mlu=4";partial_or_unverified
+kick;Ghostword;vovo_smith;126923922;39afa6505eac1c64efa2;933631c95d78754a7119;igual;1.0;3;312;11:56:57;14:13:39;[emote:37225:KEKLEO];[emote:37225:KEKLEO];partial_or_unverified
+kick;gwenzinha123;vovo_smith;126923922;b6167e7725f175379a4e;3227b8bab1501480c591;igual;1.0;3;399;11:18:57;14:18:58;[emote:5756616:DanceDance];[emote:5756616:DanceDance];partial_or_unverified
+kick;SonicVei;vovo_smith;126923922;b556ac948368bc7d61ee;b2555984819e47a8848e;igual;1.0;5;762;09:54:53;14:43:03;[emote:37234:Prayge];[emote:37234:Prayge];partial_or_unverified
+kick;kratoscs2;vovo_smith;126923922;8f960a956322f606d0b4;31270030a95ada402b9e;igual;1.0;4;1052;10:20:19;17:38:25;[emote:4148081:Sadge];[emote:4148081:Sadge];partial_or_unverified
+kick;TTVallangames907;vovo_smith;126923922;984dbec06f2642621980;737fe2cdb3ef894daeb4;igual;1.0;1;0;09:06:07;09:06:07;[emote:5844070:coelacvntgwenzinhaa];[emote:5844070:coelacvntgwenzinhaa];partial_or_unverified
+kick;TTVallangames907;vovo_smith;126923922;984dbec06f2642621980;ed3876fe4b19c034ddfe;igual;1.0;2;32;09:06:07;09:16:30;[emote:5844070:coelacvntgwenzinhaa];[emote:5844070:coelacvntgwenzinhaa];partial_or_unverified
+kick;TTVallangames907;vovo_smith;126923922;984dbec06f2642621980;37e9fb98de3e4b2fa9a7;igual;1.0;3;33;09:06:07;09:16:30;[emote:5844070:coelacvntgwenzinhaa];[emote:5844070:coelacvntgwenzinhaa];partial_or_unverified
+kick;TTVallangames907;vovo_smith;126923922;737fe2cdb3ef894daeb4;ed3876fe4b19c034ddfe;igual;1.0;1;31;09:06:07;09:16:30;[emote:5844070:coelacvntgwenzinhaa];[emote:5844070:coelacvntgwenzinhaa];partial_or_unverified
+kick;TTVallangames907;vovo_smith;126923922;737fe2cdb3ef894daeb4;37e9fb98de3e4b2fa9a7;igual;1.0;2;32;09:06:07;09:16:30;[emote:5844070:coelacvntgwenzinhaa];[emote:5844070:coelacvntgwenzinhaa];partial_or_unverified
+kick;TTVallangames907;vovo_smith;126923922;ed3876fe4b19c034ddfe;37e9fb98de3e4b2fa9a7;igual;1.0;1;0;09:16:30;09:16:30;[emote:5844070:coelacvntgwenzinhaa];[emote:5844070:coelacvntgwenzinhaa];partial_or_unverified
+kick;rcnetwork;vovo_smith;126923922;7b41eb13c22938d801c1;cd59dcff37e33d7e0fb1;igual;1.0;3;596;12:39:38;17:10:05;[emote:5756668:EZ];[emote:5756668:EZ];partial_or_unverified
+kick;Barrigaaa;vovo_smith;126923922;14444fe21111a5bdb251;e82b26d876350d8c13f8;parecida;0.944;2;6;10:34:08;10:37:04;kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk;KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK;partial_or_unverified
+kick;Graiaaa;vovo_smith;126923922;e30323c1291ee9b8bd14;36d832f2fb6f500ebdab;igual;1.0;4;1106;10:44:30;18:36:39;[emote:4148081:Sadge];[emote:4148081:Sadge];partial_or_unverified
+kick;FIUZA_FPSS;vovo_smith;126923922;b55579fa3a9311208f21;1da050f9c818e4fea24d;igual;1.0;5;340;10:48:52;13:00:29;[emote:5756602:NugTime];[emote:5756602:NugTime];partial_or_unverified
+kick;johncenalivegames;vovo_smith;126923922;44c93791b16dfa210722;26b618cbd1d996eb7599;igual;1.0;5;359;10:13:38;12:21:59;[emote:5756602:NugTime];[emote:5756602:NugTime];partial_or_unverified
+kick;CeloPlato;vovo_smith;126923922;b4c7b887dc9a9ba9098e;fe632e09e7576903f902;igual;1.0;1;0;11:09:48;11:09:49;[emote:1730752:emojiAngel];[emote:1730752:emojiAngel];partial_or_unverified
+kick;CeloPlato;vovo_smith;126923922;b4c7b887dc9a9ba9098e;bf570a45a94a6ec10f06;igual;1.0;2;1;11:09:48;11:09:49;[emote:1730752:emojiAngel];[emote:1730752:emojiAngel];partial_or_unverified
+kick;CeloPlato;vovo_smith;126923922;b4c7b887dc9a9ba9098e;1628481d3fe8b9c2ff89;igual;1.0;3;2;11:09:48;11:09:49;[emote:1730752:emojiAngel];[emote:1730752:emojiAngel];partial_or_unverified
+kick;CeloPlato;vovo_smith;126923922;fe632e09e7576903f902;bf570a45a94a6ec10f06;igual;1.0;1;0;11:09:49;11:09:49;[emote:1730752:emojiAngel];[emote:1730752:emojiAngel];partial_or_unverified
+kick;CeloPlato;vovo_smith;126923922;fe632e09e7576903f902;1628481d3fe8b9c2ff89;igual;1.0;2;1;11:09:49;11:09:49;[emote:1730752:emojiAngel];[emote:1730752:emojiAngel];partial_or_unverified
+kick;CeloPlato;vovo_smith;126923922;bf570a45a94a6ec10f06;1628481d3fe8b9c2ff89;igual;1.0;1;0;11:09:49;11:09:49;[emote:1730752:emojiAngel];[emote:1730752:emojiAngel];partial_or_unverified
+kick;RezendeWithZ;vovo_smith;126923922;e465b2a423af8e6eb249;5a983f1d2732d8d1d274;igual;1.0;3;46;13:12:37;13:40:17;[emote:4300001:rezendewithzdanca];[emote:4300001:rezendewithzdanca];partial_or_unverified
+kick;RezendeWithZ;vovo_smith;126923922;e465b2a423af8e6eb249;50c120402f4a83ea3ec5;igual;1.0;4;84;13:12:37;13:53:52;[emote:4300001:rezendewithzdanca];[emote:4300001:rezendewithzdanca];partial_or_unverified
+kick;RezendeWithZ;vovo_smith;126923922;5a983f1d2732d8d1d274;50c120402f4a83ea3ec5;igual;1.0;1;37;13:40:17;13:53:52;[emote:4300001:rezendewithzdanca];[emote:4300001:rezendewithzdanca];partial_or_unverified
+kick;RezendeWithZ;vovo_smith;126923922;5a983f1d2732d8d1d274;44e0525ca608ca9a341d;igual;1.0;3;78;13:40:17;14:11:23;[emote:4300001:rezendewithzdanca];[emote:4300001:rezendewithzdanca];partial_or_unverified
+kick;RezendeWithZ;vovo_smith;126923922;50c120402f4a83ea3ec5;44e0525ca608ca9a341d;igual;1.0;2;40;13:53:52;14:11:23;[emote:4300001:rezendewithzdanca];[emote:4300001:rezendewithzdanca];partial_or_unverified
+kick;RezendeWithZ;vovo_smith;126923922;50c120402f4a83ea3ec5;bd389f5c22ce138b3059;igual;1.0;5;83;13:53:52;14:26:19;[emote:4300001:rezendewithzdanca];[emote:4300001:rezendewithzdanca];partial_or_unverified
+kick;RezendeWithZ;vovo_smith;126923922;44e0525ca608ca9a341d;bd389f5c22ce138b3059;igual;1.0;3;42;14:11:23;14:26:19;[emote:4300001:rezendewithzdanca];[emote:4300001:rezendewithzdanca];partial_or_unverified
+kick;RezendeWithZ;vovo_smith;126923922;73937c3eca21af8e328c;67736a602a6bc044744a;igual;1.0;1;25;14:17:28;14:26:19;[emote:4300011:rezendewithzbutlerfly];[emote:4300011:rezendewithzbutlerfly];partial_or_unverified
+kick;RezendeWithZ;vovo_smith;126923922;67736a602a6bc044744a;ae5a17aca438b3557aba;igual;1.0;5;147;14:26:19;15:39:55;[emote:4300011:rezendewithzbutlerfly];[emote:4300011:rezendewithzbutlerfly];partial_or_unverified
+kick;RezendeWithZ;vovo_smith;126923922;f7673d54bca84e81d0cf;51446b7b7df96f7310a5;igual;1.0;4;88;15:13:00;16:02:02;[emote:4300018:rezendewithzpiggitoy];[emote:4300018:rezendewithzpiggitoy];partial_or_unverified
+kick;RezendeWithZ;vovo_smith;126923922;ae5a17aca438b3557aba;54b81409f68620d4b7d3;igual;1.0;1;30;15:39:55;15:58:59;[emote:4300011:rezendewithzbutlerfly];[emote:4300011:rezendewithzbutlerfly];partial_or_unverified
+kick;RezendeWithZ;vovo_smith;126923922;ae5a17aca438b3557aba;7a855d135a35bfbd0ddd;igual;1.0;2;41;15:39:55;16:02:02;[emote:4300011:rezendewithzbutlerfly];[emote:4300011:rezendewithzbutlerfly];partial_or_unverified
+kick;RezendeWithZ;vovo_smith;126923922;ae5a17aca438b3557aba;9ba2572d754b12c9fad6;igual;1.0;4;60;15:39:55;16:06:41;[emote:4300011:rezendewithzbutlerfly];[emote:4300011:rezendewithzbutlerfly];partial_or_unverified
+kick;RezendeWithZ;vovo_smith;126923922;54b81409f68620d4b7d3;7a855d135a35bfbd0ddd;igual;1.0;1;10;15:58:59;16:02:02;[emote:4300011:rezendewithzbutlerfly];[emote:4300011:rezendewithzbutlerfly];partial_or_unverified
+kick;RezendeWithZ;vovo_smith;126923922;54b81409f68620d4b7d3;9ba2572d754b12c9fad6;igual;1.0;3;29;15:58:59;16:06:41;[emote:4300011:rezendewithzbutlerfly];[emote:4300011:rezendewithzbutlerfly];partial_or_unverified
+kick;RezendeWithZ;vovo_smith;126923922;7a855d135a35bfbd0ddd;9ba2572d754b12c9fad6;igual;1.0;2;18;16:02:02;16:06:41;[emote:4300011:rezendewithzbutlerfly];[emote:4300011:rezendewithzbutlerfly];partial_or_unverified
+kick;BHZAOO;vovo_smith;126923922;bb4f12f425951c89a8b5;3a4809236da6c10c510a;igual;1.0;1;0;15:50:55;15:50:55;[emote:5748050:collectiblesBLABBERING];[emote:5748050:collectiblesBLABBERING];partial_or_unverified
+kick;BHZAOO;vovo_smith;126923922;bf6c0c0d1ceaefbd0acd;ba4a50e64505d32db1f4;igual;1.0;1;1;16:27:00;16:27:01;[emote:5748012:collectiblesNOWAYING];[emote:5748012:collectiblesNOWAYING];partial_or_unverified
+kick;LeoCorrovis;vovo_smith;126923922;65f7242ca4193600b346;6dbbbe5b934e9419549b;igual;1.0;1;0;13:59:22;13:59:23;[emote:5748082:collectiblesOMEGADANCE];[emote:5748082:collectiblesOMEGADANCE];partial_or_unverified
+kick;cafofogameplay;vovo_smith;126923922;97c9254336fcd78c0867;d1906bdf9e168ba7e868;igual;1.0;4;132;14:07:19;15:05:00;[emote:5380973:shoulderRoll];[emote:5380973:shoulderRoll];partial_or_unverified
+kick;cafofogameplay;vovo_smith;126923922;04248dbd6cda887417dd;54a17141f313902f49b6;igual;1.0;1;129;14:07:20;15:05:00;[emote:5712663:diegosheipadoKuzuda];[emote:5712663:diegosheipadoKuzuda];partial_or_unverified
+kick;cafofogameplay;vovo_smith;126923922;04248dbd6cda887417dd;f082d9d07511c103c58c;igual;1.0;4;209;14:07:20;15:48:37;[emote:5712663:diegosheipadoKuzuda];[emote:5712663:diegosheipadoKuzuda];partial_or_unverified
+kick;cafofogameplay;vovo_smith;126923922;54a17141f313902f49b6;f082d9d07511c103c58c;igual;1.0;3;79;15:05:00;15:48:37;[emote:5712663:diegosheipadoKuzuda];[emote:5712663:diegosheipadoKuzuda];partial_or_unverified
+kick;Atixlive;vovo_smith;126923922;78be28b40a6cb16c9071;fab94225e6e6077ece31;igual;1.0;1;0;14:59:28;14:59:28;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];partial_or_unverified
+kick;Atixlive;vovo_smith;126923922;78be28b40a6cb16c9071;24d7ecdcbfe50fd517d4;igual;1.0;2;54;14:59:28;15:20:26;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];partial_or_unverified
+kick;Atixlive;vovo_smith;126923922;78be28b40a6cb16c9071;e093ba4620669be1570d;igual;1.0;3;55;14:59:28;15:20:26;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];partial_or_unverified
+kick;Atixlive;vovo_smith;126923922;78be28b40a6cb16c9071;27723ba189054b8e451a;igual;1.0;4;376;14:59:28;17:52:09;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];partial_or_unverified
+kick;Atixlive;vovo_smith;126923922;78be28b40a6cb16c9071;44f58dcb6a8e8b8e4c5f;igual;1.0;5;377;14:59:28;17:52:09;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];partial_or_unverified
+kick;Atixlive;vovo_smith;126923922;fab94225e6e6077ece31;24d7ecdcbfe50fd517d4;igual;1.0;1;53;14:59:28;15:20:26;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];partial_or_unverified
+kick;Atixlive;vovo_smith;126923922;fab94225e6e6077ece31;e093ba4620669be1570d;igual;1.0;2;54;14:59:28;15:20:26;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];partial_or_unverified
+kick;Atixlive;vovo_smith;126923922;fab94225e6e6077ece31;27723ba189054b8e451a;igual;1.0;3;375;14:59:28;17:52:09;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];partial_or_unverified
+kick;Atixlive;vovo_smith;126923922;fab94225e6e6077ece31;44f58dcb6a8e8b8e4c5f;igual;1.0;4;376;14:59:28;17:52:09;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];partial_or_unverified
+kick;Atixlive;vovo_smith;126923922;fab94225e6e6077ece31;2c429f2a9a32993fc700;igual;1.0;5;497;14:59:28;18:48:36;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];partial_or_unverified
+kick;Atixlive;vovo_smith;126923922;24d7ecdcbfe50fd517d4;e093ba4620669be1570d;igual;1.0;1;0;15:20:26;15:20:26;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];partial_or_unverified
+kick;Atixlive;vovo_smith;126923922;24d7ecdcbfe50fd517d4;27723ba189054b8e451a;igual;1.0;2;321;15:20:26;17:52:09;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];partial_or_unverified
+kick;Atixlive;vovo_smith;126923922;24d7ecdcbfe50fd517d4;44f58dcb6a8e8b8e4c5f;igual;1.0;3;322;15:20:26;17:52:09;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];partial_or_unverified
+kick;Atixlive;vovo_smith;126923922;24d7ecdcbfe50fd517d4;2c429f2a9a32993fc700;igual;1.0;4;443;15:20:26;18:48:36;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];partial_or_unverified
+kick;Atixlive;vovo_smith;126923922;24d7ecdcbfe50fd517d4;c74792a438be1b953b3d;igual;1.0;5;444;15:20:26;18:48:36;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];partial_or_unverified
+kick;Atixlive;vovo_smith;126923922;e093ba4620669be1570d;27723ba189054b8e451a;igual;1.0;1;320;15:20:26;17:52:09;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];partial_or_unverified
+kick;Atixlive;vovo_smith;126923922;e093ba4620669be1570d;44f58dcb6a8e8b8e4c5f;igual;1.0;2;321;15:20:26;17:52:09;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];partial_or_unverified
+kick;Atixlive;vovo_smith;126923922;e093ba4620669be1570d;2c429f2a9a32993fc700;igual;1.0;3;442;15:20:26;18:48:36;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];partial_or_unverified
+kick;Atixlive;vovo_smith;126923922;e093ba4620669be1570d;c74792a438be1b953b3d;igual;1.0;4;443;15:20:26;18:48:36;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];partial_or_unverified
+kick;Atixlive;vovo_smith;126923922;27723ba189054b8e451a;44f58dcb6a8e8b8e4c5f;igual;1.0;1;0;17:52:09;17:52:09;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];partial_or_unverified
+kick;Atixlive;vovo_smith;126923922;27723ba189054b8e451a;2c429f2a9a32993fc700;igual;1.0;2;121;17:52:09;18:48:36;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];partial_or_unverified
+kick;Atixlive;vovo_smith;126923922;27723ba189054b8e451a;c74792a438be1b953b3d;igual;1.0;3;122;17:52:09;18:48:36;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];partial_or_unverified
+kick;Atixlive;vovo_smith;126923922;44f58dcb6a8e8b8e4c5f;2c429f2a9a32993fc700;igual;1.0;1;120;17:52:09;18:48:36;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];partial_or_unverified
+kick;Atixlive;vovo_smith;126923922;44f58dcb6a8e8b8e4c5f;c74792a438be1b953b3d;igual;1.0;2;121;17:52:09;18:48:36;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];partial_or_unverified
+kick;Atixlive;vovo_smith;126923922;2c429f2a9a32993fc700;c74792a438be1b953b3d;igual;1.0;1;0;18:48:36;18:48:36;[emote:5748028:collectibleswidecatJam];[emote:5748028:collectibleswidecatJam];partial_or_unverified
+kick;toduradasrp;vovo_smith;126923922;8b4b7a29916f3f934926;413bfa942c85f649b9f2;igual;1.0;3;63;15:20:51;15:59:59;kkkkkkkk;kkkkkkkk;partial_or_unverified

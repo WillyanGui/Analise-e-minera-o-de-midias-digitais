@@ -1,0 +1,21 @@
+﻿plataforma;usuario;canal;id_live;id_mensagem;ordem_cronologica;horario_exibido;janela_5min;conteudo;tipo_mensagem;repetiu_na_mesma_live;ocorrencias_usuario_na_live;texto_repetido_no_chat_da_live;usuarios_com_mesmo_texto_na_live;repetiu_em_outras_lives;ocorrencias_usuario_total;id_frase;inicio_live_utc;data_completa_mensagem_utc;timestamp_status;cobertura_chat;badges;emotes;ordem_fonte;periodo_7d;periodo_30d;periodo_90d
+twitch;Lanxaa;gaules;319255380724;5f59b6bbf30987e191ca;1;10:59:20;10:55;"https://sociosofredor.com/ Conheça a nossa Rede Social e torça junto com a Tribo!
+";texto;NAO;1;NAO;1;;;d1de792163445cab38f2;2026-10-09T18:42:23+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;9;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319255380724;5249d0801a58f779cc9a;2;10:59:20;10:55;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;;;557401aef1b42bdfa8f0;2026-10-09T18:42:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;8;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319255380724;81406c94fb78e037e94b;3;10:59:22;10:55;"TRIBO, LANÇOU! AGON QD-OLED 27” com 240Hz e 0,03ms. Confira: https://www.mercadolivre.com.br/aoc-gaming-q27g4zdr-27-preto/p/MLB78832321
+";texto;SIM;2;SIM;1;;;17e03ff78628039e7acd;2026-10-09T18:42:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;rdgrodrigues;gaules;319255380724;c1449ec4a8b2ccfacb7b;4;11:01:18;11:00;"!points
+";comando;NAO;1;NAO;1;;;724c293e8fddd634db47;2026-10-09T18:42:23+00:00;;display_only;partial_or_unverified;Subscriber | Prime;;6;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319255380724;9f178c97d19e5f34f621;5;11:26:40;11:25;"Obrigado @CBRFPS por fazer parte da tribo por 61 meses! [emote:<3]
+";texto;NAO;1;NAO;1;;;c6fb9d2d802d5918baf7;2026-10-09T18:42:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;<3;5;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319255380724;083205490bfc3b88e810;6;11:26:41;11:25;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;;;f839425730e6c5585e8b;2026-10-09T18:42:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;4;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;marcolajp33;gaules;319255380724;17a1ab5b5404cdea02aa;7;11:30:59;11:30;"Cheer100 gau? gau? gau? solta pra nós novidade do novo manto da G? 3? X! X! se falou outro x, mamou
+";texto;NAO;1;NAO;1;;;8481dc883c96d3542ee2;2026-10-09T18:42:23+00:00;;display_only;partial_or_unverified;Subscriber | Bits;;3;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319255380724;22dc7bf22e1cea22447b;8;11:31:00;11:30;"Apoie e siga os jogadores do G3X FC -> https://linktr.ee/G3XOFC
+";texto;NAO;1;NAO;1;;;7be08941a3d02b4b6363;2026-10-09T18:42:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;2;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319255380724;14a671c03613cc4df208;9;11:31:00;11:30;"Obrigado pela ajuda guerreiro @MARCOLAJP33 [emote:<3]
+";texto;NAO;1;NAO;1;;;c1744d98c1b3a4f451b2;2026-10-09T18:42:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;<3;1;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;319255380724;1aba31cf4094beae75a9;10;11:31:21;11:30;"TRIBO, LANÇOU! AGON QD-OLED 27” com 240Hz e 0,03ms. Confira: https://www.mercadolivre.com.br/aoc-gaming-q27g4zdr-27-preto/p/MLB78832321
+";texto;SIM;2;SIM;1;;;17e03ff78628039e7acd;2026-10-09T18:42:23+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;0;INDEFINIDO;INDEFINIDO;INDEFINIDO

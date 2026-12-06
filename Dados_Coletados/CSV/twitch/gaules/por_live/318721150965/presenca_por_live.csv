@@ -1,0 +1,5 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+twitch;Gaules;gaules;318721150965;2026-08-16T12:08:21+00:00;2026-08-18T07:30:51+00:00;7;00:49:09;02:33:20;1;10;5;SIM;partial_or_unverified
+twitch;nicard;gaules;318721150965;2026-08-16T12:08:21+00:00;2026-08-18T07:30:51+00:00;1;01:02:21;01:02:21;2;2;1;NAO;partial_or_unverified
+twitch;felkssxd;gaules;318721150965;2026-08-16T12:08:21+00:00;2026-08-18T07:30:51+00:00;1;01:37:24;01:37:24;4;4;1;NAO;partial_or_unverified
+twitch;zkttz_1337;gaules;318721150965;2026-08-16T12:08:21+00:00;2026-08-18T07:30:51+00:00;1;01:40:32;01:40:32;7;7;1;NAO;partial_or_unverified

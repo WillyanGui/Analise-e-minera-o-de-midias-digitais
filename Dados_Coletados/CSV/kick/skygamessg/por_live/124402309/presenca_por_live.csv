@@ -1,0 +1,9 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;imkingoo;skygamessg;124402309;2026-08-27T23:46:30+00:00;2026-08-28T00:31:00+00:00;19;19:50:27;20:30:02;1;48;6;SIM;complete_reported_total
+kick;KickBot;skygamessg;124402309;2026-08-27T23:46:30+00:00;2026-08-28T00:31:00+00:00;6;19:56:11;20:22:20;2;44;6;NAO;complete_reported_total
+kick;LouiseVillany;skygamessg;124402309;2026-08-27T23:46:30+00:00;2026-08-28T00:31:00+00:00;8;19:57:30;20:22:58;3;47;2;SIM;complete_reported_total
+kick;calltortatv;skygamessg;124402309;2026-08-27T23:46:30+00:00;2026-08-28T00:31:00+00:00;2;19:57:33;19:57:40;5;7;1;NAO;complete_reported_total
+kick;RAFATEKKEN;skygamessg;124402309;2026-08-27T23:46:30+00:00;2026-08-28T00:31:00+00:00;8;19:58:38;20:04:35;11;26;2;NAO;complete_reported_total
+kick;'@MissXss;skygamessg;124402309;2026-08-27T23:46:30+00:00;2026-08-28T00:31:00+00:00;1;20:01:31;20:01:31;19;19;1;NAO;complete_reported_total
+kick;ThorTTV;skygamessg;124402309;2026-08-27T23:46:30+00:00;2026-08-28T00:31:00+00:00;5;20:18:49;20:30:33;40;50;2;SIM;complete_reported_total
+kick;Dollface_Amordepessoa;skygamessg;124402309;2026-08-27T23:46:30+00:00;2026-08-28T00:31:00+00:00;2;20:30:06;20:30:42;49;51;1;NAO;complete_reported_total

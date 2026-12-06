@@ -1,0 +1,21 @@
+﻿plataforma;usuario;canal;id_live;id_mensagem;ordem_cronologica;horario_exibido;janela_5min;conteudo;tipo_mensagem;repetiu_na_mesma_live;ocorrencias_usuario_na_live;texto_repetido_no_chat_da_live;usuarios_com_mesmo_texto_na_live;repetiu_em_outras_lives;ocorrencias_usuario_total;id_frase;inicio_live_utc;data_completa_mensagem_utc;timestamp_status;cobertura_chat;badges;emotes;ordem_fonte;periodo_7d;periodo_30d;periodo_90d
+twitch;Gaules;gaules;318936004468;755656d27d92eccbecd9;1;09:58:16;09:55;"Confira todos os teclados Corsair: http://kb1.me/tecladoscorsairgau
+";texto;NAO;1;NAO;1;;;557401aef1b42bdfa8f0;2026-09-02T11:31:37+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;9;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;malanndrex;gaules;318936004468;a60424111c91d752de43;2;09:58:21;09:55;"Lucas paqueta
+";texto;NAO;1;NAO;1;;;102da4af24841298db02;2026-09-02T11:31:37+00:00;;display_only;partial_or_unverified;;;8;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318936004468;f5cb900d85e33284b0cb;3;09:58:36;09:55;"Confira os periféricos da Corsair https://corsairbr.short.gy/Gauleshs80
+";texto;NAO;1;NAO;1;;;c2c284de4ffdf7bd8e70;2026-09-02T11:31:37+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;7;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318936004468;730cd4c529270bdccbc0;4;09:58:37;09:55;"https://www.g3x.gg -> Se torne Sócio Fundador do G3X, participe da criação do Centro de Treinamento do nosso time e garanta seu kit exclusivo! [emote:gaulesG3XFC]
+";texto;NAO;1;NAO;1;;;fbf91fb0531825a2153b;2026-09-02T11:31:37+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;gaulesG3XFC;6;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;malanndrex;gaules;318936004468;c8f7542c5d7e9e1752e3;5;09:59:17;09:55;"oxi
+";texto;NAO;1;NAO;1;;;95cdc6a5cd68845c6eba;2026-09-02T11:31:37+00:00;;display_only;partial_or_unverified;;;5;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318936004468;0e4c94f399545b4bfc3c;6;09:59:17;09:55;"Troque skins com o Gaules! https://cs.money/r/gaul25
+";texto;NAO;1;NAO;1;;;f839425730e6c5585e8b;2026-09-02T11:31:37+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;4;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;fherdinando;gaules;318936004468;b8945cf5be16ffabf5d4;7;10:00:07;10:00;"https://sociosofredor.com/ Conheça a nossa Rede Social e torça junto com a Tribo!
+";texto;NAO;1;NAO;1;;;611b90053c95c7ec1113;2026-09-02T11:31:37+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;;3;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;malanndrex;gaules;318936004468;a3bcac759ee0611f2d68;8;10:00:25;10:00;"o que houve ferdinando
+";texto;NAO;1;NAO;1;;;7bc1ad9d644cc9f5ce94;2026-09-02T11:31:37+00:00;;display_only;partial_or_unverified;;;2;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;Gaules;gaules;318936004468;3c1b1170da428a439157;9;10:00:36;10:00;"Vem pro alambrado com a torcida organizada! https://www.instagram.com/topahg3x
+";texto;NAO;1;NAO;1;;;edb05785b513bccb71fd;2026-09-02T11:31:37+00:00;;display_only;partial_or_unverified;Broadcaster | Subscriber;;1;INDEFINIDO;INDEFINIDO;INDEFINIDO
+twitch;fherdinando;gaules;318936004468;44c66385d582c9ff0254;10;10:01:55;10:00;"'@malanndrex Gau chegou pras gameplays [emote:PewPewPew]
+";texto;NAO;1;NAO;1;;;7f9e804034da7155c9aa;2026-09-02T11:31:37+00:00;;display_only;partial_or_unverified;Moderator | Subscriber;PewPewPew;0;INDEFINIDO;INDEFINIDO;INDEFINIDO

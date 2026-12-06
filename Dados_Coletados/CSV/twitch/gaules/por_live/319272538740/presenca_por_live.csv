@@ -1,0 +1,5 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+twitch;Lanxaa;gaules;319272538740;2026-10-11T15:45:52+00:00;2026-10-13T15:29:51+00:00;1;11:03:11;11:03:11;1;1;1;NAO;partial_or_unverified
+twitch;Gaules;gaules;319272538740;2026-10-11T15:45:52+00:00;2026-10-13T15:29:51+00:00;6;11:03:11;11:25:01;2;10;3;SIM;partial_or_unverified
+twitch;Gabriell_81;gaules;319272538740;2026-10-11T15:45:52+00:00;2026-10-13T15:29:51+00:00;2;11:17:33;11:17:40;5;6;1;NAO;partial_or_unverified
+twitch;edinhotopatama;gaules;319272538740;2026-10-11T15:45:52+00:00;2026-10-13T15:29:51+00:00;1;11:25:00;11:25:00;9;9;1;NAO;partial_or_unverified

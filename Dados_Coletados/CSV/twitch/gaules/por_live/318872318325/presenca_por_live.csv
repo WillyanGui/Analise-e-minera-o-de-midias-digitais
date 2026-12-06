@@ -1,0 +1,4 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+twitch;StreamElements;gaules;318872318325;2026-09-03T14:10:22+00:00;2026-09-05T14:09:14+00:00;1;09:49:56;09:49:56;1;1;1;NAO;partial_or_unverified
+twitch;Gaules;gaules;318872318325;2026-09-03T14:10:22+00:00;2026-09-05T14:09:14+00:00;7;09:50:06;10:04:36;2;10;2;SIM;partial_or_unverified
+twitch;rzl_demon;gaules;318872318325;2026-09-03T14:10:22+00:00;2026-09-05T14:09:14+00:00;2;10:03:09;10:04:19;8;9;1;NAO;partial_or_unverified

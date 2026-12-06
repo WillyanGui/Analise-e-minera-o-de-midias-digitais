@@ -1,0 +1,4 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+twitch;Gaules;gaules;318752710262;2026-08-27T17:31:22+00:00;2026-08-29T17:34:20+00:00;8;13:11:27;13:21:25;1;9;3;NAO;partial_or_unverified
+twitch;01muppet;gaules;318752710262;2026-08-27T17:31:22+00:00;2026-08-29T17:34:20+00:00;1;13:21:13;13:21:13;6;6;1;NAO;partial_or_unverified
+twitch;Krismic;gaules;318752710262;2026-08-27T17:31:22+00:00;2026-08-29T17:34:20+00:00;1;13:30:25;13:30:25;10;10;1;NAO;partial_or_unverified

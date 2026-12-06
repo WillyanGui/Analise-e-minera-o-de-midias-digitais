@@ -1,0 +1,11 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;raaxhidbolado;skygamessg;130916074;2026-10-06T17:02:00+00:00;2026-10-06T19:54:00+00:00;2;13:05:44;13:05:45;1;2;1;NAO;complete_reported_total
+kick;BianoMedeiros;skygamessg;130916074;2026-10-06T17:02:00+00:00;2026-10-06T19:54:00+00:00;13;13:07:14;15:20:06;3;123;8;NAO;complete_reported_total
+kick;Jonnyquestsupreme;skygamessg;130916074;2026-10-06T17:02:00+00:00;2026-10-06T19:54:00+00:00;4;13:07:19;13:12:28;4;10;2;NAO;complete_reported_total
+kick;Diguynhobm;skygamessg;130916074;2026-10-06T17:02:00+00:00;2026-10-06T19:54:00+00:00;91;13:16:51;15:50:27;11;140;23;SIM;complete_reported_total
+kick;BotRix;skygamessg;130916074;2026-10-06T17:02:00+00:00;2026-10-06T19:54:00+00:00;7;13:20:16;15:30:46;16;126;7;SIM;complete_reported_total
+kick;imkingoo;skygamessg;130916074;2026-10-06T17:02:00+00:00;2026-10-06T19:54:00+00:00;1;13:32:30;13:32:30;29;29;1;NAO;complete_reported_total
+kick;ThorTTV;skygamessg;130916074;2026-10-06T17:02:00+00:00;2026-10-06T19:54:00+00:00;11;13:36:58;15:09:19;31;121;4;SIM;complete_reported_total
+kick;CintiaMeira;skygamessg;130916074;2026-10-06T17:02:00+00:00;2026-10-06T19:54:00+00:00;9;13:46:26;14:40:56;33;91;2;NAO;complete_reported_total
+kick;toddyyz2;skygamessg;130916074;2026-10-06T17:02:00+00:00;2026-10-06T19:54:00+00:00;1;14:21:06;14:21:06;81;81;1;NAO;complete_reported_total
+kick;Alekkjkk;skygamessg;130916074;2026-10-06T17:02:00+00:00;2026-10-06T19:54:00+00:00;1;15:32:18;15:32:18;132;132;1;NAO;complete_reported_total

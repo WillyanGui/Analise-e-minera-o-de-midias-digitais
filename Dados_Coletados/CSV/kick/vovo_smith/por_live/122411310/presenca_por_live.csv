@@ -1,0 +1,17 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;RezendeWithZ;vovo_smith;122411310;2026-08-15T17:38:30+00:00;2026-08-15T19:04:00+00:00;14;13:41:02;15:02:40;1;46;7;SIM;complete_reported_total
+kick;smolkedrive;vovo_smith;122411310;2026-08-15T17:38:30+00:00;2026-08-15T19:04:00+00:00;3;13:46:25;13:46:29;2;4;1;NAO;complete_reported_total
+kick;Ideias_Aleatorias;vovo_smith;122411310;2026-08-15T17:38:30+00:00;2026-08-15T19:04:00+00:00;1;13:49:57;13:49:57;5;5;1;NAO;complete_reported_total
+kick;Corrovis;vovo_smith;122411310;2026-08-15T17:38:30+00:00;2026-08-15T19:04:00+00:00;1;13:50:20;13:50:20;6;6;1;NAO;complete_reported_total
+kick;EuKojiro;vovo_smith;122411310;2026-08-15T17:38:30+00:00;2026-08-15T19:04:00+00:00;4;13:52:13;13:52:26;7;10;1;SIM;complete_reported_total
+kick;thallysonanton;vovo_smith;122411310;2026-08-15T17:38:30+00:00;2026-08-15T19:04:00+00:00;3;13:55:29;13:57:42;11;16;1;NAO;complete_reported_total
+kick;WyzeLives;vovo_smith;122411310;2026-08-15T17:38:30+00:00;2026-08-15T19:04:00+00:00;2;13:56:14;13:56:15;12;13;1;NAO;complete_reported_total
+kick;vovo_smith;vovo_smith;122411310;2026-08-15T17:38:30+00:00;2026-08-15T19:04:00+00:00;3;13:57:07;14:29:40;15;36;2;NAO;complete_reported_total
+kick;Dkzera;vovo_smith;122411310;2026-08-15T17:38:30+00:00;2026-08-15T19:04:00+00:00;2;14:02:08;14:02:10;18;19;1;NAO;complete_reported_total
+kick;AllanCastello;vovo_smith;122411310;2026-08-15T17:38:30+00:00;2026-08-15T19:04:00+00:00;2;14:04:29;14:04:29;21;22;1;SIM;complete_reported_total
+kick;Carolgamertv;vovo_smith;122411310;2026-08-15T17:38:30+00:00;2026-08-15T19:04:00+00:00;2;14:09:09;14:09:10;23;24;1;NAO;complete_reported_total
+kick;ErenLore;vovo_smith;122411310;2026-08-15T17:38:30+00:00;2026-08-15T19:04:00+00:00;2;14:10:21;14:39:37;25;39;2;SIM;complete_reported_total
+kick;Jander_Arbex07;vovo_smith;122411310;2026-08-15T17:38:30+00:00;2026-08-15T19:04:00+00:00;1;14:21:51;14:21:51;26;26;1;NAO;complete_reported_total
+kick;RengoTTV;vovo_smith;122411310;2026-08-15T17:38:30+00:00;2026-08-15T19:04:00+00:00;1;14:27:42;14:27:42;29;29;1;NAO;complete_reported_total
+kick;Trovinho;vovo_smith;122411310;2026-08-15T17:38:30+00:00;2026-08-15T19:04:00+00:00;3;14:27:53;14:28:21;31;33;1;NAO;complete_reported_total
+kick;Mugao12;vovo_smith;122411310;2026-08-15T17:38:30+00:00;2026-08-15T19:04:00+00:00;2;14:29:37;14:29:39;34;35;1;NAO;complete_reported_total

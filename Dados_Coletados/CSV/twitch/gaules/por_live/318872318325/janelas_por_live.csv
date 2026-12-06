@@ -1,0 +1,5 @@
+﻿plataforma;usuario;canal;id_live;janela_5min;mensagens;primeira_ordem_chat;ultima_ordem_chat;data_mensagem_status;cobertura_chat
+twitch;StreamElements;gaules;318872318325;09:45;1;1;1;hora_exibida_sem_data;partial_or_unverified
+twitch;Gaules;gaules;318872318325;09:50;2;2;3;hora_exibida_sem_data;partial_or_unverified
+twitch;Gaules;gaules;318872318325;10:00;5;4;10;hora_exibida_sem_data;partial_or_unverified
+twitch;rzl_demon;gaules;318872318325;10:00;2;8;9;hora_exibida_sem_data;partial_or_unverified

@@ -1,0 +1,2 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;ItsRandal;kolerowz;131256751;2026-10-08T17:34:00+00:00;2026-10-08T23:49:30+00:00;10;18:56:30;19:02:34;1;10;2;SIM;complete_reported_total

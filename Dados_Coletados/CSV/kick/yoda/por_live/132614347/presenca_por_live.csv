@@ -1,0 +1,10 @@
+﻿plataforma;usuario;canal;id_live;inicio_live_utc;fim_live_utc;mensagens;primeiro_horario_observado;ultimo_horario_observado;primeira_ordem_chat;ultima_ordem_chat;janelas_5min_com_atividade;repetiu_na_mesma_live;cobertura_chat
+kick;Toninhooo2;yoda;132614347;2026-10-16T11:39:00+00:00;2026-10-16T18:22:00+00:00;1;14:18:22;14:18:22;1;1;1;NAO;partial_or_unverified
+kick;Limaarafa9;yoda;132614347;2026-10-16T11:39:00+00:00;2026-10-16T18:22:00+00:00;1;14:18:24;14:18:24;2;2;1;NAO;partial_or_unverified
+kick;re_CAPTCHA;yoda;132614347;2026-10-16T11:39:00+00:00;2026-10-16T18:22:00+00:00;1;14:18:25;14:18:25;3;3;1;NAO;partial_or_unverified
+kick;Talben;yoda;132614347;2026-10-16T11:39:00+00:00;2026-10-16T18:22:00+00:00;1;14:18:38;14:18:38;4;4;1;NAO;partial_or_unverified
+kick;guidonato;yoda;132614347;2026-10-16T11:39:00+00:00;2026-10-16T18:22:00+00:00;2;14:18:42;14:18:51;5;6;1;NAO;partial_or_unverified
+kick;offandrade;yoda;132614347;2026-10-16T11:39:00+00:00;2026-10-16T18:22:00+00:00;1;14:19:04;14:19:04;7;7;1;NAO;partial_or_unverified
+kick;TFTXandao;yoda;132614347;2026-10-16T11:39:00+00:00;2026-10-16T18:22:00+00:00;1;14:19:25;14:19:25;8;8;1;NAO;partial_or_unverified
+kick;GNOMO_PERTURBADOR;yoda;132614347;2026-10-16T11:39:00+00:00;2026-10-16T18:22:00+00:00;1;14:20:20;14:20:20;9;9;1;NAO;partial_or_unverified
+kick;ChillBlueLOL;yoda;132614347;2026-10-16T11:39:00+00:00;2026-10-16T18:22:00+00:00;1;14:21:39;14:21:39;10;10;1;NAO;partial_or_unverified
